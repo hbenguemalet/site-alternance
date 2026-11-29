@@ -16,6 +16,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 jobs:
   bot:
@@ -44,6 +45,23 @@ jobs:
           ln -s "$GITHUB_WORKSPACE/state" data          # le bot lit/écrit sa base dans data/
           uv sync --frozen --no-dev -q
           uv run jobbot
+      - name: Nouvelles offres pour la notification
+        id: alertes
+        run: python3 scripts/alertes_offres.py
+      - name: Notifier via l'appli GitHub
+        if: steps.alertes.outputs.n != '0'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh issue list --label alertes-offres --state open --json number -q '.[0].number')
+          if [ -z "$num" ]; then
+            gh label create alertes-offres --color 0e8a16 --description "Nouvelles offres d'alternance" 2>/dev/null || true
+            url=$(gh issue create --title "Nouvelles offres d'alternance" --label alertes-offres --assignee hbenguemalet \
+              --body "Ce ticket reçoit une alerte à chaque nouvelle offre retenue par le robot. Garde-le ouvert et active les notifications de l'appli GitHub.")
+            num=${url##*/}
+          fi
+          gh issue comment "$num" --body-file alertes.md
       - name: Sauvegarder la mémoire du bot
         run: |
           cd state
