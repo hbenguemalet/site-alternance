@@ -174,25 +174,46 @@
     ["BCG (BCG X)", "Paris", ES, "Data & IA", "Conseil : BCG X recrute data scientists et engineers.", "https://careers.bcg.com", GP],
     ["McKinsey (QuantumBlack)", "Paris", ES, "Data & IA", "Conseil : QuantumBlack recrute data scientists et engineers.", "https://www.mckinsey.com/careers", GP],
     ["Akkodis", "Paris / Lille / Lyon", ES, "Data engineering", "Ingénierie et conseil : parcours jeunes diplômés data.", "https://www.akkodis.com/fr", PI],
-    ["Reply", "Paris", ES, "Data engineering", "Conseil et ESN : data et cloud, juniors.", "https://www.reply.com/fr", PI]
+    ["Reply", "Paris", ES, "Data engineering", "Conseil et ESN : data et cloud, juniors.", "https://www.reply.com/fr", PI],
+    ["Bouygues Bâtiment", "Guyancourt", IN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.bouygues.com/lessentiel-talents/", GP],
+    ["Butagaz", "Levallois-Perret", EN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.butagaz.fr/content/qui-sommes-nous-nous-rejoindre", GP],
+    ["BayBridgeDigital", "Puteaux", ES, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.baybridgedigital.com/careers", GP],
+    ["Cartier", "Paris", RC, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://careers.cartier.com/fr/votre-carriere-chez-cartier", GP],
+    ["Cerelia", "Saint-Laurent-Blangy", RC, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.cerelia.com/travailler-chez-cerelia/", GP],
+    ["Colas", "Boulogne-Billancourt", IN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.colas.com/fr/nous-rejoindre", GP],
+    ["Compagnie de Phalsbourg", "Paris", ES, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "http://www.compagniedephalsbourg.com/contact/", GP],
+    ["Edenred", "Malakoff", B, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "http://www.edenred.com/fr/candidats", GP],
+    ["ETF", "Rueil-Malmaison", IN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.etf.fr/nos-carrieres/pourquoi-choisir-etf/", GP],
+    ["ENGIE Solutions", "Courbevoie", EN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://engiesolutions.me/about-us/careers/", GP],
+    ["FDJ (La Française des Jeux)", "Boulogne-Billancourt", RC, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.fdjunited.com/careers/", GP],
+    ["Guerlain", "Paris", RC, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.guerlain.com/fr/fr-fr/c/join-us.html", GP],
+    ["Newrest", "Toulouse", RC, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://careers.newrest.eu/en", GP],
+    ["Oticon (Demant)", "Vallauris", IN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.oticonmedical.com/fr/about-oticon-medical/career", GP],
+    ["REEL", "Saint-Cyr-au-Mont-d'Or", IN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.reelinternational.com/a-propos/carrieres/", GP],
+    ["SNEF", "Marseille", EN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "http://www.snef.fr/carrieres/page_recrute_offres.php", GP],
+    ["Suez", "Courbevoie", EN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.suez.fr/fr-fr/carrieres", GP],
+    ["Urgo Group", "Chenôve", IN, "Data & IA", "Programme data / IA / tech référencé sur graduate-programmes.com (EDHEC).", "https://www.urgo-group.com/careers/our-opportunities/", GP]
   ].forEach(function (a) {
     G.push({ id: a[0].toLowerCase().replace(/[^a-z0-9]+/g, ""), n: a[0], v: a[1], s: a[2], p: a[3], q: a[4], url: a[5], f: a[6], site: 1 });
   });
+  var CONF = {"Air Liquide": "air-liquide", "Airbus": "airbus", "Betclic Group": "betclic", "BNP Paribas": "bnp-paribas", "Capgemini": "capgemini", "EDF": "edf", "ENGIE": "engie", "Framatome": "framatome", "Aéroports de Paris": "groupe-adp-aeroports-de-paris", "SEB": "groupe-seb", "Hermès": "hermes", "Keolis": "keolis", "Lactalis": "lactalis", "LVMH": "lvmh", "Michelin": "michelin", "Plastic Omnium (OPmobility)": "op-mobility", "Orano": "orano", "Safran": "safran", "Saint-Gobain": "saint-gobain", "Schneider Electric": "schneider-electric", "Sopra Steria": "sopra-steria", "TotalEnergies": "total-energies", "Ubisoft": "ubisoft", "Veolia": "veolia", "Eiffage": "eiffage-construction", "Vinci": "vinci-construction", "Bouygues Bâtiment": "bouygues-batiment", "Butagaz": "butagaz", "BayBridgeDigital": "baybridgedigital", "Cartier": "cartier", "Cerelia": "cerelia", "Colas": "colas", "Compagnie de Phalsbourg": "compagnie-de-phalsbourg", "Edenred": "edenred", "ETF": "etf", "ENGIE Solutions": "engie-solutions", "FDJ (La Française des Jeux)": "la-francaise-des-jeux-groupe-fdj", "Guerlain": "guerlain", "Newrest": "newrest", "Oticon (Demant)": "oticon", "REEL": "reel", "SNEF": "snef", "Suez": "suez", "Urgo Group": "urgo-group"};
   var REG = [
-    ["Île-de-France", /paris|d[ée]fense|issy|boulogne|montrouge|clichy|saclay|rueil|garenne|ch[aâ]tillon|gentilly|suresnes|courbevoie|nanterre|colombes|bezons|meudon|saint-denis|saint-ouen|saint-cloud|bois-colombes|massy|ivry|rungis|roissy|maisons-alfort|neuilly|montreuil|levallois|v[ée]lizy|bondoufle|les mureaux|saint-maurice|[îi]le-de-france|pantin|puteaux/i],
-    ["Hauts-de-France", /lille|roubaix|villeneuve-d|croix|lesquin|seclin|dunkerque|tourcoing/i],
-    ["Auvergne-Rhône-Alpes", /lyon|saint-priest|clermont|grenoble|[ée]cully|marcy|cluses|st[- ]etienne|saint-[ée]tienne/i],
+    ["Île-de-France", /paris|d[ée]fense|issy|boulogne|montrouge|clichy|saclay|rueil|garenne|ch[aâ]tillon|gentilly|suresnes|courbevoie|nanterre|colombes|bezons|meudon|saint-denis|saint-ouen|saint-cloud|bois-colombes|massy|ivry|rungis|roissy|maisons-alfort|neuilly|montreuil|levallois|v[ée]lizy|bondoufle|les mureaux|saint-maurice|[îi]le-de-france|pantin|puteaux|malakoff|guyancourt|mand[ée]|levallois/i],
+    ["Hauts-de-France", /lille|roubaix|villeneuve-d|croix|lesquin|seclin|dunkerque|tourcoing|saint-laurent-blangy|arras/i],
+    ["Auvergne-Rhône-Alpes", /lyon|mont-d.or|saint-priest|clermont|grenoble|[ée]cully|marcy|cluses|st[- ]etienne|saint-[ée]tienne/i],
     ["Occitanie", /toulouse|castres|montpellier/i],
     ["Nouvelle-Aquitaine", /bordeaux|m[ée]rignac|limoges|niort/i],
     ["Pays de la Loire", /nantes|vertou|laval|le mans|angers/i],
     ["Bretagne", /rennes|brest|relecq|lorient|gacilly/i],
     ["Grand Est", /strasbourg|haguenau|metz|nancy/i],
-    ["Provence-Alpes-Côte d'Azur", /marseille|marignane|toulon|nice/i],
+    ["Provence-Alpes-Côte d'Azur", /marseille|marignane|toulon|nice|vallauris/i],
+    ["Bourgogne-Franche-Comté", /chen[ôo]ve|dijon|besan/i],
     ["Normandie", /beaumont-hague|rouen|caen/i]
   ];
   G.forEach(function (g) {
     g.r = /france enti[èe]re|r[ée]gions/i.test(g.v) ? null : REG.filter(function (x) { return x[1].test(g.v); }).map(function (x) { return x[0]; });
   });
+  G.forEach(function (g) { if (CONF[g.n]) g.conf = CONF[g.n]; });
   G.forEach(function (g) { if (!g.f) g.f = "Graduate program"; });
 
   var nav = document.querySelector(".s-onglets"), main = document.querySelector(".a-main");
@@ -237,11 +258,12 @@
       .forEach(function (g) {
         var li = el("li", "gp-carte" + (etat[g.id] ? " gp-fait" : ""));
         var t = el("div", "gp-tete"); t.appendChild(el("b", "gp-nom", g.n)); t.appendChild(el("span", "a-chip", g.p)); li.appendChild(t);
-        li.appendChild(el("p", "gp-format", g.f));
+        li.appendChild(el("p", "gp-format", g.f + (g.conf ? " · ✓ listé data / IA / tech" : "")));
         li.appendChild(el("p", "gp-lieu", g.v + " · " + g.s));
         li.appendChild(el("p", "gp-q", g.q));
         var a = el("div", "gp-actions");
         a.appendChild(lien("s-act s-act--voir", g.site ? "Site de l'entreprise ↗" : "Page officielle ↗", g.url));
+        if (g.conf) a.appendChild(lien("s-act", "Fiche EDHEC ↗", "https://www.graduate-programmes.com/en/companies/" + g.conf));
         a.appendChild(lien("s-act", "Chercher sur Google ↗", "https://www.google.com/search?q=" + encodeURIComponent(g.n + " programme jeunes diplômés graduate data")));
         a.appendChild(lien("s-act", "Rechercher sur LinkedIn ↗", "https://www.linkedin.com/jobs/search/?keywords=" + encodeURIComponent(g.n + " graduate program data") + "&location=France"));
         var f = el("button", "s-act" + (etat[g.id] ? " s-act--oui" : ""), etat[g.id] ? "✓ Postulé le " + new Date(etat[g.id]).toLocaleDateString("fr-FR") : "J'ai postulé");
