@@ -145,7 +145,7 @@
       } else {
         act.appendChild(lien("s-act s-act--voir", "Site web ↗", e.site));
       }
-      var ecrit = lien("s-act", "✎ Rédiger avec Claude", PROJET + "?q=" + encodeURIComponent(consigne(e)));
+      var ecrit = lien("s-act s-prive", "✎ Rédiger avec Claude", PROJET + "?q=" + encodeURIComponent(consigne(e)));
       ecrit.addEventListener("click", function () { try { navigator.clipboard.writeText(consigne(e)); } catch (x) { /* collage manuel */ } });
       act.appendChild(ecrit);
       var q = encodeURIComponent(e.n + " data");

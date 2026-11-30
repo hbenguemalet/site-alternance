@@ -38,7 +38,7 @@ var SITE = {
   etoile: "★ Data",
   // bouton en plus sur une offre gardée : préparer CV + lettre avec Claude
   actionGardee: function (o, el) {
-    var cand = el("a", "s-act s-act--voir", "✎ Préparer ma candidature");
+    var cand = el("a", "s-act s-act--voir s-prive", "✎ Préparer ma candidature");
     var consigne = "Prépare ma candidature : fais-moi un CV (1 page) et une lettre de motivation sur mesure pour cette offre, "
       + "à partir de mon profil et de l'avancée de mon bootcamp (projet Data). Lis l'annonce au lien ci-dessous, "
       + "n'invente aucune compétence et signale ce qui manque. Format du CV : reprends exactement le modèle LaTeX du projet "
@@ -399,6 +399,7 @@ var SITE = {
   // ---------- changer le statut (avec « Annuler ») ----------
   // sens : "droite" / "gauche" = la carte glisse hors de la liste avant de partir
   function changer(o, s, message, carteEl, sens) {
+    if (window.LECTURE) return;
     var avant = memo.statuts[o.url] ? Object.assign({}, memo.statuts[o.url]) : null;
     function appliquer() {
       if (s === "trier") delete memo.statuts[o.url];
@@ -417,6 +418,7 @@ var SITE = {
   }
   // étapes d'une candidature : relance, entretien, réponse
   function etape(o, cle, valeur, message) {
+    if (window.LECTURE) return;
     var i = memo.statuts[o.url]; if (!i) return;
     var avant = Object.assign({}, i);
     if (i[cle] && valeur === undefined) delete i[cle];
@@ -645,7 +647,7 @@ var SITE = {
   function glisser(li, o) {
     var x0 = null, y0 = 0, dx = 0, actif = false;
     li.addEventListener("pointerdown", function (e) {
-      if (e.pointerType !== "touch" || e.target.closest("button, a, textarea")) return;
+      if (window.LECTURE || e.pointerType !== "touch" || e.target.closest("button, a, textarea")) return;
       x0 = e.clientX; y0 = e.clientY; dx = 0; actif = false;
     });
     li.addEventListener("pointermove", function (e) {
@@ -945,7 +947,7 @@ var SITE = {
     if (k === "j" || k === "ArrowDown" && curseur >= 0) { if (n) { e.preventDefault(); curseur = Math.min(n - 1, curseur + 1); marquerCurseur(true); } return; }
     if (k === "k" || k === "ArrowUp" && curseur >= 0) { if (n) { e.preventDefault(); curseur = Math.max(0, curseur - 1); marquerCurseur(true); } return; }
     o = offreCurseur(); c = cartes()[curseur];
-    if (!o) return;
+    if (!o || (window.LECTURE && k !== "o" && k !== "Enter")) return;
     var s = statut(o);
     if (k === "o" || k === "Enter") { memo.vues[o.url] = 1; sauver(); window.open(o.url, "_blank", "noopener"); afficher(); }
     else if (k === "g" && s === "trier") changer(o, "interesse", "Rangée dans « Gardées »", c, "droite");

@@ -20,6 +20,12 @@ toutes les heures par GitHub Actions (pas besoin d'allumer un PC).
   acquis, en cours, à venir, hors bootcamp. Tri « Compétences » pour voir les offres les plus accessibles.
   L'avancée vient de `https://hbenguemalet.github.io/bootcamp.json`, synchronisé depuis Notion par le portfolio.
 
+## Consultation seule pour les visiteurs
+Par défaut la page est en lecture seule : pas de boutons garder / écarter / postulé, ni de suivi, ni de sauvegarde.
+Le propriétaire la débloque sur son appareil avec son lien privé `…/site-alternance/#debloquer=CODE` (le code n'est pas dans ce dépôt ;
+seule son empreinte est dans `lecture.js`). `#verrouiller` remet l'appareil en lecture seule. C'est un réglage d'affichage, pas une sécurité :
+les choix de chacun restent dans son navigateur et ne modifient jamais le site des autres.
+
 ## Mise en route
 1. Settings, Pages, **Source : GitHub Actions**.
 2. Onglet Actions, « Bot offres + publication », **Run workflow** (premier lancement).

@@ -1,0 +1,11 @@
+/* Consultation seule : on masque tout ce qui modifie ou ouvre des outils personnels */
+html[data-lecture] #s-suivi,
+html[data-lecture] .s-onglets,
+html[data-lecture] .s-actions button.s-act,
+html[data-lecture] .s-suivi-cand,
+html[data-lecture] .sp-actions button.s-act,
+html[data-lecture] .gp-actions button.s-act,
+html[data-lecture] .s-prive,
+html[data-lecture] .s-sauve,
+html[data-lecture] #s-clavier-btn,
+html[data-lecture] .s-toast{ display: none !important; }
