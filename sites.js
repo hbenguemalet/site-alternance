@@ -64,6 +64,9 @@
     ["Sopra Steria", [["Offres stage", "https://careers.smartrecruiters.com/SopraSteria1/soprasteria-fr-stage"], ["Offres alternance", "https://careers.smartrecruiters.com/SopraSteria1/soprasteria-fr-alternance"]]],
     ["Thales", [["Jeunes talents France", "https://careers.thalesgroup.com/global/en/france-early-careers"]]],
     ["TotalEnergies", [["Programmes jeunes diplômés", "https://careers.totalenergies.com/en/your-opportunities"], ["Offres", "https://jobs.totalenergies.com"]]],
+    ["Veolia", [["Jeunes diplômés", "https://www.veolia.com/fr/carrieres/faire-carriere/alternants-etudiants-jeunes-diplomes"], ["Offres", "https://jobs.veolia.com"]]],
+    ["Renault Group", [["Graduate programs", "https://www.renaultgroup.com/en/talent/students/graduate-programs/"], ["Étudiants", "https://www.renaultgroup.com/en/talent/students"]]],
+    ["Kering", [["Offres", "https://www.kering.com/en/talent/job-offers"]]],
     ["Volvo Group", [["Offres", "https://jobs.volvogroup.com"]]]
   ];
   // Pages carrières indiquées par les entreprises elles-mêmes sur graduate-programmes.com (fonction data / IA / tech)
