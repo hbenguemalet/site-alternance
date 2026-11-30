@@ -80,16 +80,30 @@
     liens.forEach(function (x, i) { a.appendChild(lien("s-act" + (i === 0 ? " s-act--voir" : ""), x[0] + " ↗", x[1])); });
     li.appendChild(a); return li;
   }
-  function section(titre, intro, items) {
-    racine.appendChild(el("h2", "s-h2", titre));
-    if (intro) racine.appendChild(el("p", "gp-intro", intro));
-    var ul = el("ul", "gp-liste"); items.forEach(function (i) { ul.appendChild(i); }); racine.appendChild(ul);
+  var zones = [], chips = el("div", "gp-filtres"), actif = "";
+  racine.appendChild(chips);
+  function section(titre, court, intro, items) {
+    var z = el("div", "sites-zone"); zones.push({ nom: court, z: z });
+    z.appendChild(el("h2", "s-h2", titre));
+    if (intro) z.appendChild(el("p", "gp-intro", intro));
+    var ul = el("ul", "gp-liste"); items.forEach(function (i) { ul.appendChild(i); }); z.appendChild(ul);
+    racine.appendChild(z);
   }
-  section("Plateformes d'emploi", "Les recherches sont déjà remplies avec des mots-clés data et jeune diplômé : ouvre, puis ajuste la ville et active une alerte.",
+  section("Plateformes d'emploi", "Plateformes d'emploi", "Les recherches sont déjà remplies avec des mots-clés data et jeune diplômé : ouvre, puis ajuste la ville et active une alerte.",
     PLATEFORMES.map(function (p) { return carte(p.n, p.d, p.l); }));
-  section("Entreprises : pages jeunes diplômés et offres", "Pages carrières, jeunes diplômés ou offres trouvées pour chaque entreprise.",
+  section("Entreprises : pages jeunes diplômés et offres", "Entreprises", "Pages carrières, jeunes diplômés ou offres trouvées pour chaque entreprise.",
     ENT.map(function (e) { return carte(e[0], "", e[1]); }));
   var rest = AUTRES.filter(function (a) { return deja.indexOf(a[0].toLowerCase()) < 0; });
-  section("Autres entreprises avec une offre data / IA / tech listée", "Page carrières indiquée par l'entreprise sur graduate-programmes.com (EDHEC) ; c'est la page d'accueil recrutement, pas forcément l'offre.",
+  section("Autres entreprises avec une offre data / IA / tech listée", "Autres entreprises", "Page carrières indiquée par l'entreprise sur graduate-programmes.com (EDHEC) ; c'est la page d'accueil recrutement, pas forcément l'offre.",
     rest.map(function (a) { return carte(a[0], "", [["Page carrières", a[1]]]); }));
+  function filtrer() {
+    zones.forEach(function (x) { x.z.hidden = !!actif && x.nom !== actif; });
+    chips.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", (b.dataset.nom || "") === actif); });
+  }
+  [{ nom: "", t: "Tout" }].concat(zones.map(function (x) { return { nom: x.nom, t: x.nom + " (" + x.z.querySelectorAll(".gp-carte").length + ")" }; })).forEach(function (c) {
+    var b = el("button", "a-chip s-filtre", c.t); b.type = "button"; b.dataset.nom = c.nom;
+    b.addEventListener("click", function () { actif = c.nom; filtrer(); });
+    chips.appendChild(b);
+  });
+  filtrer();
 })();
