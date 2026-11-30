@@ -111,9 +111,87 @@
     ["KPMG France", "Paris / régions", ES, "Data analysis", "Audit et conseil : data et analytics, parcours jeunes diplômés.", "https://www.kpmg.fr/carrieres", GP],
     ["Banque de France", "Paris", PU, "Data analysis", "Statistiques économiques et supervision : parcours jeunes diplômés.", "https://www.banque-france.fr/fr/carrieres", PI],
     ["Caisse des Dépôts", "Paris", PU, "Data analysis", "Institution financière publique : parcours jeunes diplômés data.", "https://www.caissedesdepots.fr", PI],
-    ["Bpifrance", "Maisons-Alfort", PU, "Data analysis", "Banque publique d'investissement : parcours jeunes diplômés data.", "https://www.bpifrance.fr", PI]
+    ["Bpifrance", "Maisons-Alfort", PU, "Data analysis", "Banque publique d'investissement : parcours jeunes diplômés data.", "https://www.bpifrance.fr", PI],
+    ["Betclic Group", "Bordeaux", TT, "Data analysis", "Paris en ligne : programme graduate data (analytics, science, intelligence), basé à Bordeaux.", "https://betclic-group.breezy.hr", GP],
+    ["Dassault Aviation", "Saint-Cloud / Mérignac", IN, "Data analysis", "Aéronautique : parcours jeunes ingénieurs, sites en Île-de-France et Nouvelle-Aquitaine.", "https://www.dassault-aviation.com", PI],
+    ["Airbus Helicopters", "Marignane", IN, "Data engineering", "Hélicoptères : parcours jeunes diplômés, siège près de Marseille.", "https://www.airbus.com/en/careers", GP],
+    ["ArianeGroup", "Les Mureaux / Bordeaux", IN, "Data analysis", "Spatial : parcours d'intégration jeunes diplômés.", "https://ariane.group", PI],
+    ["CNES", "Toulouse", PU, "Data engineering", "Agence spatiale : données d'observation, postes juniors à Toulouse.", "https://cnes.fr/emploi", PI],
+    ["Météo-France", "Toulouse", PU, "Data engineering", "Données météo et climat, centre de recherche à Toulouse.", "https://meteofrance.com", PI],
+    ["CEA", "Saclay / Grenoble", PU, "Data engineering", "Recherche : data, IA et calcul, sites à Saclay et Grenoble.", "https://www.cea.fr", PI],
+    ["Santé publique France", "Saint-Maurice", PU, "Data analysis", "Épidémiologie : postes data engineer / scientist juniors.", "https://www.santepubliquefrance.fr", PI],
+    ["Assurance Maladie (CNAM)", "Paris / régions", PU, "Data analysis", "Données de santé : parcours jeunes diplômés en data et statistiques.", "https://www.ameli.fr", PI],
+    ["France Travail", "Paris / régions", PU, "Data analysis", "Données du marché de l'emploi : parcours juniors data.", "https://www.francetravail.org", PI],
+    ["INSEE", "Montrouge / régions", PU, "Data analysis", "Statistique publique : postes data par concours et contrats.", "https://www.insee.fr", PI],
+    ["Eiffage", "Vélizy-Villacoublay", IN, "Data analysis", "BTP : parcours d'intégration jeunes diplômés.", "https://www.eiffage.com", PI],
+    ["Mars France", "Paris / Haguenau", RC, "Data analysis", "Conso : programmes jeunes diplômés dont analytics.", "https://www.mars.com/fr", GP],
+    ["Hermès", "Paris", RC, "Data analysis", "Luxe : parcours jeunes diplômés, dont data et supply chain.", "https://www.hermes.com", PI],
+    ["Chanel", "Neuilly-sur-Seine", RC, "Data analysis", "Luxe : postes data et analytics en CDI jeunes diplômés.", "https://www.chanel.com/fr/mode/emploi", PI],
+    ["Intermarché (Mousquetaires)", "Bondoufle", RC, "Data analysis", "Distribution : parcours jeunes diplômés data et pilotage.", "https://recrutement.mousquetaires.com", PI],
+    ["Bonduelle", "Villeneuve-d'Ascq", RC, "Data analysis", "Agro-industrie : parcours d'intégration, siège à Lille.", "https://www.bonduelle.com", PI],
+    ["Bel", "Suresnes", RC, "Data analysis", "Fromages : parcours jeunes diplômés supply chain et data.", "https://www.groupe-bel.com", PI],
+    ["Maisons du Monde", "Vertou (Nantes)", RC, "Data analysis", "Décoration : data et e-commerce, siège près de Nantes.", "https://www.maisonsdumonde.com", PI],
+    ["Yves Rocher", "La Gacilly", RC, "Data analysis", "Cosmétique : parcours jeunes diplômés data et CRM, en Bretagne.", "https://www.yves-rocher.fr", PI],
+    ["SEB", "Écully (Lyon)", IN, "Data analysis", "Petit électroménager : parcours jeunes diplômés data, siège à Lyon.", "https://www.groupeseb.com", PI],
+    ["bioMérieux", "Marcy-l'Étoile (Lyon)", IN, "Data analysis", "Diagnostic : postes data et bio-informatique, siège à Lyon.", "https://www.biomerieux.com/fr", PI],
+    ["Somfy", "Cluses", IN, "Data engineering", "Objets connectés : parcours jeunes diplômés data en Haute-Savoie.", "https://www.somfy.com", PI],
+    ["Forvia", "Nanterre", IN, "Data engineering", "Équipementier auto : parcours jeunes diplômés data et IT.", "https://www.forvia.com", PI],
+    ["Plastic Omnium (OPmobility)", "Lyon", IN, "Data analysis", "Équipementier auto : parcours jeunes diplômés.", "https://www.opmobility.com", PI],
+    ["Nexans", "Courbevoie / Lyon", IN, "Data analysis", "Câbles : programme jeunes diplômés.", "https://www.nexans.com", GP],
+    ["ArcelorMittal France", "Dunkerque / La Défense", IN, "Data analysis", "Sidérurgie : parcours jeunes diplômés data industrielle.", "https://france.arcelormittal.com", PI],
+    ["Arkema", "Colombes", IN, "Data analysis", "Chimie : parcours jeunes diplômés data.", "https://www.arkema.com", PI],
+    ["Technip Energies", "Courbevoie", EN, "Data engineering", "Ingénierie énergétique : programme graduate data et digital.", "https://www.technipenergies.com", GP],
+    ["Neoen", "Paris", EN, "Data analysis", "Énergies renouvelables : analyste data junior.", "https://neoen.com", PI],
+    ["Dalkia", "Lyon / Paris", EN, "Data analysis", "Services énergétiques : parcours jeunes diplômés data.", "https://www.dalkia.fr", PI],
+    ["Transdev", "Issy-les-Moulineaux", IN, "Data analysis", "Mobilité : parcours jeunes diplômés data.", "https://www.transdev.com", PI],
+    ["Keolis", "Paris / Lille", IN, "Data analysis", "Transport public : parcours jeunes diplômés, filiale à Lille.", "https://www.keolis.com", PI],
+    ["Aéroports de Paris", "Roissy", IN, "Data analysis", "Aéroports : parcours jeunes diplômés data.", "https://www.parisaeroport.fr", PI],
+    ["MAIF", "Niort", B, "Data analysis", "Assurance mutualiste : parcours jeunes diplômés data, siège à Niort.", "https://www.maif.fr", PI],
+    ["Macif", "Niort / Paris", B, "Data analysis", "Assurance mutualiste : parcours jeunes diplômés data.", "https://www.macif.fr", PI],
+    ["Crédit Mutuel Alliance Fédérale", "Strasbourg", B, "Data engineering", "Banque mutualiste : parcours jeunes diplômés data et IT, siège à Strasbourg.", "https://www.creditmutuel.com", PI],
+    ["Crédit Mutuel Nord Europe", "Lille", B, "Data analysis", "Banque régionale : parcours jeunes diplômés data.", "https://www.cmne.fr", PI],
+    ["Coface", "Bois-Colombes", B, "Data analysis", "Assurance-crédit : risque pays et analytics, parcours graduate.", "https://www.coface.fr", GP],
+    ["SCOR", "Paris", B, "Data analysis", "Réassurance : data et actuariat, parcours jeunes diplômés.", "https://www.scor.com", PI],
+    ["Boursorama", "Boulogne-Billancourt", B, "Data engineering", "Banque en ligne : data engineering, postes juniors.", "https://www.boursorama.com", PI],
+    ["Bred Banque Populaire", "Paris", B, "Data analysis", "Banque : parcours jeunes diplômés data et pilotage.", "https://www.bred.fr", PI],
+    ["Groupe VYV", "Paris / Lille", B, "Data analysis", "Mutuelle et santé : parcours jeunes diplômés data.", "https://www.groupe-vyv.fr", PI],
+    ["Malakoff Humanis", "Paris", B, "Data analysis", "Protection sociale : parcours jeunes diplômés data.", "https://www.malakoffhumanis.com", PI],
+    ["Bouygues Telecom", "Meudon", TT, "Data engineering", "Opérateur : parcours jeunes diplômés data.", "https://www.bouyguestelecom.fr", PI],
+    ["SFR", "Saint-Denis", TT, "Data engineering", "Opérateur : parcours jeunes diplômés data.", "https://www.sfr.com", PI],
+    ["Iliad (Free)", "Paris", TT, "Data engineering", "Opérateur : parcours jeunes diplômés data et réseau.", "https://www.iliad.fr", PI],
+    ["Orange Business", "Paris / Lyon / Rennes", TT, "Data engineering", "Services aux entreprises : parcours jeunes diplômés data.", "https://www.orange-business.com", PI],
+    ["OVHcloud", "Roubaix", TT, "Data engineering", "Cloud européen : postes data engineer juniors à Roubaix.", "https://careers.ovhcloud.com", PI],
+    ["Back Market", "Paris / Bordeaux", TT, "Data analysis", "Marketplace reconditionné : équipes data, juniors.", "https://www.backmarket.com/fr-fr/about-us/careers", PI],
+    ["Qonto", "Paris", TT, "Data analysis", "Néobanque : équipes data, juniors.", "https://qonto.com/fr/careers", PI],
+    ["Alan", "Paris", TT, "Data analysis", "Assurance santé : data analyst et engineer, juniors.", "https://alan.com/careers", PI],
+    ["BlaBlaCar", "Paris", TT, "Data analysis", "Covoiturage : équipes data, juniors.", "https://www.blablacar.fr/about-us/careers", PI],
+    ["Leboncoin", "Paris", TT, "Data analysis", "Petites annonces : équipes data, juniors.", "https://leboncoincorporate.com/carrieres", PI],
+    ["Deezer", "Paris", TT, "Data engineering", "Streaming musical : data engineering, juniors.", "https://www.deezerjobs.com", PI],
+    ["Contentsquare", "Paris", TT, "Data analysis", "Analytique d'expérience digitale : équipes data, juniors.", "https://contentsquare.com/fr-fr/carrieres", PI],
+    ["ManoMano", "Paris / Bordeaux", TT, "Data analysis", "Marketplace bricolage : équipes data à Bordeaux et Paris.", "https://www.manomano.fr/recrutement", PI],
+    ["Sia Partners", "Paris / Lille / Lyon", ES, "Data analysis", "Conseil : parcours consultant data et IA.", "https://www.sia-partners.com", GP],
+    ["Forvis Mazars", "Paris / régions", ES, "Data analysis", "Audit et conseil : data et analytics, jeunes diplômés.", "https://www.forvismazars.com/fr", GP],
+    ["BCG (BCG X)", "Paris", ES, "Data & IA", "Conseil : BCG X recrute data scientists et engineers.", "https://careers.bcg.com", GP],
+    ["McKinsey (QuantumBlack)", "Paris", ES, "Data & IA", "Conseil : QuantumBlack recrute data scientists et engineers.", "https://www.mckinsey.com/careers", GP],
+    ["Akkodis", "Paris / Lille / Lyon", ES, "Data engineering", "Ingénierie et conseil : parcours jeunes diplômés data.", "https://www.akkodis.com/fr", PI],
+    ["Reply", "Paris", ES, "Data engineering", "Conseil et ESN : data et cloud, juniors.", "https://www.reply.com/fr", PI]
   ].forEach(function (a) {
     G.push({ id: a[0].toLowerCase().replace(/[^a-z0-9]+/g, ""), n: a[0], v: a[1], s: a[2], p: a[3], q: a[4], url: a[5], f: a[6], site: 1 });
+  });
+  var REG = [
+    ["Île-de-France", /paris|d[ée]fense|issy|boulogne|montrouge|clichy|saclay|rueil|garenne|ch[aâ]tillon|gentilly|suresnes|courbevoie|nanterre|colombes|bezons|meudon|saint-denis|saint-ouen|saint-cloud|bois-colombes|massy|ivry|rungis|roissy|maisons-alfort|neuilly|montreuil|levallois|v[ée]lizy|bondoufle|les mureaux|saint-maurice|[îi]le-de-france|pantin|puteaux/i],
+    ["Hauts-de-France", /lille|roubaix|villeneuve-d|croix|lesquin|seclin|dunkerque|tourcoing/i],
+    ["Auvergne-Rhône-Alpes", /lyon|saint-priest|clermont|grenoble|[ée]cully|marcy|cluses|st[- ]etienne|saint-[ée]tienne/i],
+    ["Occitanie", /toulouse|castres|montpellier/i],
+    ["Nouvelle-Aquitaine", /bordeaux|m[ée]rignac|limoges|niort/i],
+    ["Pays de la Loire", /nantes|vertou|laval|le mans|angers/i],
+    ["Bretagne", /rennes|brest|relecq|lorient|gacilly/i],
+    ["Grand Est", /strasbourg|haguenau|metz|nancy/i],
+    ["Provence-Alpes-Côte d'Azur", /marseille|marignane|toulon|nice/i],
+    ["Normandie", /beaumont-hague|rouen|caen/i]
+  ];
+  G.forEach(function (g) {
+    g.r = /france enti[èe]re|r[ée]gions/i.test(g.v) ? null : REG.filter(function (x) { return x[1].test(g.v); }).map(function (x) { return x[0]; });
   });
   G.forEach(function (g) { if (!g.f) g.f = "Graduate program"; });
 
@@ -125,7 +203,7 @@
   function lire() { try { return JSON.parse(localStorage.getItem(CLE) || "{}"); } catch (e) { return {}; } }
   function ecrire(d) { try { localStorage.setItem(CLE, JSON.stringify(d)); } catch (e) {} }
 
-  var etat = lire(), secteur = "", profil = "", format = "";
+  var etat = lire(), secteur = "", profil = "", format = "", region = "";
   var bouton = el("button", "s-onglet", "Graduate programs ");
   bouton.type = "button"; bouton.setAttribute("aria-pressed", "false");
   var n = el("span", "s-compte", String(G.length)); bouton.appendChild(n);
@@ -133,9 +211,9 @@
 
   var panneau = el("section", "gp"); panneau.hidden = true;
   panneau.appendChild(el("p", "gp-intro", "Graduate programs (CDI dès l'entrée, rotations de 12 à 24 mois) et parcours d'intégration de jeunes diplômés, avec des postes en data analysis ou data engineering, dans toute la France. Les candidatures ouvrent en général de l'automne au printemps pour une entrée à la rentrée : vérifie la date sur la page officielle."));
-  var f1 = el("div", "gp-filtres"), f2 = el("div", "gp-filtres"), f3 = el("div", "gp-filtres");
+  var f1 = el("div", "gp-filtres"), f2 = el("div", "gp-filtres"), f3 = el("div", "gp-filtres"), f4 = el("div", "gp-filtres");
   var ul = el("ul", "gp-liste");
-  panneau.appendChild(f3); panneau.appendChild(f1); panneau.appendChild(f2); panneau.appendChild(ul);
+  panneau.appendChild(f3); panneau.appendChild(f1); panneau.appendChild(f2); panneau.appendChild(f4); panneau.appendChild(ul);
   var ref = document.getElementById("s-liste");
   main.insertBefore(panneau, ref);
 
@@ -149,11 +227,12 @@
   }
   pastilles(f3, "Tous formats", dedoublon("f"), function (v) { format = v; });
   pastilles(f1, "Tous profils", dedoublon("p"), function (v) { profil = v; });
+  pastilles(f4, "Toutes régions", REG.map(function (x) { return x[0]; }), function (v) { region = v; });
   pastilles(f2, "Tous secteurs", dedoublon("s"), function (v) { secteur = v; });
 
   function rendre() {
     ul.textContent = "";
-    G.filter(function (g) { return (!profil || g.p === profil) && (!format || g.f === format) && (!secteur || g.s === secteur); })
+    G.filter(function (g) { return (!profil || g.p === profil) && (!format || g.f === format) && (!region || !g.r || g.r.indexOf(region) >= 0) && (!secteur || g.s === secteur); })
       .sort(function (a, b) { return (etat[a.id] ? 1 : 0) - (etat[b.id] ? 1 : 0); })
       .forEach(function (g) {
         var li = el("li", "gp-carte" + (etat[g.id] ? " gp-fait" : ""));
