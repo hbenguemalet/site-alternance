@@ -73,6 +73,8 @@
       q: "Engineering Graduate Program : data analyst (Automation & Digital Solutions), CDI dès le début, diplômé depuis moins de 18 mois.",
       u: "https://jobs.volvogroup.com/job/Saint-Priest-Engineering-Graduate-Program-2026-Data-Analyst-%28Automation-&-Digital-Solutions%29-69800/1340491055", ul: "Offre 2026 (archive)" }
   ];
+  var CRIT = {"BNP Paribas": "Non précisé sur la page : vérifie l'offre Tech Graduate (CIB ITO).", "Société Générale": "Non précisé pour le programme data. L'inspection générale demande un diplôme d'ingénieur, de commerce ou de sciences po, plus un diplôme post-master.", "ENGIE": "Master en ingénierie, commerce ou management (ou équivalent), jeune diplômé.", "TotalEnergies": "Master en sciences d'une école d'ingénieurs ou d'une université ; intérêt pour les énergies nouvelles.", "Schneider Electric": "Profil sciences, data analytics ou équivalent ; droit de travailler en France.", "L'Oréal": "Licence ou master en data, informatique, ingénierie, maths, physique ou économétrie, ou diplôme proche (offre IT).", "Orange": "Master obtenu depuis moins de 3 ans (page 2026). Une ancienne page indiquait moins de 18 mois d'expérience pro : à confirmer.", "Airbus": "Diplômé avant le début du programme, 3 ans d'expérience maximum, toutes nationalités ; une seule candidature.", "LVMH": "Non précisé : vérifie la page du programme SPRING.", "Air France": "Bac+5, moins de 3 ans d'expérience, embauche en CDI cadre.", "HSBC": "Non précisé : les places graduate passent souvent par le stage ou l'alternance.", "Betclic Group": "Non précisé : vérifie l'offre (stage data 2026, à confirmer pour la vague suivante).", "Puig": "Non précisé : vérifie la page de l'offre.", "Volvo Group": "Master, diplômé depuis moins de 18 mois avant le début du programme.", "Veolia": "Master ou diplôme d'ingénieur.", "Renault Group": "Selon le programme : étudiant en dernière année d'école d'ingénieurs ou master 2, ou bac+5 avec 1 à 2 ans d'expérience. Anglais courant parfois demandé.", "Kering": "Étudiant en fin d'études (poste graduate).", "Visa": "Non précisé ; français requis pour le poste Consulting & Analytics."};
+  G.forEach(function (g) { g.c = CRIT[g.n] || "Non précisé : vérifie la page officielle."; });
   var racine = document.getElementById("tp-graduate");
   if (!racine) return;
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
@@ -105,6 +107,7 @@
         var t = el("div", "gp-tete"); t.appendChild(el("b", "gp-nom", g.n)); t.appendChild(el("span", "a-chip", g.p)); li.appendChild(t);
         li.appendChild(el("p", "gp-lieu", g.v));
         li.appendChild(el("p", "gp-q", g.q));
+        li.appendChild(el("p", "gp-diplome", "Diplôme : " + g.c));
         li.appendChild(el("p", "gp-st", g.st));
         var a = el("div", "gp-actions");
         a.appendChild(lien("s-act s-act--voir", "Postuler : " + g.ul + " ↗", g.u));
