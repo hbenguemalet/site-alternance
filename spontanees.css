@@ -1,5 +1,7 @@
 /* Panneau « Candidatures spontanées » (site alternance) */
 .sp{ margin: 0 0 14px; padding: 12px 16px; border-radius: var(--a-radius); background: var(--s-surface, #fff); box-shadow: 0 0 0 1px var(--a-frame-edge), var(--a-lift); }
+.sp-titre{ margin: 0; font-size: 18px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--a-ink-strong); }
+.sp-titre span{ font-size: 12px; font-weight: 700; color: var(--a-ink-soft); }
 .sp summary{ cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-weight: 800; color: var(--a-ink-strong); }
 .sp summary::-webkit-details-marker{ display: none; }
 .sp summary::before{ content: "▸"; display: inline-block; transition: transform .2s; color: var(--a-accent-deep); }

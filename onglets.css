@@ -1,0 +1,7 @@
+/* Onglets principaux : une seule section visible à la fois */
+.tt-onglets{ display: flex; gap: 6px; margin: 0 0 16px; padding: 4px; border-radius: var(--a-radius); background: var(--s-surface, #fff); box-shadow: 0 0 0 1px var(--a-frame-edge), var(--a-lift); position: sticky; top: 0; z-index: 5; overflow-x: auto; }
+.tt-onglet{ flex: 1 0 auto; border: 0; background: transparent; color: var(--a-ink); font: inherit; font-weight: 800; font-size: 14px; padding: .7em 1em; border-radius: calc(var(--a-radius) - 4px); cursor: pointer; white-space: nowrap; }
+.tt-onglet[aria-pressed="true"]{ background: var(--a-accent); color: #fff; }
+.tt-onglet:focus-visible{ outline: 2px solid var(--a-accent); outline-offset: 2px; }
+.tt-panneau[hidden]{ display: none; }
+@media (max-width: 560px){ .tt-onglet{ font-size: 12.5px; padding: .65em .8em; } }

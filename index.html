@@ -19,7 +19,8 @@
 <link rel="stylesheet" href="theme.css?v=4">
 <link rel="stylesheet" href="style.css?v=6">
 <link rel="stylesheet" href="spontanees.css?v=1">
-<link rel="stylesheet" href="graduates.css?v=2">
+<link rel="stylesheet" href="onglets.css?v=1">
+<link rel="stylesheet" href="graduates.css?v=3">
 </head>
 <body>
 
@@ -40,6 +41,14 @@
 
   <main class="a-main">
 
+    <nav class="tt-onglets" id="tt-onglets" aria-label="Sections du site">
+      <button class="tt-onglet" type="button" data-panneau="offres" aria-pressed="true">Offres</button>
+      <button class="tt-onglet" type="button" data-panneau="spontanees" aria-pressed="false">Candidatures spontanées</button>
+      <button class="tt-onglet" type="button" data-panneau="graduate" aria-pressed="false">Graduate programs</button>
+      <button class="tt-onglet" type="button" data-panneau="sites" aria-pressed="false">Sites d'emploi</button>
+    </nav>
+
+    <div class="tt-panneau" id="tp-offres">
     <section class="s-suivi" id="s-suivi" aria-label="Mon suivi">
       <div class="s-suivi-haut">
         <div class="s-anneau" aria-hidden="true">
@@ -64,13 +73,6 @@
         </div>
       </details>
     </section>
-
-    <details class="sp" id="spontanees">
-      <summary>Candidatures spontanées · Lille <span></span></summary>
-      <p class="sp-intro">Des entreprises de la métropole lilloise qui ont une activité data ou BI. Ouvre leur page carrières, copie un mail type ou fais-toi aider pour rédiger, puis coche « J'ai envoyé ». Pour d'autres entreprises qui recrutent des alternants, regarde <a class="sp-lba" target="_blank" rel="noopener" href="#">La bonne alternance</a> : elle liste les recruteurs probables autour de Lille.</p>
-      <div class="sp-filtres" role="group" aria-label="Secteur"></div>
-      <ul class="sp-liste"></ul>
-    </details>
 
     <nav class="s-onglets" aria-label="Mes listes">
       <button class="s-onglet" data-vue="trier" aria-pressed="true">À trier <span class="s-compte" id="n-trier"></span></button>
@@ -124,6 +126,20 @@
       <h2 class="s-h2">À regarder aussi</h2>
       <div class="s-liens" id="s-liens"></div>
     </section>
+    </div>
+
+    <div class="tt-panneau" id="tp-spontanees" hidden>
+    <section class="sp" id="spontanees">
+      <h2 class="sp-titre">Candidatures spontanées · Lille <span></span></h2>
+      <p class="sp-intro">Des entreprises de la métropole lilloise qui ont une activité data ou BI. Ouvre leur page carrières, copie un mail type ou fais-toi aider pour rédiger, puis coche « J'ai envoyé ». Pour d'autres entreprises qui recrutent des alternants, regarde <a class="sp-lba" target="_blank" rel="noopener" href="#">La bonne alternance</a> : elle liste les recruteurs probables autour de Lille.</p>
+      <div class="sp-filtres" role="group" aria-label="Secteur"></div>
+      <ul class="sp-liste"></ul>
+    </section>
+    </div>
+
+    <div class="tt-panneau" id="tp-graduate" hidden></div>
+
+    <div class="tt-panneau" id="tp-sites" hidden></div>
 
   </main>
 
@@ -167,7 +183,9 @@
 <script src="offres.js"></script>
 <script src="app.js?v=8"></script>
 <script src="spontanees.js?v=1"></script>
-<script src="graduates.js?v=4"></script>
+<script src="graduates.js?v=5"></script>
+<script src="sites.js?v=1"></script>
+<script src="onglets.js?v=1"></script>
 <script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js")})</script>
 </body>
 </html>

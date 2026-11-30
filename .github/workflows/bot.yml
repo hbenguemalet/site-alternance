@@ -73,7 +73,7 @@ jobs:
       - name: Préparer le site
         run: |
           mkdir public
-          cp index.html style.css spontanees.css graduates.css theme.css app.js spontanees.js graduates.js bot.svg offres.js manifest.webmanifest sw.js apple-touch-icon-v6.png icon-192-v6.png icon-512-v6.png icon-maskable-512-v6.png public/
+          cp *.html *.css *.js bot.svg manifest.webmanifest *.png public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

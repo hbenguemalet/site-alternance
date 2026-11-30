@@ -939,6 +939,7 @@ var SITE = {
     var k = e.key, n = cartes().length, o, c;
     if (k === "Escape") { $("s-aide-clavier").hidden = true; return; }
     if (k === "?") { $("s-aide-clavier").hidden = !$("s-aide-clavier").hidden; return; }
+    var po = document.getElementById("tp-offres"); if (po && po.hidden) return;
     if (k === "/") { e.preventDefault(); $("s-cherche").focus(); return; }
     if (k >= "1" && k <= "4") { choisirVue(["trier", "interesse", "postule", "ecarte"][k - 1]); return; }
     if (k === "j" || k === "ArrowDown" && curseur >= 0) { if (n) { e.preventDefault(); curseur = Math.min(n - 1, curseur + 1); marquerCurseur(true); } return; }

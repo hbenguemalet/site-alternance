@@ -116,7 +116,7 @@
   });
 
   var secteur = "", etat = lire();
-  var resume = racine.querySelector("summary span"), liste = racine.querySelector(".sp-liste"), pastilles = racine.querySelector(".sp-filtres");
+  var resume = racine.querySelector(".sp-titre span"), liste = racine.querySelector(".sp-liste"), pastilles = racine.querySelector(".sp-filtres");
 
   function maj() {
     var envoyees = E.filter(function (e) { return etat[e.id]; }).length;
@@ -174,6 +174,5 @@
     pastilles.appendChild(b);
   });
   var aide = racine.querySelector(".sp-lba"); if (aide) aide.href = LBA;
-  if (location.hash === "#spontanees") racine.open = true;
-  maj();
+    maj();
 })();
