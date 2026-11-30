@@ -860,7 +860,7 @@ var SITE = {
     document.querySelectorAll(".s-onglet").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.vue === v); });
     afficher();
   }
-  document.querySelectorAll(".s-onglet").forEach(function (b) {
+  document.querySelectorAll(".s-onglet[data-vue]").forEach(function (b) {
     b.addEventListener("click", function () { choisirVue(b.dataset.vue); });
   });
   function groupe(attr) {
