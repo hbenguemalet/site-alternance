@@ -36,3 +36,16 @@ Crée une boîte dédiée, mets-y des alertes Indeed / HelloWork / LinkedIn, pui
 `IMAP_HOST`, `IMAP_USER`, `IMAP_PASSWORD`, `IMAP_FOLDER`, et passe `sources.email_alerts` à `true` dans `bot/config.yaml`.
 
 Bot d'origine : jobs-bot de Louis Hanquiez, adapté avec son accord.
+
+## Pourquoi ces fonctionnalités
+Le but : trouver une alternance data (puis data engineer) sans passer ses journées à relire Indeed/LinkedIn, et ne
+rater aucune relance pendant la recherche.
+- **Bot + GitHub Actions toutes les heures** : les offres arrivent sans allumer un PC ; la mémoire du bot (branche `bot-data`) évite les doublons.
+- **4 listes (à trier / gardées / postulé / écartées) + annulation** : transformer un flux d'offres en pipeline de candidature ; l'annulation évite les erreurs au doigt.
+- **Suivi, relance J+10 (mail + .ics), tableau de bord, entonnoir** : une alternance se gagne au volume et à la relance ; le tableau de bord rend l'objectif hebdomadaire visible.
+- **« Plus en ligne »** : une offre déjà suivie ne disparaît pas quand l'entreprise la retire.
+- **Outils demandés vs avancée du bootcamp** : voir quelles offres sont déjà accessibles aujourd'hui (tri « Compétences »).
+- **Onglets Candidatures spontanées, Graduate programs, Sites d'emploi** : élargir la recherche au-delà des annonces publiées (entreprises à contacter, programmes de recrutement, annuaire des plateformes).
+- **Consultation seule pour les visiteurs** : le lien peut être partagé sans que quelqu'un puisse modifier l'affichage de l'autre ; le propriétaire se débloque par lien privé.
+- **Sauvegarde / import JSON, export CSV** : les choix vivent dans le navigateur, donc il faut pouvoir changer d'appareil.
+- **Notifications (Discord / ntfy) et `scripts/alertes_offres.py`** : être prévenu dès qu'une offre pertinente sort.
