@@ -9,7 +9,7 @@ Si un site change de format, il remonte dans la santé du bot (« 0 offre ») et
 
 import re
 from collections.abc import Callable
-from urllib.parse import unquote
+from urllib.parse import unquote, urljoin
 
 from bs4 import BeautifulSoup
 
@@ -18,27 +18,60 @@ from jobbot.sources.email_alerts.common import card_lines, stable_id
 
 BRUIT = re.compile(
     r"^(voir|postuler|candidater|consulter|d[ée]couvrir|en savoir|afficher|nouveau|new|sponsoris|"
-    r"il y a|publi[ée]|aujourd|hier|\d+\s*(?:€|k€|offres?)|cdi|cdd|alternance|stage|apprentissage|"
-    r"temps (?:plein|partiel)|[0-9]+%)", re.I)
+    r"il y a|publi[ée]|aujourd|hier|g[ée]rer|modifier|d[ée]sinscri|se d[ée]sinscrire|unsubscribe|candidature simplifi|"
+    r"\d+\s*(?:€|k€|offres?)|[0-9]+%)|"
+    r"^(?:cdi|cdd|alternance|stage|apprentissage|temps (?:plein|partiel)|temps complet)$", re.I)
+SUIVI_MAX = 120  # liens de suivi suivis au plus par exécution (redirections d'un expéditeur comme Mailjet)
+_suivis = {"n": 0}
+_client: list = []
 
 
-def make_parser(source: str, offer_rx: str, id_group: int = 1,
-                canon: Callable[[str], str] | None = None) -> Callable[[str], list[Offer]]:
+def suivre(href: str, rx: re.Pattern) -> str | None:
+    """Suit les redirections d'un lien de suivi (sans télécharger les pages) jusqu'à une URL d'offre reconnue."""
+    import httpx
+    if _suivis["n"] >= SUIVI_MAX:
+        return None
+    if not _client:
+        _client.append(httpx.Client(timeout=6, follow_redirects=False, headers={"User-Agent": "jobbot (offres d'emploi perso)"}))
+    url = href
+    for _ in range(5):
+        _suivis["n"] += 1
+        try:
+            r = _client[0].get(url)
+        except httpx.HTTPError:
+            return None
+        loc = r.headers.get("location")
+        if not (300 <= r.status_code < 400 and loc):
+            return None
+        url = urljoin(url, loc)
+        if rx.search(unquote(url)):
+            return url
+    return None
+
+
+def make_parser(source: str, offer_rx: str, id_group: int = 1, canon: Callable[[re.Match], str] | None = None,
+                suivi: str | None = None) -> Callable[[str], list[Offer]]:
+    """`suivi` : motif des liens de suivi (ex. Mailjet) dont la redirection mène à l'offre ; ils sont suivis
+    seulement pour les liens dont le texte ressemble à un titre d'offre."""
     rx = re.compile(offer_rx, re.I)
+    rx_suivi = re.compile(suivi, re.I) if suivi else None
 
     def parse(html: str) -> list[Offer]:
         soup = BeautifulSoup(html, "lxml")
         found: dict[str, tuple[str, str, object]] = {}
         for a in soup.find_all("a", href=True):
             href = unquote(a["href"])
+            textes = list(a.stripped_strings)
+            # Le titre est le premier texte du lien : les suivants sont le salaire, l'entreprise, le lieu…
+            titre = textes[0] if textes and len(textes[0]) >= 6 else " ".join(textes)
             m = rx.search(href)
-            if not m:
+            if not m and rx_suivi and rx_suivi.search(href) and len(titre) >= 12 and not BRUIT.match(titre):
+                final = suivre(a["href"], rx)
+                m = rx.search(unquote(final)) if final else None
+            if not m or len(titre) < 6 or BRUIT.match(titre):
                 continue
             oid = m.group(id_group)
-            titre = " ".join(a.stripped_strings)
-            if len(titre) < 6 or BRUIT.match(titre):
-                continue
-            url = canon(m.group(0)) if canon else m.group(0)
+            url = canon(m) if canon else m.group(0)
             if oid not in found or len(titre) > len(found[oid][0]):
                 found[oid] = (titre[:160], url, a)
         offers = []
@@ -58,7 +91,7 @@ def make_parser(source: str, offer_rx: str, id_group: int = 1,
 # source → (domaine d'expédition, motif de l'URL de l'offre ; le groupe 1 est l'identifiant)
 SITES: dict[str, tuple[str, str]] = {
     "wttj": ("welcometothejungle.com", r"https://www\.welcometothejungle\.com/fr/companies/[\w-]+/jobs/([\w-]+)"),
-    "jooble": ("jooble.org", r"https://fr\.jooble\.org/(?:desc|emploi)/(-?\d+)"),
+    "jooble": ("jooble.org", r"https://fr\.jooble\.org/(?:desc|away|emploi)/(-?\d+)"),
     "adzuna": ("adzuna.fr", r"https://www\.adzuna\.fr/(?:details|land/ad)/(\d+)"),
     "freework": ("free-work.com", r"https://www\.free-work\.com/fr/[\w/-]*?/job-mission/([\w-]+)"),
     "jobijoba": ("jobijoba.com", r"https://www\.jobijoba\.com/fr/[\w/-]*?/([\w-]{12,})"),
@@ -73,6 +106,9 @@ SITES: dict[str, tuple[str, str]] = {
     "letudiant": ("letudiant.fr", r"https://www\.letudiant\.fr/jobs-stages-alternance/[\w/-]*?-(\d+)\.html"),
     "regionsjob": ("regionsjob.com", r"https://www\.regionsjob\.com/[\w/-]*?offre[\w/-]*?-(\d+)"),
     "labonnealternance": ("apprentissage.beta.gouv.fr", r"https://labonnealternance\.apprentissage\.beta\.gouv\.fr/[\w/?=&.-]*?jobId=([\w-]+)"),
+    "bnp": ("jobalerts.bnpparibas.com", r"https://group\.bnpparibas/(?!mail/)[\w-]+/[\w-]+/([\w-]{12,})"),
     "glassdoor": ("glassdoor.fr", r"https://www\.glassdoor\.fr/job-listing/[\w/.-]*?jobListingId=(\d+)"),
 }
-PARSERS = {src: (dom, make_parser(src, rx)) for src, (dom, rx) in SITES.items()}
+CANON = {"jooble": lambda m: f"https://fr.jooble.org/desc/{m.group(1)}"}
+SUIVI = {"freework": r"mjt\.lu/lnk/"}
+PARSERS = {src: (dom, make_parser(src, rx, canon=CANON.get(src), suivi=SUIVI.get(src))) for src, (dom, rx) in SITES.items()}
