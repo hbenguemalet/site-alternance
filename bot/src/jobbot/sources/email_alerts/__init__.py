@@ -13,6 +13,9 @@ from collections.abc import Callable
 from datetime import date, timedelta
 from typing import NamedTuple
 
+from urllib.parse import urlsplit
+
+from bs4 import BeautifulSoup
 from imap_tools import AND, MailBox
 
 from jobbot.models import Offer
@@ -46,6 +49,26 @@ ALERT_NAME = [
     re.compile(r"votre alerte Emploi pour (?P<a>.+?)(?: a été créée)?$", re.IGNORECASE),           # LinkedIn
     re.compile(r"correspondent à votre alerte \((?P<a>.+?)\)", re.IGNORECASE),                     # makesense
 ]
+
+
+def link_shapes(html: str, limit: int = 14) -> list[str]:
+    """Aperçu des liens d'un mail sans offre trouvée, pour régler le parser : « hôte/chemin masqué | début du texte ».
+    Jamais de paramètres d'URL ni de jetons : les segments longs ou numériques sont remplacés par *."""
+    out, seen = [], set()
+    for a in BeautifulSoup(html or "", "lxml").find_all("a", href=True):
+        u = urlsplit(a["href"])
+        if not u.netloc:
+            continue
+        chemin = "/".join("*" if (len(x) > 8 or any(c.isdigit() for c in x)) else x for x in u.path.split("/")[1:4])
+        forme = f"{u.netloc}/{chemin}"
+        texte = " ".join(a.stripped_strings)[:45]
+        if (forme, bool(texte)) in seen:
+            continue
+        seen.add((forme, bool(texte)))
+        out.append(f"{forme} | {texte}")
+        if len(out) >= limit:
+            break
+    return out
 
 
 def alert_name(subject: str) -> str:
@@ -123,6 +146,7 @@ class EmailAlerts:
         # Pour la santé : domaine → {"last": date du mail le plus récent, "last_offers": offres
         # extraites de ce mail (None si pas de parser)}
         self.sender_stats: dict[str, dict] = {}
+        self._diagnostiques: set[str] = set()
 
     def fetch(self) -> list[Offer]:
         since = date.today() - timedelta(days=self.days)
@@ -144,11 +168,22 @@ class EmailAlerts:
         if offers is not None and msg.date >= st.get("_alert_date", msg.date):
             st["_alert_date"], st["last_offers"] = msg.date, offers
 
+    def _diagnostic(self, msg) -> None:
+        """Une fois par expéditeur et par passage : forme des liens d'un mail dont on n'a rien tiré."""
+        dom = sender_domain(msg.from_)
+        if dom in self._diagnostiques:
+            return
+        self._diagnostiques.add(dom)
+        log.info("diag %s | sujet : %s", dom, " ".join((msg.subject or "").split())[:90])
+        for ligne in link_shapes(msg.html or ""):
+            log.info("diag %s |   %s", dom, ligne)
+
     def parse_message(self, msg) -> list[Offer]:
         r = route_for(msg.from_)
         if r is None:
             self.unknown_senders[sender_domain(msg.from_)] += 1
             self._stat(msg, None)
+            self._diagnostic(msg)
             return []
         if not is_alert_sender(msg.from_, r):  # autre mail d'un site connu (notifications…)
             return []
@@ -165,6 +200,8 @@ class EmailAlerts:
         subject = msg.subject or ""
         service = SERVICE_SUBJECT.search(subject) or (r.subject and not r.subject.search(subject))
         self._stat(msg, None if not got and service else len(got))
+        if not got and not service:
+            self._diagnostic(msg)
         alert = alert_name(subject)
         for o in got:
             o.published_at = msg.date
