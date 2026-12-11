@@ -17,7 +17,7 @@ from jobbot.models import Offer
 from jobbot.sources.email_alerts.common import card_lines, stable_id
 
 BRUIT = re.compile(
-    r"^(voir|postuler|candidater|consulter|d[ée]couvrir|en savoir|afficher|nouveau|new|sponsoris|"
+    r"^(voir|candidature facile|postuler|candidater|consulter|d[ée]couvrir|en savoir|afficher|nouveau|new|sponsoris|"
     r"il y a|publi[ée]|aujourd|hier|g[ée]rer|modifier|d[ée]sinscri|se d[ée]sinscrire|unsubscribe|candidature simplifi|"
     r"\d+\s*(?:€|k€|offres?)|[0-9]+%)|"
     r"^(?:cdi|cdd|alternance|stage|apprentissage|temps (?:plein|partiel)|temps complet)$", re.I)
@@ -78,10 +78,12 @@ def make_parser(source: str, offer_rx: str, id_group: int = 1, canon: Callable[[
         for oid, (titre, url, a) in found.items():
             lignes = [x for x in card_lines(a, min_lines=3) if x != titre and not BRUIT.match(x)]
             lignes = [x for x in lignes if len(x) <= 70]
+            entreprise, lieu = (lignes[0] if lignes else None), (lignes[1] if len(lignes) > 1 else "")
+            if entreprise and not lieu and " - " in entreprise:  # « Entreprise - Ville » (Adzuna)
+                entreprise, lieu = (x.strip() for x in entreprise.rsplit(" - ", 1))
             offers.append(Offer(
                 source=source, source_id=oid if len(oid) <= 60 else stable_id(oid), title=titre,
-                company=lignes[0] if lignes else None,
-                location=lignes[1] if len(lignes) > 1 else "", url=url,
+                company=entreprise, location=lieu, url=url,
             ))
         return offers
 

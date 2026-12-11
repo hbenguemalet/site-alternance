@@ -15,7 +15,7 @@ villes:
   paris:
     libelle: "Paris"
     adzuna_where: "Paris"
-    departements: ["75"]
+    departements: ["75", "92", "93", "94"]   # Paris + petite couronne (métro / RER)
     insee: "75056"
     lat: 48.8566
     lon: 2.3522
