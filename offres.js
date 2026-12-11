@@ -34,6 +34,35 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Data Analyst Power Bi et Anaplan H/F",
+   "entreprise": "Bouygues Telecom",
+   "lieu": "Meudon - 92",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86344302.html",
+   "contrat": "CDD",
+   "etoile": true,
+   "salaire": "30 000 - 40 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [
+    "Power BI"
+   ],
+   "signaux": {
+    "contrat": "cdd",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
    "titre": "Analytics Engineer - Data Engineer Dbt H/F",
    "entreprise": "Devoteam France",
    "lieu": "Marcq-en-Barœul - 59",
@@ -50,7 +79,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "dbt"
@@ -108,7 +137,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [
     "AWS"
@@ -137,7 +166,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -193,7 +222,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [
     "dbt"
@@ -339,7 +368,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-23T14:39:56+00:00",
    "outils": [
     "Python",
@@ -411,6 +440,278 @@ window.STAGES = {
   },
   {
    "titre": "Data Analyst H/F",
+   "entreprise": "Valeo",
+   "lieu": "Créteil - 94",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86262109.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst – Alternance (H/F) ou stage (H/F)",
+   "entreprise": "Kaischool",
+   "lieu": "Fontenay-sous-Bois (94)",
+   "url": "https://fr.indeed.com/viewjob?jk=f6f0c610957ab496",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "analyst",
+    "niveau": "junior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst - Energie Alternance H/F",
+   "entreprise": "aivancity",
+   "lieu": "Villejuif - 94",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86189332.html",
+   "contrat": "Alternance",
+   "etoile": true,
+   "salaire": "954,50 - 1 823,03 € / mois",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "analyst",
+    "niveau": "junior",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Data Analyst - Secteur Aéronautique Alternance H/F",
+   "entreprise": "aivancity",
+   "lieu": "Villejuif - 94",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86189328.html",
+   "contrat": "Alternance",
+   "etoile": true,
+   "salaire": "954,50 - 1 823,03 € / mois",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "analyst",
+    "niveau": "junior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst - Logiciel Alternance H/F",
+   "entreprise": "aivancity",
+   "lieu": "Villejuif - 94",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86189348.html",
+   "contrat": "Alternance",
+   "etoile": true,
+   "salaire": "954,50 - 1 823,03 € / mois",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "analyst",
+    "niveau": "junior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst Alternance H/F",
+   "entreprise": "aivancity",
+   "lieu": "Villejuif - 94",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86189304.html",
+   "contrat": "Alternance",
+   "etoile": true,
+   "salaire": "954,50 - 1 823,03 € / mois",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "analyst",
+    "niveau": "junior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst - BTP Alternance H/F",
+   "entreprise": "aivancity",
+   "lieu": "Villejuif - 94",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86189321.html",
+   "contrat": "Alternance",
+   "etoile": true,
+   "salaire": "954,50 - 1 823,03 € / mois",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "analyst",
+    "niveau": "junior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst Senior - Forecasting & Mobilité Electrique H/F",
+   "entreprise": "Michael Page",
+   "lieu": "La Garenne-Colombes - 92",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86276970.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "55 000 - 65 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Engineer Junior (H/F) - Alternance",
+   "entreprise": "IEF2I Education",
+   "lieu": "Paris (75)",
+   "url": "https://www.meteojob.com/jobs/58130135",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "data_eng",
+    "niveau": "junior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst H/F",
+   "entreprise": "Viatelease",
+   "lieu": "Bois-Colombes - 92",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86319154.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "35 000 - 40 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst H/F",
    "entreprise": "S&You",
    "lieu": "Paris - 75",
    "url": "https://www.hellowork.com/fr-fr/emplois/85369409.html",
@@ -453,7 +754,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -484,7 +785,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -511,7 +812,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "BigQuery",
@@ -541,7 +842,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -595,7 +896,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [
     "GCP"
@@ -624,7 +925,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -651,7 +952,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -680,7 +981,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -707,7 +1008,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -734,7 +1035,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -761,7 +1062,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -869,7 +1170,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-07T15:12:08+00:00",
    "outils": [],
    "signaux": {
@@ -979,7 +1280,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -1006,7 +1307,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -1033,7 +1334,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-05T07:39:47+00:00",
    "outils": [],
    "signaux": {
@@ -1172,7 +1473,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-03T11:29:40+00:00",
    "outils": [],
    "signaux": {
@@ -1253,7 +1554,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-02T08:58:35+00:00",
    "outils": [],
    "signaux": {
@@ -1365,7 +1666,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -1584,7 +1885,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-28T10:21:10+00:00",
    "outils": [],
    "signaux": {
@@ -1611,7 +1912,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-28T10:21:10+00:00",
    "outils": [],
    "signaux": {
@@ -1775,7 +2076,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-27T08:22:31+00:00",
    "outils": [],
    "signaux": {
@@ -1829,7 +2130,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -1856,7 +2157,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2047,7 +2348,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2182,7 +2483,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2209,7 +2510,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2290,7 +2591,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2458,7 +2759,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2485,7 +2786,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [
     "Databricks"
@@ -2541,7 +2842,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2595,7 +2896,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2676,7 +2977,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [
     "GCP"
@@ -2734,7 +3035,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [],
    "signaux": {
@@ -2898,7 +3199,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -2925,7 +3226,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3438,6 +3739,35 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Alternance - Data & Business Analyst H/F",
+   "entreprise": "Air Liquide",
+   "lieu": "Bagneux (92)",
+   "url": "https://fr.indeed.com/viewjob?jk=024f64133ae40a47",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "data",
+    "niveau": "junior",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
    "titre": "Data Enginer Confirmé H/F",
    "entreprise": "AXA France",
    "lieu": "Nanterre - 92",
@@ -3454,7 +3784,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -3481,7 +3811,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -3511,7 +3841,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -3592,7 +3922,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-28T18:54:41+00:00",
    "outils": [],
    "signaux": {
@@ -3673,7 +4003,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -3700,7 +4030,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -3808,7 +4138,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3835,7 +4165,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -4744,6 +5074,33 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Alternance - Web Analyst H/F",
+   "entreprise": "PRO BTP GROUPE",
+   "lieu": "Vincennes (94)",
+   "url": "https://fr.indeed.com/viewjob?jk=4be0be73b2069597",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-11T15:39:00+00:00",
+   "premiere": "2026-12-11T15:39:00+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "autre",
+    "niveau": "junior",
+    "domaines": []
+   }
+  },
+  {
    "titre": "Assitant Ingénieur en Analyse des Politiques Publiques d'Ouverture des Données à Mi Temps H/F",
    "entreprise": "CNRS",
    "lieu": "Paris 17e - 75",
@@ -4760,7 +5117,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-11T15:39:00+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
