@@ -25,3 +25,32 @@ def test_france_travail_to_offer():
     o = to_offer({"id": "123ABC", "intitule": "Alternant BI", "entreprise": {"nom": "Foo"},
                   "lieuTravail": {"libelle": "59 - Lille"}}, "lille")
     assert o.source_id == "123ABC" and o.url.endswith("/detail/123ABC") and o.contract == "alternance"
+
+
+def test_titre_commencant_par_alternance_est_une_offre():
+    html = '<table><tr><td><a href="https://www.adzuna.fr/land/ad/4567890123?se=x">Alternance - Data Analyst H/F</a><p>Acme</p><p>Lille</p></td></tr></table>'
+    o = PARSERS["adzuna"][1](html)
+    assert len(o) == 1 and o[0].title == "Alternance - Data Analyst H/F"
+
+
+def test_jooble_away_devient_lien_propre_et_titre_seul():
+    html = ('<div><a href="https://fr.jooble.org/away/-6086927524?p=1&cid=zz"><b>Data Analyst Alternance H/F</b>'
+            '<span>2023 €</span><span>Expectra</span></a><p>Lille</p></div>')
+    o = PARSERS["jooble"][1](html)
+    assert len(o) == 1 and o[0].title == "Data Analyst Alternance H/F"
+    assert o[0].url == "https://fr.jooble.org/desc/-6086927524"
+
+
+def test_free_work_suit_la_redirection_mailjet(monkeypatch):
+    import httpx
+    from jobbot.sources.email_alerts import generic
+
+    def h(req):
+        if "mjt.lu" in req.url.host:
+            return httpx.Response(302, headers={"location": "https://www.free-work.com/fr/tech-it/data-analyst/job-mission/data-analyste-lille?utm=1"})
+        return httpx.Response(200)
+    monkeypatch.setattr(generic, "_client", [httpx.Client(transport=httpx.MockTransport(h), follow_redirects=False)])
+    monkeypatch.setitem(generic._suivis, "n", 0)
+    html = '<div><a href="https://039tx.mjt.lu/lnk/abc/def">Data analyste - Social listening</a></div><a href="https://039tx.mjt.lu/lnk/x/y">Se désinscrire de ces alertes</a>'
+    o = PARSERS["freework"][1](html)
+    assert [x.url for x in o] == ["https://www.free-work.com/fr/tech-it/data-analyst/job-mission/data-analyste-lille"]
