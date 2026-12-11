@@ -17,7 +17,7 @@ from jobbot.models import Offer
 from jobbot.sources.email_alerts.common import card_lines, stable_id
 
 BRUIT = re.compile(
-    r"^(voir|candidature facile|postuler|candidater|consulter|d[ée]couvrir|en savoir|afficher|nouveau|new|sponsoris|"
+    r"^(salaire|lieu|localisation|entreprise|type de contrat|contrat)\s*:?$|^(voir|candidature facile|postuler|candidater|consulter|d[ée]couvrir|en savoir|afficher|nouveau|new|sponsoris|"
     r"il y a|publi[ée]|aujourd|hier|g[ée]rer|modifier|d[ée]sinscri|se d[ée]sinscrire|unsubscribe|candidature simplifi|"
     r"\d+\s*(?:€|k€|offres?)|[0-9]+%)|"
     r"^(?:cdi|cdd|alternance|stage|apprentissage|temps (?:plein|partiel)|temps complet)$", re.I)
@@ -77,7 +77,7 @@ def make_parser(source: str, offer_rx: str, id_group: int = 1, canon: Callable[[
         offers = []
         for oid, (titre, url, a) in found.items():
             lignes = [x for x in card_lines(a, min_lines=3) if x != titre and not BRUIT.match(x)]
-            lignes = [x for x in lignes if len(x) <= 70]
+            lignes = [x for x in lignes if len(x) <= 70 and re.search(r"\w", x)]   # sans les séparateurs « • »
             entreprise, lieu = (lignes[0] if lignes else None), (lignes[1] if len(lignes) > 1 else "")
             if entreprise and not lieu and " - " in entreprise:  # « Entreprise - Ville » (Adzuna)
                 entreprise, lieu = (x.strip() for x in entreprise.rsplit(" - ", 1))

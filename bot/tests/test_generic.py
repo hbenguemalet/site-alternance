@@ -54,3 +54,14 @@ def test_free_work_suit_la_redirection_mailjet(monkeypatch):
     html = '<div><a href="https://039tx.mjt.lu/lnk/abc/def">Data analyste - Social listening</a></div><a href="https://039tx.mjt.lu/lnk/x/y">Se désinscrire de ces alertes</a>'
     o = PARSERS["freework"][1](html)
     assert [x.url for x in o] == ["https://www.free-work.com/fr/tech-it/data-analyst/job-mission/data-analyste-lille"]
+
+
+def test_separateurs_et_etiquettes_ne_sont_ni_entreprise_ni_lieu():
+    html = ('<div><a href="https://fr.jooble.org/away/-6086927524?p=1">Data Analyst Alternance H/F</a>'
+            '<p>Expectra</p><p>•</p><p>Lille</p></div>')
+    o = PARSERS["jooble"][1](html)[0]
+    assert o.company == "Expectra" and o.location == "Lille"
+    html = ('<div><a href="https://www.adzuna.fr/land/ad/4567890123">Alternance - Data Analyst H/F</a>'
+            '<p>Salaire</p><p>Lieu</p><p>Acme - Lille</p></div>')
+    o = PARSERS["adzuna"][1](html)[0]
+    assert o.company == "Acme" and o.location == "Lille"
