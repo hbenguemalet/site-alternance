@@ -110,6 +110,21 @@ def select(p: Profile, offers: list, store: Store):
     return new, rejected
 
 
+def log_rejets(p: Profile, offers: list, rejected: list) -> None:
+    """Bilan des offres lues puis écartées, par source et par raison : permet de voir pourquoi une offre
+    reçue par alerte n'apparaît pas sur la page. Échantillon d'écartées pour les sources hors HelloWork."""
+    import re
+    lues, ecartees = Counter(o.source for o in offers), Counter(o.source for o, _ in rejected)
+    log.info("[%s] bilan par source (lues → écartées) : %s", p.id,
+             ", ".join(f"{k} {lues[k]}→{ecartees.get(k, 0)}" for k in sorted(lues)))
+    raisons = Counter(re.sub(r"\d+", "N", r.split(" (")[0])[:70] for _, r in rejected)
+    log.info("[%s] raisons d'écart : %s", p.id, "; ".join(f"{n}× {r}" for r, n in raisons.most_common(8)))
+    echantillon = [(o, r) for o, r in rejected if o.source not in ("hellowork", "careers")][:25]
+    for o, r in echantillon:
+        log.info("[%s] écartée [%s] %s — %s — %s → %s", p.id, o.source, o.title[:60], (o.company or "?")[:25],
+                 (o.location or "?")[:20], r[:90])
+
+
 def select_all(p: Profile, offers: list) -> list:
     """Toutes les offres pertinentes du moment (nouvelles ou non), pour la page web."""
     out, seen_now = [], set()
@@ -186,6 +201,8 @@ def run(seed: bool = False, dry_run: bool = False, profil: str | None = None,
     for p in profiles:
         new, rejected = select(p, offers, store)
         log.info("[%s] %d nouvelles offres pertinentes", p.id, len(new))
+        if not dry_run and not seed:
+            log_rejets(p, offers, rejected)
 
         if dry_run:
             print(f"\n===== {p.nom} ({p.id}) : {len(new)} retenue(s) =====")
