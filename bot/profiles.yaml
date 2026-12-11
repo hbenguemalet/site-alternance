@@ -33,7 +33,7 @@ profils:
     actif: true
     villes: [lille, paris]
     contrats: [alternance, cdi, cdd]
-    contrat_inconnu: rejeter
+    contrat_inconnu: garder        # contrat non précisé dans l'alerte : on garde l'offre (−10 au score), à toi de trier
     inclure:
       - '\bdata(?!base)'                 # data, Big Data, Dataops, Datascientist… (pas « database »)
       - '\banalytics engineer'           # poste data/SQL (dbt) sans « data » dans le titre
