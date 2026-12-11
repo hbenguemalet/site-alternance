@@ -50,7 +50,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [
     "Power BI"
@@ -79,7 +79,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "dbt"
@@ -137,7 +137,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [
     "AWS"
@@ -166,7 +166,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -222,7 +222,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [
     "dbt"
@@ -368,7 +368,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-23T14:39:56+00:00",
    "outils": [
     "Python",
@@ -455,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -482,7 +482,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -509,7 +509,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -538,7 +538,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -565,7 +565,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -592,7 +592,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -619,7 +619,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -646,7 +646,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -673,7 +673,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -700,7 +700,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -754,7 +754,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -785,7 +785,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -812,7 +812,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "BigQuery",
@@ -842,7 +842,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -896,7 +896,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [
     "GCP"
@@ -925,7 +925,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -952,7 +952,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -981,7 +981,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1008,7 +1008,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1035,7 +1035,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -1062,7 +1062,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -1170,7 +1170,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-07T15:12:08+00:00",
    "outils": [],
    "signaux": {
@@ -1280,7 +1280,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -1307,7 +1307,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -1334,7 +1334,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-05T07:39:47+00:00",
    "outils": [],
    "signaux": {
@@ -1473,7 +1473,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-03T11:29:40+00:00",
    "outils": [],
    "signaux": {
@@ -1554,7 +1554,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-02T08:58:35+00:00",
    "outils": [],
    "signaux": {
@@ -1666,7 +1666,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -1885,7 +1885,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-28T10:21:10+00:00",
    "outils": [],
    "signaux": {
@@ -1912,7 +1912,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-28T10:21:10+00:00",
    "outils": [],
    "signaux": {
@@ -2076,7 +2076,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-27T08:22:31+00:00",
    "outils": [],
    "signaux": {
@@ -2130,7 +2130,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2157,7 +2157,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2348,7 +2348,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2483,7 +2483,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2510,7 +2510,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2591,7 +2591,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2759,7 +2759,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2786,7 +2786,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [
     "Databricks"
@@ -2842,7 +2842,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2896,7 +2896,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2977,7 +2977,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [
     "GCP"
@@ -3035,7 +3035,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [],
    "signaux": {
@@ -3199,7 +3199,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3226,7 +3226,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3739,6 +3739,278 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Data Analyst - Python & Streamlit (H/F)\n                                        -",
+   "entreprise": "Freelance",
+   "lieu": "6 mois - 400-450 € - Lille, Hauts-de-France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 65,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst (h/f)",
+   "entreprise": "LHH Recruitment Solutions",
+   "lieu": "Boulogne-Billancourt (92)",
+   "url": "https://www.meteojob.com/jobs/57981374",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst H/F",
+   "entreprise": "NEXTON",
+   "lieu": "Lille",
+   "url": "https://fr.jooble.org/desc/-408918212276125551",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Jooble",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst Confirmé F/H",
+   "entreprise": "Open Sas",
+   "lieu": "Lille",
+   "url": "https://fr.jooble.org/desc/-7232829216256444797",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Jooble",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data analyste - Social listening, contenus web & réseaux sociaux\n                                        -",
+   "entreprise": "Freelance, CDD, CDI",
+   "lieu": "18 mois - 20k-40k € - 400-500 € - Paris, Île-de-France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/analyste-web",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyste – Cas d'usage Data et IA\n                                        -",
+   "entreprise": "CDD, CDI, Freelance",
+   "lieu": "18 mois - 20k-40k € - 400-500 € - Paris, Île-de-France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/analyste-programmeur",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data analyst F/H",
+   "entreprise": "S&You",
+   "lieu": "Paris (75) (+ 1 localisation)",
+   "url": "https://www.meteojob.com/jobs/58002198",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst Confirmé (H/F)",
+   "entreprise": "Extia",
+   "lieu": "Lille",
+   "url": "https://fr.jooble.org/desc/-6174106194160521718",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Jooble",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Engineer – Product & Geospatial Data (H/F)",
+   "entreprise": "Bureau des Talents",
+   "lieu": "Paris (75)",
+   "url": "https://www.meteojob.com/jobs/58611798",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data_eng",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Analytics Engineer H/F",
+   "entreprise": "Teamis",
+   "lieu": "Paris (75)",
+   "url": "https://www.meteojob.com/jobs/58619926",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analytics_eng",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
    "titre": "Alternance - Data & Business Analyst H/F",
    "entreprise": "Air Liquide",
    "lieu": "Bagneux (92)",
@@ -3755,7 +4027,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -3784,7 +4056,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -3811,7 +4083,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -3841,7 +4113,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -3922,7 +4194,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-28T18:54:41+00:00",
    "outils": [],
    "signaux": {
@@ -4003,7 +4275,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -4030,7 +4302,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -4138,7 +4410,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -4165,7 +4437,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -4369,6 +4641,228 @@ window.STAGES = {
   }
  ],
  "autres": [
+  {
+   "titre": "Data Scientist / AI Engineer / Analyste de données Confirmé - H/F",
+   "entreprise": "Extia",
+   "lieu": "Lille",
+   "url": "https://fr.jooble.org/desc/8612538099412077173",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Jooble",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Business Analyst Data senior H/F",
+   "entreprise": "NEXTON",
+   "lieu": "Lille",
+   "url": "https://fr.jooble.org/desc/-4837186505188807954",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Jooble",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data",
+    "niveau": "senior",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Data scientist – Intégration IA (N4) – Projet KISS\n                                        -",
+   "entreprise": "CDI, CDD, Freelance",
+   "lieu": "18 mois - 20k-40k € - 400-600 € - Paris, Île-de-France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/data-scientist",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Tech Lead Data\n                                        -",
+   "entreprise": "Freelance, CDI",
+   "lieu": "3 mois - Paris, Île-de-France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/lead-developer",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Consultant SAP MM/SD Retail (technico-fonctionnel – Master data article S/4HANA)\n                                        -",
+   "entreprise": "Freelance",
+   "lieu": "12 mois - 550-700 € - Lille, Hauts-de-France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-erp-ms-dynamics-oracle-sage-sap",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data",
+    "niveau": "",
+    "domaines": [
+     "e-commerce"
+    ]
+   }
+  },
+  {
+   "titre": "Data Support Analyst orienté Production / Data\n                                        -",
+   "entreprise": "Freelance",
+   "lieu": "36 mois - 400-550 € - Paris, France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-de-production",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data",
+    "niveau": "",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "INGENIEUR DATA (F/H)",
+   "entreprise": "PRIMAGAZ",
+   "lieu": "Courbevoie (92)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0AIxuXbjwqtxVAYaAQ6LR7akIjAuI8mSG_mhaHz_fN_uMlRrhq0cV9lCtL_Nhn-Gv6PpUC5LddifG9OKNSzSb7rXKbjGL7ibpl3S8wCv0uDOmnq6JfNPpCkoz1S1upw5YVZD0FJa0s8M40pkstf6VE1ngghu5e5ijlDhB6VbtCgBabRQs1YRhxLMRRs4Ai-CZ-n0HzoH-9Lianf6KvyLXFPoPrY-nl5tgEsXfnlOAD8L5D7sQyEJLtSXlENyKyFs2fT4Wb2worwHB18C6qJ--h50yqGT7C437BYi577s7NmvWWvwpiCNbdt1R-2MrmSdg87mdv4IqajIi-ByfVyEjHncuP57BgrMbZuOROcsGHefaP3xHk5x2U5sHglr9_fl-psTjexRP6bBKme3PYUjqgGW-M_D9DN65Dyroq3vWc-l0aDw00FO-w0ayN0JIer0HbCnfN9GKBpNbxyOYDJSYyvcYDD0DK6ZQfE8GLfRkv3rs1ONQW8TxrNeCxfo4dDfyimioj-aasvGeNJBVLvIklcxjHfn157goN2xB8Fazmt_JHL071ifexynpJYO5o-XJkIZHLH2-CJwNQqtCd5m8aFbY-9y9CcLUSYOfE9kiSVGAkYYwQu0eS3nUqI2CIyZWBaVEeA53sgNlGy-ZNCjEbE5hr23tlrd2qQ2gdWfDqlVVMvpUl8XnbmPerG6RyeoSgbtj9rH7WBfGdS8nIlERDWvRs3RheO0oRqdHt5RPEwlDrJRaDBSXVr4iknOE7XPTz82UVu_8-oGoEQBLfFkV-M62pY7VeJUbUZqRT_FeFTj0TbsK_0qmHdLf249TT0AtsC8ksh5aNAzQ%3D%3D&rm=2&xkcb=SoBQ6_M2bwLtR0wJkB0DbzkdCdPP&jsa=8851&camk=ethIe0s0hecI_8cCjxPZ-Q%3D%3D&tmtk=1k9g1okgtg9tk804&gdfvj=1&plid=indeed-jobalert&alid=6afed4c1f9a7c25ce61de027&fvj=1&g1tAS=true",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data_eng",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Scientist (h/f)",
+   "entreprise": "ADECCO",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://www.meteojob.com/jobs/58147202",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-11T15:43:36+00:00",
+   "premiere": "2026-12-11T15:43:36+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "",
+    "domaines": []
+   }
+  },
   {
    "titre": "Développeur(euse) Python expérimenté(e)",
    "entreprise": "SFEIR",
@@ -5090,7 +5584,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -5117,7 +5611,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T15:41:07+00:00",
+   "vu": "2026-12-11T15:43:36+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
