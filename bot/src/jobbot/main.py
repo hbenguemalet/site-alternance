@@ -125,7 +125,11 @@ def log_rejets(p: Profile, offers: list, rejected: list, retenues: list | None =
                      (o.location or "?")[:20], v.score)
     raisons = Counter(re.sub(r"\d+", "N", r.split(" (")[0])[:70] for _, r in rejected)
     log.info("[%s] raisons d'écart : %s", p.id, "; ".join(f"{n}× {r}" for r, n in raisons.most_common(8)))
-    echantillon = [(o, r) for o, r in rejected if o.source not in ("hellowork", "careers")][:25]
+    echantillon, vus = [], Counter()
+    for o, r in rejected:  # 6 exemples au plus par source (hors HelloWork et pages carrières)
+        if o.source not in ("hellowork", "careers") and vus[o.source] < 6:
+            vus[o.source] += 1
+            echantillon.append((o, r))
     for o, r in echantillon:
         log.info("[%s] écartée [%s] %s — %s — %s → %s", p.id, o.source, o.title[:60], (o.company or "?")[:25],
                  (o.location or "?")[:20], r[:90])
