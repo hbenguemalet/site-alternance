@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil alternance-data) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "meilleures": [
   {
    "titre": "Rejoignez notre Vivier de Data Analyst - Analytics Engineer - Data Engineer - Power Bi - Snowflake - Dbt H/F",
@@ -50,7 +50,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [
     "Power BI"
@@ -79,7 +79,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "dbt"
@@ -137,7 +137,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [
     "AWS"
@@ -166,7 +166,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -222,7 +222,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [
     "dbt"
@@ -368,7 +368,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-23T14:39:56+00:00",
    "outils": [
     "Python",
@@ -482,7 +482,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -509,7 +509,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -538,7 +538,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -565,7 +565,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -592,7 +592,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -619,7 +619,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -646,7 +646,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -673,7 +673,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -700,7 +700,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -754,7 +754,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -785,7 +785,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -812,7 +812,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "BigQuery",
@@ -842,7 +842,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -869,7 +869,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:36:48+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -896,7 +896,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [
     "GCP"
@@ -925,7 +925,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -952,7 +952,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -981,7 +981,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1008,7 +1008,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1280,7 +1280,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -1307,7 +1307,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -1334,7 +1334,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-05T07:39:47+00:00",
    "outils": [],
    "signaux": {
@@ -1666,7 +1666,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -1885,7 +1885,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-28T10:21:10+00:00",
    "outils": [],
    "signaux": {
@@ -2076,7 +2076,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-27T08:22:31+00:00",
    "outils": [],
    "signaux": {
@@ -2130,7 +2130,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2157,7 +2157,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2348,7 +2348,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2591,7 +2591,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2759,7 +2759,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2786,7 +2786,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [
     "Databricks"
@@ -2842,7 +2842,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2896,7 +2896,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2977,7 +2977,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [
     "GCP"
@@ -3035,7 +3035,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [],
    "signaux": {
@@ -3199,7 +3199,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3226,7 +3226,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3466,42 +3466,6 @@ window.STAGES = {
    }
   },
   {
-   "titre": "CDI - Senior Context & Analytics Engineer - Paris",
-   "entreprise": "Artefact",
-   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
-   "url": "https://job-boards.greenhouse.io/artefact/jobs/8951599002",
-   "contrat": "",
-   "etoile": true,
-   "salaire": "",
-   "site": "Greenhouse",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : 2027",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-11-25T15:48:03+00:00",
-   "premiere": "2026-11-19T17:11:07+00:00",
-   "outils": [
-    "SQL",
-    "Python",
-    "dbt",
-    "BigQuery",
-    "Snowflake",
-    "Databricks"
-   ],
-   "signaux": {
-    "contrat": "cdi",
-    "role": "analytics_eng",
-    "niveau": "senior",
-    "domaines": [
-     "finance"
-    ]
-   }
-  },
-  {
    "titre": "Lead Data Engineer - CDI Paris - Theodo Data & IA",
    "entreprise": "Theodo",
    "lieu": "Paris",
@@ -3518,7 +3482,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -3552,7 +3516,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3591,7 +3555,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3634,7 +3598,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3676,7 +3640,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3716,7 +3680,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3739,9 +3703,9 @@ window.STAGES = {
    }
   },
   {
-   "titre": "Data Analyst - Python & Streamlit (H/F)\n                                        -",
-   "entreprise": "Freelance",
-   "lieu": "6 mois - 400-450 € - Lille, Hauts-de-France",
+   "titre": "Data Engineer Python / Kafka / Flink - F/H\n                                        -",
+   "entreprise": "CDI, Freelance",
+   "lieu": "1 mois - Paris, France",
    "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python",
    "contrat": "",
    "etoile": true,
@@ -3755,16 +3719,424 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [
     "Python"
    ],
    "signaux": {
     "contrat": "inconnu",
+    "role": "data_eng",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst H/F",
+   "entreprise": "NEXTON",
+   "lieu": "Lille",
+   "url": "https://fr.jooble.org/desc/-7167433970795287024",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Jooble",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
     "role": "analyst",
     "niveau": "",
     "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst QC / Data Quality Control Tester (H/F)\n                                        -",
+   "entreprise": "Freelance",
+   "lieu": "12 mois - 400-550 € - La Défense, Île-de-France",
+   "url": "https://www.free-work.com/fr/tech-it/job-mission/data-analyst",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Freework",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Tech Lead Data Engineering Azure (F/H)",
+   "entreprise": "Michael Page",
+   "lieu": "Créteil (94)",
+   "url": "https://www.meteojob.com/jobs/58167711",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Azure"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data_eng",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Analyst",
+   "entreprise": "Artefact",
+   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
+   "url": "https://job-boards.greenhouse.io/artefact/jobs/8795537002",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : janvier 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "pandas",
+    "Power BI",
+    "Azure",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "analyst",
+    "niveau": "junior",
+    "domaines": [
+     "e-commerce",
+     "marketing",
+     "industrie",
+     "conseil"
+    ]
+   }
+  },
+  {
+   "titre": "Analytics Engineer",
+   "entreprise": "Dataiku",
+   "lieu": "France, Paris; United Kingdom, London",
+   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271324004",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Power BI",
+    "Looker",
+    "Snowflake"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analytics_eng",
+    "niveau": "",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Data Engineer",
+   "entreprise": "Alan",
+   "lieu": "Paris, France; Marseille, France; Bordeaux, France; Biarritz, France; Brussels, Belgium",
+   "url": "https://jobs.ashbyhq.com/alan/ff5b0060-3d47-4d4d-bbed-baef57e1a0d3",
+   "contrat": "FullTime",
+   "etoile": true,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "dbt",
+    "Airflow",
+    "Snowflake",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data_eng",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Senior Analytics Engineer — Care & Shipping",
+   "entreprise": "Back Market",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/backmarket/6cba42fb-3312-468d-89ae-23077b57644c",
+   "contrat": "FullTime",
+   "etoile": true,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "dbt",
+    "BigQuery"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analytics_eng",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Data Analyst - Business Performance UK & US",
+   "entreprise": "Back Market",
+   "lieu": "Paris / London / Bordeaux",
+   "url": "https://jobs.ashbyhq.com/backmarket/3f405891-e2e9-4943-877d-f9c97096908e",
+   "contrat": "FullTime",
+   "etoile": true,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "dbt",
+    "BigQuery"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Data Analyst - Seller Engagement",
+   "entreprise": "Back Market",
+   "lieu": "Paris / Bordeaux",
+   "url": "https://jobs.ashbyhq.com/backmarket/136133fe-bb2d-498d-ae0f-45d603697dab",
+   "contrat": "FullTime",
+   "etoile": true,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "marketing",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Data Analyst - Acquisition",
+   "entreprise": "Pennylane",
+   "lieu": "All France (remote) / Portugal (remote) / Paris offices / Germany (remote) / Italy / Spain (remote)",
+   "url": "https://jobs.ashbyhq.com/pennylane/a26bbade-e859-4fa9-8f6b-b6f19bb1747e",
+   "contrat": "FullTime",
+   "etoile": true,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "dbt"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": [
+     "marketing",
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Data Analyst (Maternity Cover / Temporary contract)",
+   "entreprise": "Vestiaire Collective",
+   "lieu": "Paris",
+   "url": "https://jobs.lever.co/vestiairecollective/eef0d028-8f21-4d44-993b-b3fd335f789b",
+   "contrat": "Fixed-term contract",
+   "etoile": true,
+   "salaire": "",
+   "site": "Lever",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Power BI",
+    "Looker"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": [
+     "e-commerce",
+     "produit",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Analytics Engineer",
+   "entreprise": "Vestiaire Collective",
+   "lieu": "Paris",
+   "url": "https://jobs.lever.co/vestiairecollective/6af3345e-4f53-4c8f-8f29-8ec16d17a123",
+   "contrat": "Permanent contract",
+   "etoile": true,
+   "salaire": "",
+   "site": "Lever",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "dbt",
+    "Airflow",
+    "BigQuery",
+    "Snowflake",
+    "ETL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analytics_eng",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "marketing",
+     "finance",
+     "industrie"
+    ]
    }
   },
   {
@@ -3838,7 +4210,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -3919,7 +4291,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -3946,7 +4318,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -3973,7 +4345,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4000,7 +4372,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4027,7 +4399,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
@@ -4056,7 +4428,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -4083,7 +4455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -4140,7 +4512,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-04T23:53:23+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-04T07:52:47+00:00",
    "outils": [],
    "signaux": {
@@ -4302,7 +4674,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -4329,7 +4701,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -4410,7 +4782,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -4437,7 +4809,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -4464,7 +4836,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-20T20:10:54+00:00",
    "outils": [
     "Snowflake",
@@ -4537,6 +4909,42 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Context & Analytics Engineer",
+   "entreprise": "Artefact",
+   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
+   "url": "https://job-boards.greenhouse.io/artefact/jobs/8951599002",
+   "contrat": "",
+   "etoile": true,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-11-19T17:11:07+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "dbt",
+    "BigQuery",
+    "Snowflake",
+    "Databricks"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analytics_eng",
+    "niveau": "",
+    "domaines": [
+     "finance"
+    ]
+   }
+  },
+  {
    "titre": "Tech Lead Google Cloud - CDI Paris - Theodo Data & IA",
    "entreprise": "Theodo",
    "lieu": "Paris",
@@ -4553,7 +4961,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "BigQuery",
@@ -4586,7 +4994,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -4623,7 +5031,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -4642,6 +5050,322 @@ window.STAGES = {
  ],
  "autres": [
   {
+   "titre": "ARCHITECTE DATA - Domaine Bancaire",
+   "entreprise": "Silkhom",
+   "lieu": "Montrouge (92)",
+   "url": "https://www.meteojob.com/jobs/58631057",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Platform Manager  (H/F)",
+   "entreprise": "Michael Page",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://www.meteojob.com/jobs/58167974",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data_eng",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Architecte Solution Data (H/F)",
+   "entreprise": "Michael Page",
+   "lieu": "Nanterre (92)",
+   "url": "https://www.meteojob.com/jobs/58167705",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Meteojob",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "AI Research Engineer - Datadog AI Research",
+   "entreprise": "Datadog",
+   "lieu": "Paris, France",
+   "url": "https://careers.datadoghq.com/detail/7194969/?gh_jid=7194969",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Technical Product Manager - Production Data Storage (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/doctolib/32937561-b1d9-4c45-963a-ff8f649ba8d9",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "data",
+    "niveau": "senior",
+    "domaines": [
+     "produit",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Engineering Manager – Data Transformation (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Python",
+    "dbt",
+    "Airflow",
+    "BigQuery",
+    "Snowflake",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": [
+     "produit",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Data Full Stack",
+   "entreprise": "Alan",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/alan/118f5ad8-5db5-48ec-940e-1a880b148f25",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Airflow",
+    "Snowflake"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Senior Data Scientist - Pricing",
+   "entreprise": "Back Market",
+   "lieu": "Paris / Barcelona",
+   "url": "https://jobs.ashbyhq.com/backmarket/9eae3809-5941-40d1-bc5a-9f1871618191",
+   "contrat": "FullTime",
+   "etoile": true,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Data Scientist - Applied Scientist",
+   "entreprise": "Vestiaire Collective",
+   "lieu": "Paris",
+   "url": "https://jobs.lever.co/vestiairecollective/a034a1cc-33be-4a61-9515-4f917c37856c",
+   "contrat": "Permanent contract",
+   "etoile": true,
+   "salaire": "",
+   "site": "Lever",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Docker",
+    "Airflow",
+    "Snowflake",
+    "Azure",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Platform Engineer - Data Storage",
+   "entreprise": "Brevo",
+   "lieu": "Paris, France",
+   "url": "https://jobs.lever.co/brevo/0a01fa98-5206-485b-ac29-8278068c5107",
+   "contrat": "Full-Time",
+   "etoile": false,
+   "salaire": "",
+   "site": "Lever",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 50,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": [
+     "marketing",
+     "industrie"
+    ]
+   }
+  },
+  {
    "titre": "Data Scientist / AI Engineer / Analyste de données Confirmé - H/F",
    "entreprise": "Extia",
    "lieu": "Lille",
@@ -4658,7 +5382,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4685,7 +5409,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4698,9 +5422,9 @@ window.STAGES = {
    }
   },
   {
-   "titre": "Data scientist – Intégration IA (N4) – Projet KISS\n                                        -",
-   "entreprise": "CDI, CDD, Freelance",
-   "lieu": "18 mois - 20k-40k € - 400-600 € - Paris, Île-de-France",
+   "titre": "Data Scientist\n                                        -",
+   "entreprise": "Freelance",
+   "lieu": "6 mois - 500 € - Paris, Île-de-France",
    "url": "https://www.free-work.com/fr/tech-it/job-mission/data-scientist",
    "contrat": "",
    "etoile": true,
@@ -4714,7 +5438,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4741,7 +5465,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4768,7 +5492,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4797,7 +5521,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4826,7 +5550,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4853,7 +5577,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4880,7 +5604,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -4917,7 +5641,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -5009,75 +5733,6 @@ window.STAGES = {
    }
   },
   {
-   "titre": "CDI - Senior Platform Engineer - Paris",
-   "entreprise": "Artefact",
-   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
-   "url": "https://job-boards.greenhouse.io/artefact/jobs/8951734002",
-   "contrat": "",
-   "etoile": false,
-   "salaire": "",
-   "site": "Greenhouse",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : 2027",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 40,
-   "vu": "2026-11-25T15:48:03+00:00",
-   "premiere": "2026-11-20T02:18:31+00:00",
-   "outils": [
-    "BigQuery",
-    "Snowflake",
-    "Databricks",
-    "Azure",
-    "AWS",
-    "GCP"
-   ],
-   "signaux": {
-    "contrat": "cdi",
-    "role": "dev",
-    "niveau": "senior",
-    "domaines": [
-     "industrie"
-    ]
-   }
-  },
-  {
-   "titre": "CDI - Product Engineer Manager - Paris",
-   "entreprise": "Artefact",
-   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
-   "url": "https://job-boards.greenhouse.io/artefact/jobs/8936455002",
-   "contrat": "",
-   "etoile": false,
-   "salaire": "",
-   "site": "Greenhouse",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : 2027",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 40,
-   "vu": "2026-11-25T15:48:03+00:00",
-   "premiere": "2026-11-19T17:11:07+00:00",
-   "outils": [
-    "Python"
-   ],
-   "signaux": {
-    "contrat": "cdi",
-    "role": "dev",
-    "niveau": "senior",
-    "domaines": [
-     "produit",
-     "industrie",
-     "public"
-    ]
-   }
-  },
-  {
    "titre": "CDI - Senior Product Engineer - Paris",
    "entreprise": "Artefact",
    "lieu": "9th arrondissement of Paris, 75009, Paris, France",
@@ -5127,7 +5782,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -5164,7 +5819,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5199,7 +5854,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5234,7 +5889,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5267,7 +5922,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5302,7 +5957,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5337,7 +5992,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5373,7 +6028,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -5410,7 +6065,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5444,7 +6099,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5480,7 +6135,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5516,7 +6171,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T14:59:11+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5568,6 +6223,1028 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Software Engineer",
+   "entreprise": "Artefact",
+   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
+   "url": "https://job-boards.greenhouse.io/artefact/jobs/8785345002",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : janvier 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "dbt",
+    "Docker",
+    "Azure",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "junior",
+    "domaines": [
+     "marketing",
+     "industrie",
+     "conseil"
+    ]
+   }
+  },
+  {
+   "titre": "Associate GenAI Engineer",
+   "entreprise": "Dataiku",
+   "lieu": "France, Paris; United Kingdom, London",
+   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271322004",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Azure",
+    "AWS"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "GenAI Engineer",
+   "entreprise": "Dataiku",
+   "lieu": "France, Paris; United Kingdom, London",
+   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271326004",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Azure",
+    "AWS"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Software Engineer, Understanding",
+   "entreprise": "Algolia",
+   "lieu": "Paris, France",
+   "url": "https://job-boards.greenhouse.io/algolia/jobs/6139133004",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Azure",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "General Accountant Lead & Analyst (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/doctolib/d288d7af-4f00-4040-bdd3-9a0441a3136d",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Excel",
+    "Looker"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "finance",
+     "industrie"
+    ],
+    "annees": 8
+   }
+  },
+  {
+   "titre": "Senior Machine Learning Engineer - Orchestration - Applied AI & LLMs (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/doctolib/1d9facd4-fdb3-4b4b-b4ce-4de9e2c6f9b0",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Senior ML Ops (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/doctolib/eceabcf7-23b5-4d2a-8460-d594ca068f87",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Python",
+    "Docker",
+    "BigQuery",
+    "Azure",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "senior",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior IA Inference Engineer (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/doctolib/394db854-2131-4a7e-8d3d-103af9975305",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Python",
+    "Docker",
+    "BigQuery",
+    "Azure",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "senior",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior ML Manager - Voice Team (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/doctolib/f2439e50-8f41-427e-b080-6ae99123433b",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Customer Engineering Team Manager - Paris ou Nantes (x/f/m)",
+   "entreprise": "Doctolib",
+   "lieu": "Paris / Nantes",
+   "url": "https://jobs.ashbyhq.com/doctolib/3797e001-420e-40ea-bc86-1ac72c3e1ee9",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Insurance Graduate Program",
+   "entreprise": "Alan",
+   "lieu": "Paris, France / Anywhere in France",
+   "url": "https://jobs.ashbyhq.com/alan/207a6ec4-1831-44a3-af4e-4ec42e7b7528",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "",
+    "domaines": [
+     "marketing",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Ops & Product Builder",
+   "entreprise": "Alan",
+   "lieu": "Paris, France; Lyon, France; Marseille, France; Bordeaux, France; Annecy, France",
+   "url": "https://jobs.ashbyhq.com/alan/53026bbb-ae54-4d96-8f7b-052c0b8b7b0e",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Excel"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Product Builder - Mo (AI health companion)",
+   "entreprise": "Alan",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/alan/3c8dfcd2-822e-419e-8c06-1cae00e08aa2",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "",
+    "domaines": [
+     "industrie",
+     "sante"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Revenue Ops",
+   "entreprise": "Alan",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/alan/e661ba98-945b-4760-873d-48b321f75fa4",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "marketing",
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Software Engineer - Circularity Order Lifecycle",
+   "entreprise": "Back Market",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/backmarket/7b4fe8c5-ee22-4bb6-b83b-5a26f151e45c",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "Docker",
+    "BigQuery",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "produit",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Advanced Seller Operation Manager",
+   "entreprise": "Back Market",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/backmarket/71957e1b-e3c9-4c13-af12-df350ff1c76c",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Power BI"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Head of Quality Performance",
+   "entreprise": "Back Market",
+   "lieu": "Paris / Bordeaux",
+   "url": "https://jobs.ashbyhq.com/backmarket/58dc2db7-e517-4b09-8aaf-fea5d687e716",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce"
+    ]
+   }
+  },
+  {
+   "titre": "Technical CRM Manager",
+   "entreprise": "Qonto",
+   "lieu": "Paris, France / Barcelona, Spain",
+   "url": "https://jobs.ashbyhq.com/qonto/8b5c2118-7f06-4582-82b2-3e70e6421f7b",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "marketing",
+     "finance"
+    ]
+   }
+  },
+  {
+   "titre": "Site Reliability Engineer (Platform) - remote friendly",
+   "entreprise": "Qonto",
+   "lieu": "Paris, France / Berlin, Germany / Milan, Italy / Belgrade, Serbia",
+   "url": "https://jobs.ashbyhq.com/qonto/47e64e26-220b-4fd2-ac55-140734f93b2e",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "",
+    "domaines": [
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior/Staff - Go Backend Engineer - remote friendly",
+   "entreprise": "Qonto",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/qonto/607074df-cc9f-4f48-94e7-6f19e983ee19",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "AWS"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": [
+     "produit",
+     "finance"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Underwriter",
+   "entreprise": "Qonto",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/qonto/d54a6986-b2e0-44d7-b544-cca7b0b9595e",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Strategy & Operations - Success Department",
+   "entreprise": "Pennylane",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/pennylane/a05bd77f-c888-4d45-a209-430283c8cd19",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "finance",
+     "conseil"
+    ]
+   }
+  },
+  {
+   "titre": "Manager Strategy & Operations - Success Department (H/F)",
+   "entreprise": "Pennylane",
+   "lieu": "Paris offices",
+   "url": "https://jobs.ashbyhq.com/pennylane/cb2e13ae-8d19-460e-b25d-617a288a294a",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "finance",
+     "conseil"
+    ]
+   }
+  },
+  {
+   "titre": "Strategy & Operations Analyst",
+   "entreprise": "Pennylane",
+   "lieu": "Paris",
+   "url": "https://jobs.ashbyhq.com/pennylane/22ed6f0a-53de-4e98-87f7-200bd17a7a45",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "",
+    "domaines": [
+     "marketing",
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Prudential Reporting & Banking Accountant H/F",
+   "entreprise": "Pennylane",
+   "lieu": "All France (remote) / Paris",
+   "url": "https://jobs.ashbyhq.com/pennylane/b18abc72-a9ce-4cdd-b356-45209a202d62",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SAS"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": [
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Product Manager - Bookkeeping",
+   "entreprise": "Pennylane",
+   "lieu": "Paris / Espagne / Germany (remote) / France",
+   "url": "https://jobs.ashbyhq.com/pennylane/70c27e0e-8521-4f5e-807a-53fd367fab3b",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "produit",
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Backend Engineer",
+   "entreprise": "Ledger",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/ledger/802e6373-8b58-4a64-b30a-74f7e84ee00c",
+   "contrat": "FullTime",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "senior",
+    "domaines": [
+     "marketing",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "FP&A Specialist (Topline and Deal approval)",
+   "entreprise": "Malt",
+   "lieu": "Paris",
+   "url": "https://jobs.lever.co/malt/405e6ede-71a8-4232-b887-fc8e81e850dd",
+   "contrat": "FR Executive/Cadre",
+   "etoile": false,
+   "salaire": "",
+   "site": "Lever",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Excel",
+    "Looker"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "",
+    "domaines": [
+     "e-commerce",
+     "marketing",
+     "finance",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Senior Machine Learning Researcher",
+   "entreprise": "Malt",
+   "lieu": "Paris / Lyon / London",
+   "url": "https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0",
+   "contrat": "FR Executive/Cadre",
+   "etoile": false,
+   "salaire": "",
+   "site": "Lever",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL",
+    "Python",
+    "BigQuery"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "scientist",
+    "niveau": "senior",
+    "domaines": [
+     "e-commerce",
+     "produit",
+     "marketing",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "API Engineer (H/F)",
+   "entreprise": "Withings",
+   "lieu": "Issy-les-Moulineaux, France",
+   "url": "https://apply.workable.com/j/93338529AD",
+   "contrat": "Full-time",
+   "etoile": false,
+   "salaire": "",
+   "site": "Workable",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "",
+    "domaines": [
+     "industrie",
+     "sante"
+    ]
+   }
+  },
+  {
+   "titre": "Technical Project Manager, Clinical & Regulatory Affairs",
+   "entreprise": "Withings",
+   "lieu": "Issy-les-Moulineaux, France",
+   "url": "https://apply.workable.com/j/4E398C68FC",
+   "contrat": "Full-time",
+   "etoile": false,
+   "salaire": "",
+   "site": "Workable",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-12-12T07:42:33+00:00",
+   "outils": [
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "autre",
+    "niveau": "senior",
+    "domaines": [
+     "sante",
+     "public"
+    ]
+   }
+  },
+  {
    "titre": "Alternance - Web Analyst H/F",
    "entreprise": "PRO BTP GROUPE",
    "lieu": "Vincennes (94)",
@@ -5611,7 +7288,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2026-12-12T07:42:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -5646,6 +7323,75 @@ window.STAGES = {
     "role": "data",
     "niveau": "",
     "domaines": []
+   }
+  },
+  {
+   "titre": "Platform Engineer",
+   "entreprise": "Artefact",
+   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
+   "url": "https://job-boards.greenhouse.io/artefact/jobs/8951734002",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-11-20T02:18:31+00:00",
+   "outils": [
+    "BigQuery",
+    "Snowflake",
+    "Databricks",
+    "Azure",
+    "AWS",
+    "GCP"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Product Engineer",
+   "entreprise": "Artefact",
+   "lieu": "9th arrondissement of Paris, 75009, Paris, France",
+   "url": "https://job-boards.greenhouse.io/artefact/jobs/8936455002",
+   "contrat": "",
+   "etoile": false,
+   "salaire": "",
+   "site": "Greenhouse",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-12T07:42:33+00:00",
+   "premiere": "2026-11-19T17:11:07+00:00",
+   "outils": [
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "inconnu",
+    "role": "dev",
+    "niveau": "",
+    "domaines": [
+     "produit",
+     "industrie",
+     "public"
+    ]
    }
   }
  ],
@@ -5692,7 +7438,7 @@ window.STAGES = {
   "Roquette": "https://www.roquette.com/careers",
   "Capgemini": "https://www.capgemini.com/fr-fr/carrieres/",
   "Sopra Steria": "https://jobs.soprasteria.com/",
-  "Keyrus": "https://jobs.keyrus.consulting",
+  "Keyrus": "https://jobs.keyrus.com/",
   "Onepoint": "https://www.groupeonepoint.com/fr/nous-rejoindre/",
   "CGI": "https://www.cgi.com/france/fr-fr/recrute/carrieres-faq",
   "SFEIR": "https://www.sfeir.com/carrieres/",
