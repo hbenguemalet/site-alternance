@@ -34,6 +34,38 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Data Analyst - Data Engineer Qualité des Données SQL Python H/F",
+   "entreprise": "Cabinet EKINOX",
+   "lieu": "Paris 13e - 75",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84379034.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "45 000 - 65 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-14T20:12:33+00:00",
+   "premiere": "2026-12-14T20:12:33+00:00",
+   "outils": [
+    "SQL",
+    "Python"
+   ],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": [
+     "conseil"
+    ]
+   }
+  },
+  {
    "titre": "Data Analyst Power Bi et Anaplan H/F",
    "entreprise": "Bouygues Telecom",
    "lieu": "Meudon - 92",
@@ -50,7 +82,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [
     "Power BI"
@@ -79,7 +111,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "dbt"
@@ -137,7 +169,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [
     "AWS"
@@ -166,7 +198,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -368,7 +400,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-23T14:39:56+00:00",
    "outils": [
     "Python",
@@ -439,6 +471,62 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Data Analyst Confirmé - Voix du Client H/F",
+   "entreprise": "Direct assurance",
+   "lieu": "Suresnes - 92",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84386838.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-14T20:12:33+00:00",
+   "premiere": "2026-12-14T20:12:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "analyst",
+    "niveau": "senior",
+    "domaines": [
+     "finance"
+    ]
+   }
+  },
+  {
+   "titre": "Data Engineer - Semarchy H/F",
+   "entreprise": "Audensiel Technologies",
+   "lieu": "Lille - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86467210.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "35 000 - 55 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2026-12-14T20:12:33+00:00",
+   "premiere": "2026-12-14T20:12:33+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data_eng",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
    "titre": "Data Analyst Data & ai Senior - CDI H/F",
    "entreprise": "Talan",
    "lieu": "Paris - 75",
@@ -455,7 +543,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-13T13:22:39+00:00",
    "outils": [],
    "signaux": {
@@ -482,7 +570,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [],
    "signaux": {
@@ -509,177 +597,13 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:39:00+00:00",
    "outils": [],
    "signaux": {
     "contrat": "cdi",
     "role": "analyst",
     "niveau": "",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyst – Alternance (H/F) ou stage (H/F)",
-   "entreprise": "Kaischool",
-   "lieu": "Fontenay-sous-Bois (94)",
-   "url": "https://fr.indeed.com/viewjob?jk=f6f0c610957ab496",
-   "contrat": "",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-12T07:42:33+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyst - Energie Alternance H/F",
-   "entreprise": "aivancity",
-   "lieu": "Villejuif - 94",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86189332.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "954,50 - 1 823,03 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": [
-     "industrie"
-    ]
-   }
-  },
-  {
-   "titre": "Data Analyst - Secteur Aéronautique Alternance H/F",
-   "entreprise": "aivancity",
-   "lieu": "Villejuif - 94",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86189328.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "954,50 - 1 823,03 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyst - Logiciel Alternance H/F",
-   "entreprise": "aivancity",
-   "lieu": "Villejuif - 94",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86189348.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "954,50 - 1 823,03 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyst Alternance H/F",
-   "entreprise": "aivancity",
-   "lieu": "Villejuif - 94",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86189304.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "954,50 - 1 823,03 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyst - BTP Alternance H/F",
-   "entreprise": "aivancity",
-   "lieu": "Villejuif - 94",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86189321.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "954,50 - 1 823,03 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
     "domaines": []
    }
   },
@@ -707,33 +631,6 @@ window.STAGES = {
     "contrat": "cdi",
     "role": "analyst",
     "niveau": "senior",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Engineer Junior (H/F) - Alternance",
-   "entreprise": "IEF2I Education",
-   "lieu": "Paris (75)",
-   "url": "https://www.meteojob.com/jobs/58130135",
-   "contrat": "",
-   "etoile": true,
-   "salaire": "",
-   "site": "Meteojob",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-13T13:22:39+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "data_eng",
-    "niveau": "junior",
     "domaines": []
    }
   },
@@ -781,7 +678,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -808,7 +705,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -839,7 +736,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -866,7 +763,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "BigQuery",
@@ -950,7 +847,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [
     "GCP"
@@ -979,7 +876,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -1006,7 +903,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1035,7 +932,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1280,7 +1177,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-09T16:32:56+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-06T13:24:42+00:00",
    "outils": [],
    "signaux": {
@@ -1334,7 +1231,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -1388,7 +1285,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-05T07:39:47+00:00",
    "outils": [],
    "signaux": {
@@ -1506,33 +1403,6 @@ window.STAGES = {
    "signaux": {
     "contrat": "cdi",
     "role": "data_eng",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Alternance - Data Analyst H/F",
-   "entreprise": "MBWAY Lille",
-   "lieu": "Marcq-en-Barœul - 59",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83966879.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "504,10 - 1 867,02 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-03T11:29:40+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
     "niveau": "junior",
     "domaines": []
    }
@@ -1720,7 +1590,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -1896,33 +1766,6 @@ window.STAGES = {
    }
   },
   {
-   "titre": "Data Engineer H/F",
-   "entreprise": "Lille - 59",
-   "lieu": "Lille - 59",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85944555.html",
-   "contrat": "CDI",
-   "etoile": true,
-   "salaire": "",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-09T16:32:56+00:00",
-   "premiere": "2026-11-28T18:54:41+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "cdi",
-    "role": "data_eng",
-    "niveau": "",
-    "domaines": []
-   }
-  },
-  {
    "titre": "Data Analyst Sénior H/F",
    "entreprise": "RH Performances 59",
    "lieu": "Paris - 75",
@@ -1939,7 +1782,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-28T10:21:10+00:00",
    "outils": [],
    "signaux": {
@@ -2114,33 +1957,6 @@ window.STAGES = {
    }
   },
   {
-   "titre": "Data Analyst - BTS Sio - Alternance H/F",
-   "entreprise": "IMC Alternance",
-   "lieu": "Courbevoie - 92",
-   "url": "https://www.hellowork.com/fr-fr/emplois/81746493.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "802,82 - 1 867,01 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-13T13:22:39+00:00",
-   "premiere": "2026-11-27T08:22:31+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
    "titre": "Data Engineer H/F",
    "entreprise": "Akkodis",
    "lieu": "Lille - 59",
@@ -2184,7 +2000,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2402,7 +2218,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2645,7 +2461,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2813,7 +2629,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2840,7 +2656,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [
     "Databricks"
@@ -2896,7 +2712,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2923,7 +2739,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2950,7 +2766,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -3004,7 +2820,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-09T16:32:56+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [],
    "signaux": {
@@ -3031,7 +2847,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [
     "GCP"
@@ -3143,7 +2959,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-09T16:32:56+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3197,7 +3013,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-09T16:32:56+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3253,7 +3069,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3280,7 +3096,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3428,33 +3244,6 @@ window.STAGES = {
    }
   },
   {
-   "titre": "Data Analyst Junior en Alternance H/F",
-   "entreprise": "Paris - 75",
-   "lieu": "Paris - 75",
-   "url": "https://www.hellowork.com/fr-fr/emplois/77025365.html",
-   "contrat": "Alternance",
-   "etoile": true,
-   "salaire": "1 823,03 € / mois",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-05T23:13:55+00:00",
-   "premiere": "2026-11-20T11:30:47+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
    "titre": "Business Data Analyste H/F",
    "entreprise": "Rhapsodie Gestion",
    "lieu": "Paris - 75",
@@ -3500,7 +3289,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -3534,7 +3323,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3573,7 +3362,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3616,7 +3405,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3658,7 +3447,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3698,7 +3487,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3737,7 +3526,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-14T05:01:23+00:00",
    "outils": [
     "Python",
@@ -3796,7 +3585,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-14T05:01:23+00:00",
    "outils": [],
    "signaux": {
@@ -3823,7 +3612,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [],
    "signaux": {
@@ -3904,7 +3693,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Azure"
@@ -3933,7 +3722,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -3973,7 +3762,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4008,7 +3797,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4043,7 +3832,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4064,7 +3853,7 @@ window.STAGES = {
   {
    "titre": "Senior Data Analyst - Business Performance UK & US",
    "entreprise": "Back Market",
-   "lieu": "Paris / London / Bordeaux",
+   "lieu": "Paris / Bordeaux",
    "url": "https://jobs.ashbyhq.com/backmarket/3f405891-e2e9-4943-877d-f9c97096908e",
    "contrat": "FullTime",
    "etoile": true,
@@ -4078,7 +3867,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4113,7 +3902,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4147,7 +3936,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4182,7 +3971,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4218,7 +4007,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4312,7 +4101,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4420,7 +4209,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4447,7 +4236,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4474,7 +4263,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4530,7 +4319,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -4614,7 +4403,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-04T07:52:47+00:00",
    "outils": [],
    "signaux": {
@@ -4776,7 +4565,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -4803,7 +4592,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -4884,7 +4673,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -4911,7 +4700,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -4938,7 +4727,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-20T20:10:54+00:00",
    "outils": [
     "Snowflake",
@@ -5000,7 +4789,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T20:32:09+00:00",
    "outils": [
     "SQL",
@@ -5099,7 +4888,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "BigQuery",
@@ -5132,7 +4921,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5169,7 +4958,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5204,7 +4993,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-14T05:01:23+00:00",
    "outils": [],
    "signaux": {
@@ -5231,7 +5020,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [],
    "signaux": {
@@ -5258,7 +5047,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [],
    "signaux": {
@@ -5285,7 +5074,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [],
    "signaux": {
@@ -5312,7 +5101,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -5341,7 +5130,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -5373,7 +5162,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -5410,7 +5199,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5442,7 +5231,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5475,7 +5264,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5514,7 +5303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5547,7 +5336,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -5574,7 +5363,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -5603,7 +5392,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -5742,7 +5531,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -5769,7 +5558,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -5806,7 +5595,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -5914,7 +5703,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -5951,7 +5740,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5986,7 +5775,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6021,7 +5810,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6054,7 +5843,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6089,7 +5878,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6124,7 +5913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6160,7 +5949,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6197,7 +5986,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -6231,7 +6020,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -6267,7 +6056,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -6303,7 +6092,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -6322,14 +6111,14 @@ window.STAGES = {
    }
   },
   {
-   "titre": "Credit Strategy Manager (F/H)",
-   "entreprise": "Younited",
+   "titre": "Senior Strategy & Operations",
+   "entreprise": "Pennylane",
    "lieu": "Paris",
-   "url": "https://jobs.lever.co/younited/0375e23a-be01-4720-9700-17066db7faa6",
-   "contrat": "CDI",
+   "url": "https://jobs.ashbyhq.com/pennylane/3ae41bb1-73c8-417a-a1ab-2e99b16263f9",
+   "contrat": "FullTime",
    "etoile": false,
    "salaire": "",
-   "site": "Lever",
+   "site": "Ashby",
    "pourquoi": [],
    "note": null,
    "infos": [
@@ -6337,18 +6126,17 @@ window.STAGES = {
     "Rythme : non précisé",
     "Durée : non précisée"
    ],
-   "score": 40,
-   "vu": "2026-11-23T08:58:59+00:00",
-   "premiere": "2026-11-19T17:11:07+00:00",
+   "score": 30,
+   "vu": "2026-12-14T20:12:33+00:00",
+   "premiere": "2026-12-14T20:12:33+00:00",
    "outils": [
     "SQL"
    ],
    "signaux": {
-    "contrat": "cdi",
+    "contrat": "inconnu",
     "role": "autre",
     "niveau": "senior",
     "domaines": [
-     "marketing",
      "finance",
      "industrie"
     ]
@@ -6371,7 +6159,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [
     "SQL",
@@ -6409,7 +6197,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-13T00:02:44+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [
     "BigQuery",
@@ -6445,7 +6233,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6484,7 +6272,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6518,7 +6306,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6552,7 +6340,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6587,7 +6375,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Excel",
@@ -6621,7 +6409,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -6650,7 +6438,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -6686,7 +6474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -6722,7 +6510,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -6751,7 +6539,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -6780,7 +6568,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -6812,7 +6600,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6842,7 +6630,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -6874,7 +6662,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -6907,7 +6695,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6977,7 +6765,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7008,7 +6796,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7074,7 +6862,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7107,7 +6895,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7139,7 +6927,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7171,7 +6959,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [],
    "signaux": {
@@ -7201,7 +6989,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7266,7 +7054,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7299,7 +7087,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7331,7 +7119,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7367,7 +7155,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7403,7 +7191,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7494,7 +7282,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-14T05:01:23+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -7584,7 +7372,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-13T13:22:39+00:00",
+   "vu": "2026-12-14T20:12:33+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python"
@@ -7697,5 +7485,1607 @@ window.STAGES = {
   "Métropole Européenne de Lille": "https://www.lillemetropole.fr/recrutement",
   "CHU de Lille": "https://www.uneplacepourtoi.chu-lille.fr/",
   "Région Hauts-de-France": "https://www.hautsdefrance.fr/offres-emploi/"
- }
+ },
+ "recruteurs": [
+  {
+   "nom": "MENSSANA",
+   "ville": "lille",
+   "adresse": "5B rue de la Renaissance 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "94269775600016",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/94269775600016/menssana",
+   "site": ""
+  },
+  {
+   "nom": "RIPPLE DIGITAL",
+   "ville": "lille",
+   "adresse": "63 RUE LEON GAMBETTA (LILLE) 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "95178383600046",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/95178383600046/ripple-digital",
+   "site": ""
+  },
+  {
+   "nom": "ASKYM",
+   "ville": "lille",
+   "adresse": "41 RUE JACQUEMARS GIELEE 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "10598716800017",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10598716800017/askym",
+   "site": ""
+  },
+  {
+   "nom": "ZULEMA SYSTEMS AI",
+   "ville": "lille",
+   "adresse": "41 rue Jacquemars Gielee 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "99148319900014",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/99148319900014/zulema-consulting",
+   "site": ""
+  },
+  {
+   "nom": "WID'OP",
+   "ville": "lille",
+   "adresse": "144 rue Nationale 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "6-9",
+   "siret": "52015052500035",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52015052500035/wid-op",
+   "site": ""
+  },
+  {
+   "nom": "VISIOTALENT",
+   "ville": "lille",
+   "adresse": "7 RUE DE L HOPITAL MILITAIRE 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "10-19",
+   "siret": "80011165000043",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/80011165000043/19-d",
+   "site": ""
+  },
+  {
+   "nom": "MAC PHONE",
+   "ville": "lille",
+   "adresse": "3 place de la Nouvelle Aventure 59000 LILLE",
+   "secteur": "Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé",
+   "taille": "0-0",
+   "siret": "98984752000016",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98984752000016/mac-phone",
+   "site": ""
+  },
+  {
+   "nom": "ANTENIA",
+   "ville": "lille",
+   "adresse": "89 RUE NATIONALE 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "20-49",
+   "siret": "50093345200046",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/50093345200046/antenia",
+   "site": ""
+  },
+  {
+   "nom": "MOBILE HOUSE",
+   "ville": "lille",
+   "adresse": "26 PLACE DE LA NOUVELLE AVENTURE 59000 LILLE",
+   "secteur": "Réparation de produits électroniques grand public",
+   "taille": "1-2",
+   "siret": "79452994100013",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79452994100013/mobile-house",
+   "site": ""
+  },
+  {
+   "nom": "SARL JDS WEB",
+   "ville": "lille",
+   "adresse": "23 RUE JULES LEFEBVRE 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "6-9",
+   "siret": "82168331500039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82168331500039/wapiti-agency",
+   "site": ""
+  },
+  {
+   "nom": "COQLIQO",
+   "ville": "lille",
+   "adresse": "13 RUE GOSSELET 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "20-49",
+   "siret": "51211353100044",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51211353100044/coqliqo",
+   "site": ""
+  },
+  {
+   "nom": "ARCANE AGENCY",
+   "ville": "lille",
+   "adresse": "19 rue d Amiens 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "82272592500066",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82272592500066/arcane-agency",
+   "site": ""
+  },
+  {
+   "nom": "DIGITAL PRISMA PLAYERS",
+   "ville": "lille",
+   "adresse": "19 RUE D'AMIENS 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "89371274500064",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/89371274500064/digital-prisma-players",
+   "site": ""
+  },
+  {
+   "nom": "GEIE GECOTTI-PE : GROUPEMENT EUROPEEN PO",
+   "ville": "lille",
+   "adresse": "15 rue du Palais Rihour 59800 LILLE",
+   "secteur": "Activités des organisations et organismes extraterritoriaux",
+   "taille": "100-199",
+   "siret": "45138228700030",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/45138228700030/geie-gecotti-pe-groupement-europeen-po",
+   "site": ""
+  },
+  {
+   "nom": "SNCF CONNECT & TECH SERVICES",
+   "ville": "lille",
+   "adresse": "19 RUE D'AMIENS 59800 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "50-99",
+   "siret": "48381561900125",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/48381561900125/sncf-connect-tech-services",
+   "site": ""
+  },
+  {
+   "nom": "DERNIER CRI",
+   "ville": "lille",
+   "adresse": "19 RUE D'AMIENS 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "20-49",
+   "siret": "52467126000122",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52467126000122/dernier-cri",
+   "site": ""
+  },
+  {
+   "nom": "HAYS SERVICES",
+   "ville": "lille",
+   "adresse": "rue du Palais Rihour 59800 LILLE",
+   "secteur": "Autres activités informatiques",
+   "taille": "0-0",
+   "siret": "53329783400186",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/53329783400186/hays-services",
+   "site": ""
+  },
+  {
+   "nom": "INETUM",
+   "ville": "lille",
+   "adresse": "17 RUE EDOUARD DELESALLE 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "1000-1999",
+   "siret": "38536571300069",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/38536571300069/inetum",
+   "site": ""
+  },
+  {
+   "nom": "SKELLO",
+   "ville": "lille",
+   "adresse": "59 rue Nationale 59800 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "82027595600044",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82027595600044/skello",
+   "site": ""
+  },
+  {
+   "nom": "INETUM",
+   "ville": "lille",
+   "adresse": "238 rue Pierre Mauroy 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "38536571300945",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/38536571300945/inetum",
+   "site": ""
+  },
+  {
+   "nom": "DHOLL STUDIO",
+   "ville": "lille",
+   "adresse": "25 rue de la Justice 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "10266299600010",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10266299600010/dholl-studio",
+   "site": ""
+  },
+  {
+   "nom": "EFFECT SOFTWARE",
+   "ville": "lille",
+   "adresse": "34 boulevard Jean Baptiste Lebas 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "6-9",
+   "siret": "45360944800049",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/45360944800049/effect-software",
+   "site": ""
+  },
+  {
+   "nom": "W HUB",
+   "ville": "lille",
+   "adresse": "59000 Lille",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "93339743200057",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93339743200057/w-hub",
+   "site": ""
+  },
+  {
+   "nom": "SNCF VOYAGEURS",
+   "ville": "lille",
+   "adresse": "59000 Lille",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "0-0",
+   "siret": "51903758412830",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51903758412830/sncf-voyageurs",
+   "site": ""
+  },
+  {
+   "nom": "DAILYN",
+   "ville": "lille",
+   "adresse": "6 RUE JEAN ROISIN 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "84012925800058",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/84012925800058/dailyn",
+   "site": ""
+  },
+  {
+   "nom": "CUSTOMS BRIDGE",
+   "ville": "lille",
+   "adresse": "76 boulevard Jean Baptiste Lebas 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "10-19",
+   "siret": "89072553400030",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/89072553400030/customs-bridge",
+   "site": ""
+  },
+  {
+   "nom": "DE PARTICULIER A PARTICULIER - EDITIONS",
+   "ville": "lille",
+   "adresse": "7 RUE NATIONALE 59000 LILLE",
+   "secteur": "Portails Internet",
+   "taille": "3-5",
+   "siret": "30455515400307",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/30455515400307/de-particulier-a-particulier-editions",
+   "site": ""
+  },
+  {
+   "nom": "SCANDALE",
+   "ville": "lille",
+   "adresse": "114 rue Pierre Mauroy 59800 LILLE",
+   "secteur": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
+   "taille": "0-0",
+   "siret": "99332060500013",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/99332060500013/scandale",
+   "site": ""
+  },
+  {
+   "nom": "ALGOCAT",
+   "ville": "lille",
+   "adresse": "34 place du General De Gaulle 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "91900356600024",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91900356600024/algocat",
+   "site": ""
+  },
+  {
+   "nom": "TIMED",
+   "ville": "lille",
+   "adresse": "34 place du General De Gaulle 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "91140426700021",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91140426700021/timed",
+   "site": ""
+  },
+  {
+   "nom": "CARBON MAPS",
+   "ville": "lille",
+   "adresse": "34 place du General De Gaulle 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "92226048400022",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92226048400022/carbon-maps",
+   "site": ""
+  },
+  {
+   "nom": "ALTER WAY",
+   "ville": "lille",
+   "adresse": "7 BOULEVARD LOUIS XIV 59800 LILLE",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "0-0",
+   "siret": "49093230800102",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/49093230800102/alter-way",
+   "site": ""
+  },
+  {
+   "nom": "EDENRED FRANCE",
+   "ville": "lille",
+   "adresse": "7 RUE DES AUGUSTINS 59800 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "6-9",
+   "siret": "39336513500457",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/39336513500457/edenred-france",
+   "site": ""
+  },
+  {
+   "nom": "ZAC COLLECTIONS",
+   "ville": "lille",
+   "adresse": "35 rue Basse 59800 LILLE",
+   "secteur": "Fabrication de lunettes",
+   "taille": "6-9",
+   "siret": "91891248600027",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91891248600027/zac-collections",
+   "site": ""
+  },
+  {
+   "nom": "UPSCALE INNOVATIONS",
+   "ville": "lille",
+   "adresse": "3 rue d Armentieres 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "1-2",
+   "siret": "92779375200019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92779375200019/upscale-innovations",
+   "site": ""
+  },
+  {
+   "nom": "MOBILE HOUSE",
+   "ville": "lille",
+   "adresse": "57 rue Faidherbe 59800 LILLE",
+   "secteur": "Réparation d'ordinateurs et d'équipements périphériques",
+   "taille": "0-0",
+   "siret": "10219780300012",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10219780300012/mh-digital",
+   "site": ""
+  },
+  {
+   "nom": "SNCF LILLE PL DE LA GARE",
+   "ville": "lille",
+   "adresse": "place de la Gare 59800 LILLE",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "50-99",
+   "siret": "55204944702127",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/55204944702127/societe-nationale-sncf",
+   "site": ""
+  },
+  {
+   "nom": "WOUARF SARL",
+   "ville": "lille",
+   "adresse": "12 RUE DE WEPPES 59800 LILLE",
+   "secteur": "Fabrication d'ordinateurs et d'équipements périphériques",
+   "taille": "50-99",
+   "siret": "44974266700024",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44974266700024/wouarf-sarl",
+   "site": ""
+  },
+  {
+   "nom": "SOCIETE NATIONALE SNCF",
+   "ville": "lille",
+   "adresse": "16 rue de Tournai 59800 LILLE",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "0-0",
+   "siret": "55204944722067",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/55204944722067/societe-nationale-sncf",
+   "site": ""
+  },
+  {
+   "nom": "SNCF VOYAGEURS",
+   "ville": "lille",
+   "adresse": "Rue de Tournai 59777 Lille",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "0-0",
+   "siret": "51903758411790",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51903758411790/sncf-voyageurs",
+   "site": ""
+  },
+  {
+   "nom": "DYNATRUST",
+   "ville": "lille",
+   "adresse": "14 RUE DU VIEUX FAUBOURG 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "91815642300041",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91815642300041/dynatrust",
+   "site": ""
+  },
+  {
+   "nom": "SNCF VOYAGEURS",
+   "ville": "lille",
+   "adresse": "1 place des Buisses 59800 LILLE",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "0-0",
+   "siret": "51903758411774",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51903758411774/sncf-voyageurs",
+   "site": ""
+  },
+  {
+   "nom": "SECRETARIAT GENERAL POUR L'ADMINISTRATION DU MINISTERE DE L'INTERIEUR NORD",
+   "ville": "lille",
+   "adresse": "2 BOULEVARD DE STRASBOURG 59000 LILLE",
+   "secteur": "Activités d'ordre public et de sécurité",
+   "taille": "0-0",
+   "siret": "13002031600159",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/13002031600159/secretariat-general-pour-l-administration-du-ministere-de-l-interieur-nord",
+   "site": ""
+  },
+  {
+   "nom": "WIIISDOM FRANCE",
+   "ville": "lille",
+   "adresse": "63 place Saint Hubert 59800 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "20-49",
+   "siret": "81455360800039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81455360800039/wiiisdom-france",
+   "site": ""
+  },
+  {
+   "nom": "SQUAD",
+   "ville": "lille",
+   "adresse": "12 place Saint Hubert 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "52787340000230",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52787340000230/squad",
+   "site": ""
+  },
+  {
+   "nom": "ILLUMIN WEB",
+   "ville": "lille",
+   "adresse": "12 place Saint Hubert 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "10166313600014",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10166313600014/illumin-web",
+   "site": ""
+  },
+  {
+   "nom": "XB4 CONSULTING",
+   "ville": "lille",
+   "adresse": "10 rue Michel Servet 59000 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "1-2",
+   "siret": "92971117400011",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92971117400011/xb4-consulting-france",
+   "site": ""
+  },
+  {
+   "nom": "LDLC",
+   "ville": "lille",
+   "adresse": "100 AVENUE WILLY BRANDT 59777 LILLE",
+   "secteur": "Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé",
+   "taille": "0-0",
+   "siret": "81917930000382",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81917930000382/ldlc",
+   "site": ""
+  },
+  {
+   "nom": "SAFERCY",
+   "ville": "lille",
+   "adresse": "207 AVENUE WILLY BRANDT 59777 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "93903337900016",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93903337900016/safercy",
+   "site": ""
+  },
+  {
+   "nom": "SNCF LILLE 11 PRV DE ROTTERDAM",
+   "ville": "lille",
+   "adresse": "11 parvis de Rotterdam 59777 LILLE",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "250-499",
+   "siret": "55204944704453",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/55204944704453/societe-nationale-sncf",
+   "site": ""
+  },
+  {
+   "nom": "SNCF VOYAGEURS",
+   "ville": "lille",
+   "adresse": "11 parvis de Rotterdam 59777 LILLE",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "0-0",
+   "siret": "51903758413739",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51903758413739/sncf-voyageurs",
+   "site": ""
+  },
+  {
+   "nom": "PIIVO FRANCE",
+   "ville": "lille",
+   "adresse": "111 rue Berthe Morisot 59800 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "93881675800016",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93881675800016/piivo-france",
+   "site": ""
+  },
+  {
+   "nom": "ORYJIN",
+   "ville": "lille",
+   "adresse": "612 rue de la Chaude Riviere 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "94268945600013",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/94268945600013/oryjin",
+   "site": ""
+  },
+  {
+   "nom": "ARMONIE",
+   "ville": "lille",
+   "adresse": "612 rue de la Chaude Riviere 59800 LILLE",
+   "secteur": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
+   "taille": "0-0",
+   "siret": "52849125100062",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52849125100062/armonie",
+   "site": ""
+  },
+  {
+   "nom": "WEBNET",
+   "ville": "lille",
+   "adresse": "55 rue de Luxembourg 59777 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "40382187900133",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/40382187900133/webnet",
+   "site": ""
+  },
+  {
+   "nom": "VALIUZ",
+   "ville": "lille",
+   "adresse": "67 rue de Luxembourg 59777 LILLE",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "6-9",
+   "siret": "81746080100043",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81746080100043/valiuz",
+   "site": ""
+  },
+  {
+   "nom": "DALT SILICON SALAD",
+   "ville": "lille",
+   "adresse": "62 RUE SAINT-SEBASTIEN 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "20-49",
+   "siret": "50535426600049",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/50535426600049/dalt",
+   "site": ""
+  },
+  {
+   "nom": "NATRAN",
+   "ville": "lille",
+   "adresse": "38 Allée Vauban 59110 La Madeleine",
+   "secteur": "Transports par conduites",
+   "taille": "50-99",
+   "siret": "44011762001456",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44011762001456/natran",
+   "site": ""
+  },
+  {
+   "nom": "RTE RESEAU DE TRANSPORT D ELECTRICITE",
+   "ville": "lille",
+   "adresse": "247 Allée Francine Cockenpot 59800 Lille",
+   "secteur": "Transport d'électricité",
+   "taille": "0-0",
+   "siret": "44461925802623",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44461925802623/rte-reseau-de-transport-d-electricite",
+   "site": ""
+  },
+  {
+   "nom": "NEXEDI",
+   "ville": "lille",
+   "adresse": "147 RUE DU BALLON 59110 LA MADELEINE",
+   "secteur": "Programmation informatique",
+   "taille": "10-19",
+   "siret": "44004750400053",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44004750400053/nexedi",
+   "site": ""
+  },
+  {
+   "nom": "ASSOCIATION DE MOYENS RETRAITE COMPLEMEN",
+   "ville": "lille",
+   "adresse": "1 rue Marie Marrant 59110 LA MADELEINE",
+   "secteur": "Gestion des retraites complémentaires",
+   "taille": "0-0",
+   "siret": "84060000101413",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/84060000101413/association-de-moyens-retraite-complemen",
+   "site": ""
+  },
+  {
+   "nom": "JETDEV",
+   "ville": "lille",
+   "adresse": "8 avenue de Bretagne 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "82519537300030",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82519537300030/jetdev",
+   "site": ""
+  },
+  {
+   "nom": "GEOCARRE",
+   "ville": "lille",
+   "adresse": "126 rue Ernest Mayer 59800 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "92762833900016",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92762833900016/geocarre",
+   "site": ""
+  },
+  {
+   "nom": "QUEWLY",
+   "ville": "lille",
+   "adresse": "6 RUE PARRAYON 59800 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "10731217500014",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10731217500014/quewly",
+   "site": ""
+  },
+  {
+   "nom": "M6 DIGITAL SERVICES",
+   "ville": "lille",
+   "adresse": "125 AVENUE DE LA REPUBLIQUE 59110 LA MADELEINE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "41454946900040",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/41454946900040/m6-digital-services",
+   "site": ""
+  },
+  {
+   "nom": "SNCF VOYAGEURS",
+   "ville": "lille",
+   "adresse": "115 rue du Professeur Langevin 59000 LILLE",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
+   "taille": "100-199",
+   "siret": "51903758411261",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51903758411261/sncf-voyageurs",
+   "site": ""
+  },
+  {
+   "nom": "MSI2",
+   "ville": "lille",
+   "adresse": "71 quai de l Ouest 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "52826656200040",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52826656200040/msi2",
+   "site": ""
+  },
+  {
+   "nom": "PEYCE",
+   "ville": "lille",
+   "adresse": "71 quai de l Ouest 59000 LILLE",
+   "secteur": "Portails Internet",
+   "taille": "6-9",
+   "siret": "88892676300010",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88892676300010/peyce",
+   "site": ""
+  },
+  {
+   "nom": "AROBAS MUSIC",
+   "ville": "lille",
+   "adresse": "71 quai de l Ouest 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "10-19",
+   "siret": "44434102800058",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44434102800058/arobas-music",
+   "site": ""
+  },
+  {
+   "nom": "AXOMOVE",
+   "ville": "lille",
+   "adresse": "177 ALLEE CLEMENTINE DEMAN 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "82930612500024",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82930612500024/axomove",
+   "site": ""
+  },
+  {
+   "nom": "BELFOR.IO",
+   "ville": "lille",
+   "adresse": "177 allee Clementime Deman 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "10143625100017",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10143625100017/belfor-io",
+   "site": ""
+  },
+  {
+   "nom": "CYBEDEFEND",
+   "ville": "lille",
+   "adresse": "177 allee Clementime Deman 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "93911053200024",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93911053200024/cybedefend",
+   "site": ""
+  },
+  {
+   "nom": "WAYKONECT",
+   "ville": "lille",
+   "adresse": "225 rue des Templiers 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "50-99",
+   "siret": "81190644500028",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81190644500028/waykonect",
+   "site": ""
+  },
+  {
+   "nom": "TRANSOFT SOLUTIONS (FRANCE)",
+   "ville": "lille",
+   "adresse": "225 rue des Templiers 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "3-5",
+   "siret": "98246759900022",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98246759900022/transoft-solutions-france",
+   "site": ""
+  },
+  {
+   "nom": "INFO-LOGI-SANTE",
+   "ville": "lille",
+   "adresse": "225 rue des Templiers 59000 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "20-49",
+   "siret": "48001404200026",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/48001404200026/info-logi-sante",
+   "site": ""
+  },
+  {
+   "nom": "BEWE",
+   "ville": "lille",
+   "adresse": "149 AV DE BRETAGNE EURATECHN 59000 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "3-5",
+   "siret": "79195879600025",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79195879600025/bewe",
+   "site": ""
+  },
+  {
+   "nom": "VIVERIS SYSTEMES",
+   "ville": "lille",
+   "adresse": "211 ALLEE MARIE-LEONIE VANHOUTTE 59000 LILLE",
+   "secteur": "Tierce maintenance de systèmes et d'applications informatiques",
+   "taille": "20-49",
+   "siret": "43377448600131",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/43377448600131/viveris-systemes",
+   "site": ""
+  },
+  {
+   "nom": "AMALIA",
+   "ville": "lille",
+   "adresse": "165 avenue de Bretagne 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "10-19",
+   "siret": "87982813500019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/87982813500019/amalia",
+   "site": ""
+  },
+  {
+   "nom": "NOVABRICKS",
+   "ville": "lille",
+   "adresse": "165 AVENUE DE BRETAGNE 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "3-5",
+   "siret": "78919701900027",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/78919701900027/novabricks",
+   "site": ""
+  },
+  {
+   "nom": "ADDINGWELL",
+   "ville": "lille",
+   "adresse": "165 avenue de Bretagne 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "6-9",
+   "siret": "90446058100021",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/90446058100021/addingwell",
+   "site": ""
+  },
+  {
+   "nom": "NAMI EUROPE",
+   "ville": "paris",
+   "adresse": "9 rue du Temple 75004 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "98507731200025",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98507731200025/nami-europe",
+   "site": ""
+  },
+  {
+   "nom": "CROWN PROCUREMENT",
+   "ville": "paris",
+   "adresse": "90 rue de Rivoli 75004 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "98755327800027",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98755327800027/crown-procurement",
+   "site": ""
+  },
+  {
+   "nom": "TELEOPHTALMO",
+   "ville": "paris",
+   "adresse": "39 rue du Temple 75004 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "83167627500082",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/83167627500082/teleophtalmo",
+   "site": ""
+  },
+  {
+   "nom": "AVA FRANCE",
+   "ville": "paris",
+   "adresse": "3 BOULEVARD DE SEBASTOPOL 75001 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "20-49",
+   "siret": "83040872000019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/83040872000019/ava-france",
+   "site": ""
+  },
+  {
+   "nom": "TOOT SWEET",
+   "ville": "paris",
+   "adresse": "23 rue des Lombards 75004 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "20-49",
+   "siret": "81134628700030",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81134628700030/toot-sweet",
+   "site": ""
+  },
+  {
+   "nom": "GAYA",
+   "ville": "paris",
+   "adresse": "12 BOULEVARD DE SEBASTOPOL 75004 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "20-49",
+   "siret": "44418106900022",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44418106900022/gaya",
+   "site": ""
+  },
+  {
+   "nom": "VEESION",
+   "ville": "paris",
+   "adresse": "6 rue Beaubourg 75004 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "83866427400043",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/83866427400043/veesion",
+   "site": ""
+  },
+  {
+   "nom": "EXPLI SITE",
+   "ville": "paris",
+   "adresse": "3 boulevard du Palais 75004 PARIS",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "6-9",
+   "siret": "41023610300066",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/41023610300066/expli-site",
+   "site": ""
+  },
+  {
+   "nom": "PREFECTURE DE POLICE DE PARIS",
+   "ville": "paris",
+   "adresse": "9 BOULEVARD DU PALAIS 75004 PARIS",
+   "secteur": "Activités d'ordre public et de sécurité",
+   "taille": "10000+",
+   "siret": "17750151700011",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/17750151700011/prefecture-de-police-de-paris",
+   "site": ""
+  },
+  {
+   "nom": "LA NATION DU WEB",
+   "ville": "paris",
+   "adresse": "45 rue des 2 Boules 75001 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "3-5",
+   "siret": "81864234000025",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81864234000025/la-nation-du-web",
+   "site": ""
+  },
+  {
+   "nom": "KLONA",
+   "ville": "paris",
+   "adresse": "15 rue des Halles 75001 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "89505989700010",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/89505989700010/klona",
+   "site": ""
+  },
+  {
+   "nom": "GLAASTER",
+   "ville": "paris",
+   "adresse": "2 RUE DES HAUDRIETTES 75003 PARIS",
+   "secteur": "Edition de logiciels outils de développement et de langages",
+   "taille": "1-2",
+   "siret": "95286299300013",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/95286299300013/glaaster",
+   "site": ""
+  },
+  {
+   "nom": "METAL GEAR",
+   "ville": "paris",
+   "adresse": "64 rue des Archives 75003 PARIS",
+   "secteur": "Édition de logiciels système et de réseau",
+   "taille": "10-19",
+   "siret": "91497538800028",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91497538800028/metal-gear",
+   "site": ""
+  },
+  {
+   "nom": "UBER EATS FRANCE SAS",
+   "ville": "paris",
+   "adresse": "5 rue Charlot 75003 PARIS",
+   "secteur": "Portails Internet",
+   "taille": "100-199",
+   "siret": "84198382800028",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/84198382800028/uber-eats-france-sas",
+   "site": ""
+  },
+  {
+   "nom": "LEDGER",
+   "ville": "paris",
+   "adresse": "106 RUE DU TEMPLE 75003 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "250-499",
+   "siret": "52999111900098",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52999111900098/ledger",
+   "site": ""
+  },
+  {
+   "nom": "CREATIWITY",
+   "ville": "paris",
+   "adresse": "1 RUE DE SAVOIE 75006 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "79837235500023",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79837235500023/creatiwity",
+   "site": ""
+  },
+  {
+   "nom": "CBK INTERACTIVE",
+   "ville": "paris",
+   "adresse": "14 RUE CHARLES V 75004 PARIS",
+   "secteur": "Tierce maintenance de systèmes et d'applications informatiques",
+   "taille": "0-0",
+   "siret": "48507195500036",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/48507195500036/cbk-interactive",
+   "site": ""
+  },
+  {
+   "nom": "ACTIVEVIAM",
+   "ville": "paris",
+   "adresse": "46 rue de l Arbre Sec 75001 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "50-99",
+   "siret": "82497885200013",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82497885200013/activeviam",
+   "site": ""
+  },
+  {
+   "nom": "ZEUXIS SAS",
+   "ville": "paris",
+   "adresse": "18 rue Seguier 75006 PARIS",
+   "secteur": "Portails Internet",
+   "taille": "1-2",
+   "siret": "81015450000039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81015450000039/zeuxis-sas",
+   "site": ""
+  },
+  {
+   "nom": "ORFEVRERIE VOGLUX PARIS; MICHELE BASCHET PARIS; LES FILMS CINEMARC",
+   "ville": "paris",
+   "adresse": "4 RUE DE SAINTONGE 75003 PARIS",
+   "secteur": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
+   "taille": "3-5",
+   "siret": "30725486200039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/30725486200039/orfevrerie-voglux-paris-michele-baschet-paris-les-films-cinemarc",
+   "site": ""
+  },
+  {
+   "nom": "EXALT IT",
+   "ville": "paris",
+   "adresse": "8 RUE VAUVILLIERS 75001 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "50-99",
+   "siret": "88447669800037",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88447669800037/exalt-it",
+   "site": ""
+  },
+  {
+   "nom": "YAY-YOU ARE YOUNG",
+   "ville": "paris",
+   "adresse": "26 rue Pastourelle 75003 PARIS",
+   "secteur": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
+   "taille": "20-49",
+   "siret": "79754895500039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79754895500039/yay-you-are-young",
+   "site": ""
+  },
+  {
+   "nom": "WEWARD",
+   "ville": "paris",
+   "adresse": "83 boulevard de Sebastopol 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "85361417000043",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/85361417000043/weward",
+   "site": ""
+  },
+  {
+   "nom": "RAKAM",
+   "ville": "paris",
+   "adresse": "89 BOULEVARD DE SEBASTOPOL 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "98312385200029",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98312385200029/rakam",
+   "site": ""
+  },
+  {
+   "nom": "GETAROUND, DRIVY",
+   "ville": "paris",
+   "adresse": "35 rue Greneta 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "100-199",
+   "siret": "52281665100056",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52281665100056/getaround-drivy",
+   "site": ""
+  },
+  {
+   "nom": "DARK STAR",
+   "ville": "paris",
+   "adresse": "239 rue Saint Martin 75003 PARIS",
+   "secteur": "Activités de pré-presse",
+   "taille": "6-9",
+   "siret": "43819308800046",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/43819308800046/dark-star",
+   "site": ""
+  },
+  {
+   "nom": "SINGULART",
+   "ville": "paris",
+   "adresse": "25 rue du Petit Musc 75004 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "50-99",
+   "siret": "82775649500053",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82775649500053/singulart",
+   "site": ""
+  },
+  {
+   "nom": "LA DEVANTURE",
+   "ville": "paris",
+   "adresse": "4 RUE DE LA SORBONNE 75005 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "6-9",
+   "siret": "81757541800014",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81757541800014/la-devanture",
+   "site": ""
+  },
+  {
+   "nom": "GARDE REPUBLICAINE",
+   "ville": "paris",
+   "adresse": "12 BOULEVARD HENRI IV 75004 PARIS",
+   "secteur": "Activités d'ordre public et de sécurité",
+   "taille": "0-0",
+   "siret": "15700018300010",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/15700018300010/garde-republicaine",
+   "site": ""
+  },
+  {
+   "nom": "NOVADE SOLUTIONS EUROPE",
+   "ville": "paris",
+   "adresse": "40 rue du Louvre 75001 PARIS",
+   "secteur": "Edition de logiciels outils de développement et de langages",
+   "taille": "0-0",
+   "siret": "83416774400053",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/83416774400053/novade-solutions-europe",
+   "site": ""
+  },
+  {
+   "nom": "ALFIC",
+   "ville": "paris",
+   "adresse": "40 rue du Louvre 75001 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "10-19",
+   "siret": "52786246000039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52786246000039/alfic",
+   "site": ""
+  },
+  {
+   "nom": "ABBEAL",
+   "ville": "paris",
+   "adresse": "54 RUE GRENETA 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "79017292800091",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79017292800091/abbeal",
+   "site": ""
+  },
+  {
+   "nom": "AXICOM SECURITY",
+   "ville": "paris",
+   "adresse": "60 rue Greneta 75002 PARIS",
+   "secteur": "Gestion d'installations informatiques",
+   "taille": "0-0",
+   "siret": "80107999700061",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/80107999700061/axicom-security",
+   "site": ""
+  },
+  {
+   "nom": "BEREAL",
+   "ville": "paris",
+   "adresse": "59 RUE JEAN-JACQUES ROUSSEAU 75001 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "88107968500031",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88107968500031/bereal",
+   "site": ""
+  },
+  {
+   "nom": "RACINE.AI",
+   "ville": "paris",
+   "adresse": "45 RUE DU CARDINAL LEMOINE 75005 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "93151721300027",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93151721300027/racine-ai",
+   "site": ""
+  },
+  {
+   "nom": "POPPINS",
+   "ville": "paris",
+   "adresse": "38 quai Henri IV 75004 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "6-9",
+   "siret": "92955369100015",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92955369100015/poppins",
+   "site": ""
+  },
+  {
+   "nom": "IMPULSE ANALYTICS",
+   "ville": "paris",
+   "adresse": "37 rue Saint Sauveur 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "10-19",
+   "siret": "84230117800021",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/84230117800021/impulse-analytics",
+   "site": ""
+  },
+  {
+   "nom": "TAI PING FRANCE",
+   "ville": "paris",
+   "adresse": "15 RUE DES FONTAINES DU TEMPLE 75003 PARIS",
+   "secteur": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
+   "taille": "20-49",
+   "siret": "30460318600061",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/30460318600061/tai-ping-france",
+   "site": ""
+  },
+  {
+   "nom": "INFORMATIQUE PLACEK EPELBAUM",
+   "ville": "paris",
+   "adresse": "109 BOULEVARD DE SEBASTOPOL 75002 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "10-19",
+   "siret": "45222330800019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/45222330800019/informatique-placek-epelbaum",
+   "site": ""
+  },
+  {
+   "nom": "LUMIERA",
+   "ville": "paris",
+   "adresse": "2 rue du Bouloi 75001 PARIS",
+   "secteur": "Portails Internet",
+   "taille": "0-0",
+   "siret": "99328753100012",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/99328753100012/travoro",
+   "site": ""
+  },
+  {
+   "nom": "WEDIA",
+   "ville": "paris",
+   "adresse": "11B rue Bachaumont 75002 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "20-49",
+   "siret": "43310359500073",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/43310359500073/wedia",
+   "site": ""
+  },
+  {
+   "nom": "IAD BUSINESS FACTORY",
+   "ville": "paris",
+   "adresse": "43T rue Etienne Marcel 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "82092312600040",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82092312600040/iad-business-factory",
+   "site": ""
+  },
+  {
+   "nom": "NEXT PERFORMANCE RAKUTEN MARKETING FRANCE",
+   "ville": "paris",
+   "adresse": "92 rue Reaumur 75002 PARIS",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "50-99",
+   "siret": "50094233900069",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/50094233900069/next-performance-rakuten-marketing-france",
+   "site": ""
+  },
+  {
+   "nom": "CAROLINE NAJMAN EURL",
+   "ville": "paris",
+   "adresse": "109 BOULEVARD BEAUMARCHAIS 75003 PARIS",
+   "secteur": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
+   "taille": "10-19",
+   "siret": "51254711800020",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51254711800020/caroline-najman-eurl",
+   "site": ""
+  },
+  {
+   "nom": "INSIDEBOARD AI",
+   "ville": "paris",
+   "adresse": "100 RUE REAUMUR 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "89116983100023",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/89116983100023/insideboard-ai",
+   "site": ""
+  },
+  {
+   "nom": "BANQUE DE FRANCE",
+   "ville": "paris",
+   "adresse": "5 PLACE DE LA BASTILLE 75004 PARIS",
+   "secteur": "Activités de banque centrale",
+   "taille": "50-99",
+   "siret": "57210489100716",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/57210489100716/banque-de-france",
+   "site": ""
+  },
+  {
+   "nom": "GLOBALIA",
+   "ville": "paris",
+   "adresse": "29 rue du Louvre 75002 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "20-49",
+   "siret": "80211021300039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/80211021300039/globalia",
+   "site": ""
+  },
+  {
+   "nom": "BROADTEAM",
+   "ville": "paris",
+   "adresse": "42 RUE MONGE 75005 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "6-9",
+   "siret": "81844272500011",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81844272500011/ab-bteam",
+   "site": ""
+  },
+  {
+   "nom": "EVENIZER",
+   "ville": "paris",
+   "adresse": "31 rue du Caire 75002 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "1-2",
+   "siret": "91794821800016",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91794821800016/evenizer",
+   "site": ""
+  },
+  {
+   "nom": "DEFACTO",
+   "ville": "paris",
+   "adresse": "100 boulevard de Sebastopol 75003 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "89927097900037",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/89927097900037/defacto",
+   "site": ""
+  },
+  {
+   "nom": "DIGITAL CONSULTATION CENTRE FRANCE",
+   "ville": "paris",
+   "adresse": "31 rue du Louvre 75002 PARIS",
+   "secteur": "Portails Internet",
+   "taille": "0-0",
+   "siret": "98081542700029",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98081542700029/digital-consultation-centre-france",
+   "site": ""
+  },
+  {
+   "nom": "BONGOWAY",
+   "ville": "paris",
+   "adresse": "68 rue Saint Sabin 75011 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "94267872300019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/94267872300019/bongoway",
+   "site": ""
+  },
+  {
+   "nom": "NAVER FRANCE",
+   "ville": "paris",
+   "adresse": "89 rue Reaumur 75002 PARIS",
+   "secteur": "Autres activités informatiques",
+   "taille": "10-19",
+   "siret": "83037799000049",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/83037799000049/naver-france",
+   "site": ""
+  },
+  {
+   "nom": "LOKKI",
+   "ville": "paris",
+   "adresse": "89 rue Reaumur 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "85103694700030",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/85103694700030/lokki",
+   "site": ""
+  },
+  {
+   "nom": "MOMENT",
+   "ville": "paris",
+   "adresse": "1 BOULEVARD RICHARD LENOIR 75011 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "20-49",
+   "siret": "79167433600056",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79167433600056/moment",
+   "site": ""
+  },
+  {
+   "nom": "ALOBEES",
+   "ville": "paris",
+   "adresse": "38 rue Saint Sabin 75011 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "82481118600082",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82481118600082/alobees",
+   "site": ""
+  },
+  {
+   "nom": "IP TWINS",
+   "ville": "paris",
+   "adresse": "78 rue de Turbigo 75003 PARIS",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "10-19",
+   "siret": "44104937600045",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44104937600045/ip-twins",
+   "site": ""
+  },
+  {
+   "nom": "SHORTCUT",
+   "ville": "paris",
+   "adresse": "93 rue d Aboukir 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "6-9",
+   "siret": "88243251100021",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88243251100021/shortcut",
+   "site": ""
+  },
+  {
+   "nom": "DELIGHT",
+   "ville": "paris",
+   "adresse": "93 RUE D'ABOUKIR 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "81025744400036",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81025744400036/delight",
+   "site": ""
+  },
+  {
+   "nom": "INFORMATIQUE PLACEK EPELBAUM",
+   "ville": "paris",
+   "adresse": "279 RUE SAINT-DENIS 75002 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "10-19",
+   "siret": "45222330800027",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/45222330800027/informatique-placek-epelbaum",
+   "site": ""
+  },
+  {
+   "nom": "BORNEO",
+   "ville": "paris",
+   "adresse": "122 rue Amelot 75011 PARIS",
+   "secteur": "Installation d'équipements électriques, de matériels électroniques et optiques ou d'autres matériels",
+   "taille": "0-0",
+   "siret": "92220152000017",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92220152000017/borneo",
+   "site": ""
+  },
+  {
+   "nom": "TANGO",
+   "ville": "paris",
+   "adresse": "122 RUE AMELOT 75011 PARIS",
+   "secteur": "Portails Internet",
+   "taille": "0-0",
+   "siret": "97828961900022",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/97828961900022/tango",
+   "site": ""
+  },
+  {
+   "nom": "BUNKA",
+   "ville": "paris",
+   "adresse": "122 RUE AMELOT 75011 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "94287290400027",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/94287290400027/bunka",
+   "site": ""
+  },
+  {
+   "nom": "SA VOLEVATCH",
+   "ville": "paris",
+   "adresse": "40 rue Bonaparte 75006 PARIS",
+   "secteur": "Fabrication d'autres articles de robinetterie",
+   "taille": "6-9",
+   "siret": "39439595800116",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/39439595800116/sa-volevatch",
+   "site": ""
+  },
+  {
+   "nom": "PARTI SOCIALISTE",
+   "ville": "paris",
+   "adresse": "45 boulevard Saint Martin 75003 PARIS",
+   "secteur": "Activités des organisations politiques",
+   "taille": "0-0",
+   "siret": "78441172000047",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/78441172000047/parti-socialiste",
+   "site": ""
+  },
+  {
+   "nom": "CHR NUMERIQUE",
+   "ville": "paris",
+   "adresse": "120 RUE REAUMUR 75002 PARIS",
+   "secteur": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
+   "taille": "0-0",
+   "siret": "78984512000037",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/78984512000037/chr-numerique",
+   "site": ""
+  },
+  {
+   "nom": "BEEDEEZ",
+   "ville": "paris",
+   "adresse": "2 rue de la Roquette 75011 PARIS",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "20-49",
+   "siret": "80879775700032",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/80879775700032/beedeez",
+   "site": ""
+  },
+  {
+   "nom": "NAXOTECH",
+   "ville": "paris",
+   "adresse": "3 rue de l Estrapade 75005 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "93141977400019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93141977400019/naxotech",
+   "site": ""
+  },
+  {
+   "nom": "CONTOURNEMENT",
+   "ville": "paris",
+   "adresse": "36 BOULEVARD DE LA BASTILLE 75012 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "88360423300048",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88360423300048/contournement",
+   "site": ""
+  },
+  {
+   "nom": "NOVELCOM",
+   "ville": "paris",
+   "adresse": "138 RUE D ABOUKIR 75002 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "10-19",
+   "siret": "48761054500039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/48761054500039/novelcom",
+   "site": ""
+  },
+  {
+   "nom": "PENTALOG FRANCE",
+   "ville": "paris",
+   "adresse": "124 rue Reaumur 75002 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "40030019000107",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/40030019000107/globant-france",
+   "site": ""
+  },
+  {
+   "nom": "P & F PARTNER & FINANCE",
+   "ville": "paris",
+   "adresse": "124 RUE REAUMUR 75002 PARIS",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "10-19",
+   "siret": "39983810100042",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/39983810100042/oneup",
+   "site": ""
+  },
+  {
+   "nom": "NUMERI'CITE",
+   "ville": "paris",
+   "adresse": "9 RUE DE MULHOUSE 75002 PARIS",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "0-0",
+   "siret": "82276635800029",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82276635800029/numeri-cite",
+   "site": ""
+  },
+  {
+   "nom": "TRIPICA",
+   "ville": "paris",
+   "adresse": "8 RUE DU SENTIER 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "81812388700031",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81812388700031/tripica",
+   "site": ""
+  },
+  {
+   "nom": "SONIO",
+   "ville": "paris",
+   "adresse": "147 rue d Aboukir 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "10-19",
+   "siret": "88305357100021",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88305357100021/sonio",
+   "site": ""
+  },
+  {
+   "nom": "LES GRAPPES",
+   "ville": "paris",
+   "adresse": "PARIS",
+   "secteur": "Autres activités informatiques",
+   "taille": "20-49",
+   "siret": "79291467300035",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79291467300035/les-grappes",
+   "site": ""
+  },
+  {
+   "nom": "FASHION NETWORK",
+   "ville": "paris",
+   "adresse": "126 rue Reaumur 75002 PARIS",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "0-0",
+   "siret": "43928419100046",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/43928419100046/fashion-network",
+   "site": ""
+  },
+  {
+   "nom": "OPINION-WAY",
+   "ville": "paris",
+   "adresse": "15 PLACE DE LA REPUBLIQUE 75003 PARIS",
+   "secteur": "Études de marché et sondages",
+   "taille": "100-199",
+   "siret": "87888606800013",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/87888606800013/opinion-way",
+   "site": ""
+  },
+  {
+   "nom": "UVI",
+   "ville": "paris",
+   "adresse": "159 RUE AMELOT 75011 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "20-49",
+   "siret": "33998590500068",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/33998590500068/uvi",
+   "site": ""
+  },
+  {
+   "nom": "COMUTO",
+   "ville": "paris",
+   "adresse": "6 RUE SAINT-SABIN 75011 PARIS",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "250-499",
+   "siret": "49190454600075",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/49190454600075/comuto",
+   "site": ""
+  }
+ ]
 };
