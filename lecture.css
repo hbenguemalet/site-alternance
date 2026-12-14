@@ -9,3 +9,4 @@ html[data-lecture] .s-prive,
 html[data-lecture] .s-sauve,
 html[data-lecture] #s-clavier-btn,
 html[data-lecture] .s-toast{ display: none !important; }
+html[data-lecture] #s-plan{ display: none !important; }

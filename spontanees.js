@@ -93,7 +93,7 @@
     var b = window.BOOTCAMP;
     return "Prépare ma candidature spontanée : un mail court (10 lignes) et une lettre de motivation d'une page pour une alternance data / BI "
       + "à partir de septembre 2027 chez " + e.n + " (" + e.v + ", secteur " + e.s + "). Cherche d'abord ce que fait l'entreprise en data, "
-      + "propose une accroche précise, n'invente aucune compétence et signale ce qui manque.\n\nSite : " + e.site
+      + "propose une accroche précise, n'invente aucune compétence et signale ce qui manque.\n\nSite : " + (e.site || "à trouver")
       + (b ? "\n\nAvancée du bootcamp (" + b.pct + " % des notions) : " + b.competences.map(function (c) {
         return c.nom + " : " + (c.acquis.length ? "acquis " + c.acquis.join(", ") : "rien d'acquis") + (c.en_cours.length ? " ; en cours " + c.en_cours.join(", ") : "");
       }).join(" | ") + "." : "");
@@ -115,6 +115,40 @@
     e.alt = e.offres.filter(function (o) { return /alternan|apprenti/i.test((o.contrat || "") + " " + o.titre); });
   });
 
+  // ---------- radar : entreprises repérées automatiquement ----------
+  // 1) celles qui publient en ce moment des offres data à Lille ou Paris (offres.js), hors liste ci-dessus ;
+  // 2) celles que La bonne alternance repère comme « susceptibles de recruter en alternance » autour de Lille / Paris.
+  function cle(n) { return String(n || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
+  var PARIS = /paris|\b(?:75|92|93|94)\b|la d[ée]fense|boulogne|issy|levallois|nanterre|courbevoie|puteaux|neuilly|montrouge|ivry|saint-denis|clichy|vincennes|bagneux|villejuif|montreuil|fontenay/i;
+  var ECOLE = /[ée]cole|school|\bcfa\b|formation|acad[ée]m|alternance|aivancity|kaischool|ief2i|mbway|iscod|studi\b|openclassrooms/i;
+  var connues = E.map(function (e) { return new RegExp(e.m || e.n.toLowerCase().replace(/[^a-z0-9]+/g, ".?"), "i"); });
+  function dejaConnue(nom) { return connues.some(function (rx) { return rx.test(nom); }); }
+  function utilisable(nom) { return nom && nom.length > 1 && !ECOLE.test(nom) && !/^(lille|paris)\b|confidenti|non communiqu|^\?$/i.test(nom) && !dejaConnue(nom); }
+  var ALT = /alternan|apprenti/i, parEnt = {};
+  toutes.forEach(function (o) {
+    var nom = (o.entreprise || "").trim(); if (!utilisable(nom)) return;
+    var ville = LILLE.test(o.lieu || "") ? "Lille" : PARIS.test(o.lieu || "") ? "Paris" : null; if (!ville) return;
+    var x = parEnt[cle(nom)] = parEnt[cle(nom)] || { nom: nom, offres: [], villes: {} };
+    x.offres.push(o); x.villes[ville] = 1;
+  });
+  var radar = Object.keys(parEnt).map(function (k) {
+    var x = parEnt[k], villes = Object.keys(x.villes).sort(), alt = x.offres.filter(function (o) { return ALT.test((o.contrat || "") + " " + o.titre); });
+    return { id: "bot:" + k, n: x.nom, v: villes.join(" / "), zone: "à " + villes.join(" / "), s: "Recrutent en data", site: "", auto: true,
+      q: x.offres.length + " offre" + (x.offres.length > 1 ? "s" : "") + " data en ligne : " + x.offres.slice(0, 2).map(function (o) { return o.titre; }).join(" ; ") + (x.offres.length > 2 ? "…" : ""),
+      offres: x.offres, alt: alt };
+  }).sort(function (a, b) { return b.alt.length - a.alt.length || (/Lille/.test(b.v) ? 1 : 0) - (/Lille/.test(a.v) ? 1 : 0) || b.offres.length - a.offres.length; }).slice(0, 45);
+  var vusLba = {};
+  var lba = (DATA.recruteurs || []).filter(function (r) {
+    var k = cle(r.nom); if (!utilisable(r.nom) || vusLba[k] || parEnt[k]) return false; vusLba[k] = 1; return true;
+  }).sort(function (a, b) { return (b.ville === "lille" ? 1 : 0) - (a.ville === "lille" ? 1 : 0); }).slice(0, 45).map(function (r) {
+    var ville = r.ville === "lille" ? "Lille" : r.ville === "paris" ? "Paris" : (r.ville || "");
+    return { id: "lba:" + cle(r.nom), n: r.nom, v: (r.adresse || ville).replace(/\s+/g, " "), s: "Recrutent des alternants", site: r.site || "", lba: r.url || "", auto: true,
+      q: [r.secteur, r.taille ? r.taille + " salariés" : ""].filter(Boolean).join(" · ") + (r.secteur || r.taille ? ". " : "")
+        + "Repérée par La bonne alternance comme susceptible de recruter en alternance près de " + ville + ".",
+      offres: [], alt: [] };
+  });
+  E = E.concat(radar, lba);
+
   var secteur = "", etat = lire();
   var resume = racine.querySelector(".sp-titre span"), liste = racine.querySelector(".sp-liste"), pastilles = racine.querySelector(".sp-filtres");
 
@@ -133,7 +167,8 @@
       li.appendChild(el("p", "sp-lieu", e.v));
       li.appendChild(el("p", "sp-pourquoi", e.q));
       if (e.offres.length) {
-        var nb = e.alt.length ? e.alt.length + " alternance" + (e.alt.length > 1 ? "s" : "") + " data à Lille" : e.offres.length + " offre" + (e.offres.length > 1 ? "s" : "") + " data à Lille (hors alternance)";
+        var zone = e.zone || "à Lille";
+        var nb = e.alt.length ? e.alt.length + " alternance" + (e.alt.length > 1 ? "s" : "") + " data " + zone : e.offres.length + " offre" + (e.offres.length > 1 ? "s" : "") + " data " + zone + " (hors alternance)";
         li.appendChild(lien("a-chip a-chip--good sp-recrute", "● " + nb + " : voir", (e.alt[0] || e.offres[0]).url));
       }
       var act = el("div", "sp-actions");
@@ -141,10 +176,11 @@
       var pageEmploi = (DATA.pages_emploi || {})[e.n] || e.carrieres;
       if (pageEmploi) {
         act.appendChild(lien("s-act s-act--voir", "Offres d'emploi ↗", pageEmploi));
-        act.appendChild(lien("s-act", "Site web ↗", e.site));
-      } else {
+        if (e.site) act.appendChild(lien("s-act", "Site web ↗", e.site));
+      } else if (e.site) {
         act.appendChild(lien("s-act s-act--voir", "Site web ↗", e.site));
       }
+      if (e.lba) act.appendChild(lien("s-act" + (pageEmploi || e.site ? "" : " s-act--voir"), "Fiche La bonne alternance ↗", e.lba));
       var ecrit = lien("s-act s-prive", "✎ Rédiger avec Claude", PROJET + "?q=" + encodeURIComponent(consigne(e)));
       ecrit.addEventListener("click", function () { try { navigator.clipboard.writeText(consigne(e)); } catch (x) { /* collage manuel */ } });
       act.appendChild(ecrit);
