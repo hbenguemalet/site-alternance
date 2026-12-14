@@ -426,3 +426,16 @@ html[data-theme="dark"] .s-sk--venir{ color: var(--a-accent-soft); }
 .s-pq--mid::before{ content: "◐"; color: #b9831f; }
 .s-pq--non::before{ content: "✕"; color: var(--s-rouge); }
 @media (prefers-reduced-motion: no-preference){ .s-pq:not([hidden]){ animation: s-entre .25s ease-out both; } }
+
+/* Finitions mobile : zones tactiles >= 44 px sans changer la mise en page visible (zone de clic étendue par ::after). */
+@media (pointer: coarse){
+  .tt-onglet, .s-onglet, .s-filtre, .s-rond, .s-rond--mini, summary{ position: relative; }
+  .tt-onglet::after, .s-onglet::after, .s-filtre::after, .s-rond::after, .s-rond--mini::after, summary::after{
+    content: ""; position: absolute; left: 0; right: 0; top: 50%; height: max(100%, 44px); transform: translateY(-50%); }
+  .s-rond::after, .s-rond--mini::after{ left: 50%; right: auto; width: max(100%, 44px); transform: translate(-50%, -50%); }
+  .s-tete .a-chip{ font-size: 12px; }
+}
+/* Les onglets qui défilent : fondu à droite pour montrer qu on peut glisser. */
+.tt-onglets{ scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 24px), transparent); }
+.tt-onglets::-webkit-scrollbar{ display: none; }
+@media (min-width: 700px){ .tt-onglets{ -webkit-mask-image: none; mask-image: none; } }
