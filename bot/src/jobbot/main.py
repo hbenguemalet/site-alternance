@@ -30,7 +30,7 @@ def build_sources(cfg: dict, env: dict) -> list:
             from jobbot.sources.labonnealternance import LaBonneAlternance
             lba = cfg.get("labonnealternance") or {}
             sources.append(LaBonneAlternance(env["LBA_API_KEY"], cfg["villes"], lba.get("romes") or [],
-                                             lba.get("rayon_km", 30)))
+                                             lba.get("rayon_km", 30), recruteurs=ROOT / "data" / "lba_recruteurs.json"))
     if cfg["sources"].get("adzuna"):
         if not (env.get("ADZUNA_APP_ID") and env.get("ADZUNA_APP_KEY")):
             log.error("sources.adzuna activée mais ADZUNA_APP_ID / ADZUNA_APP_KEY vides : source ignorée")
@@ -231,7 +231,7 @@ def run(seed: bool = False, dry_run: bool = False, profil: str | None = None,
         scfg = cfg.get("site") or {}
         if scfg.get("profil") == p.id and not dry_run:
             from jobbot import site
-            n = site.update(p.id, select_all(p, offers), scfg, ROOT)
+            n = site.update(p.id, select_all(p, offers), scfg, ROOT, exclure_entreprises=p.exclure_entreprises)
             log.info("[%s] page web : %d offres publiées", p.id, n)
 
         if seed:

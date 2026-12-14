@@ -94,7 +94,7 @@ def entry(o: Offer, v: Verdict, now: datetime) -> dict:
 
 
 def update(profil_id: str, retenues: list[tuple[Offer, Verdict]], scfg: dict, root: Path,
-           now: datetime | None = None) -> int:
+           now: datetime | None = None, exclure_entreprises: list | None = None) -> int:
     """Ajoute `retenues` au fichier JSON du profil et réécrit offres.js. Rend le nombre d'offres publiées."""
     now = now or datetime.now(UTC)
     store = root / "data" / f"site_{profil_id}.json"
@@ -108,6 +108,9 @@ def update(profil_id: str, retenues: list[tuple[Offer, Verdict]], scfg: dict, ro
         gardees[o.url] = e
     limite = (now - timedelta(days=scfg.get("conserver_jours", 21))).isoformat()
     gardees = {u: e for u, e in gardees.items() if e["vu"] >= limite}
+    # une entreprise ajoutée aux exclusions du profil disparaît tout de suite de la page
+    exclues = exclure_entreprises or []
+    gardees = {u: e for u, e in gardees.items() if not any(rx.search(e.get("entreprise") or "") for rx in exclues)}
     store.write_text(json.dumps(gardees, ensure_ascii=False), "utf-8")
 
     seuil = scfg.get("score_proche", 60)
@@ -123,6 +126,8 @@ def update(profil_id: str, retenues: list[tuple[Offer, Verdict]], scfg: dict, ro
         data["candidature"] = scfg["depot_candidature"]
     from jobbot.sources.discover import pages  # pages d'offres des entreprises (panneau « spontanées »)
     data["pages_emploi"] = pages(root / "data" / "ats_decouverts.json")
+    rec = root / "data" / "lba_recruteurs.json"  # entreprises « susceptibles de recruter » (La bonne alternance)
+    data["recruteurs"] = json.loads(rec.read_text("utf-8")) if rec.exists() else []
     dossier = Path(scfg["dossier"])
     if not dossier.is_absolute():
         dossier = root / dossier

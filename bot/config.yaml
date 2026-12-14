@@ -33,11 +33,14 @@ sources:
   carrieres: true                      # pages carrières (API publiques Greenhouse, Lever…), voir plus bas
 
 labonnealternance:
-  rayon_km: 30                         # arrondi par l'API à 10, 30, 60 ou 100
-  romes:                               # codes métier ROME (à vérifier sur France Travail « métierscope »)
+  rayon_km: 60                         # arrondi par l'API à 10, 30, 60 ou 100 (métropole lilloise + bassin minier / IDF)
+  romes:                               # codes métier ROME (v3)
+    - M1403                            # Études et prospectives socio-économiques (data analyst, chargé d'études)
     - M1805                            # Études et développement informatique (data engineer, dév.)
-    - M1403                            # Études et prospectives socio-économiques (data analyst)
     - M1802                            # Expertise et support en systèmes d'information (BI)
+    - M1806                            # Conseil et maîtrise d'ouvrage en SI (business analyst, BI)
+    - M1801                            # Administration de systèmes d'information (bases de données)
+    - M1810                            # Production et exploitation de systèmes d'information
 
 adzuna:
   rayon_km: 30

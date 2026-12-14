@@ -67,6 +67,9 @@ profils:
       - '\biscod\b|\bstudi\b|openclassrooms|\bifocop\b|\bsimplon\b|\bepsi\b|\besgi\b'
       - '\bipac\b|\bwis\b|\bf2i\b|\baston\b|\bwild code\b|\bmydigitalschool\b'
       - '^stages?$'                      # « stages » : plateforme de mise en relation, pas un employeur
+      - 'aivancity|kaischool|\bief2i\b|\bmbway\b|\bigs\b|\bpigier\b|\bnext ?u\b|\bonline formapro\b'   # écoles vues dans les offres
+      - '\balternance\b'                 # « IMC Alternance », « … Alternance » : organismes de placement en école
+      - '^paris - \d+$|^lille - \d+$'    # pas d'employeur (seulement le lieu)
     etoile: []
     bonus:
       'data ?analyst|data ?engineer|analytics engineer': 10

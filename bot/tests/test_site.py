@@ -91,3 +91,15 @@ def test_outils_publies_dans_la_page(tmp_path):
     data = json.loads(js[js.index("{"):js.rindex("}") + 1])
     assert data["meilleures"][0]["outils"] == ["SQL", "Power BI"]
     assert "texte" not in data["meilleures"][0]
+
+
+def test_lba_recruteur_et_titre_decode():
+    from jobbot.sources.labonnealternance import forme, to_offer, to_recruteur
+    r = to_recruteur({"workplace": {"brand": "Acme &amp; Co", "siret": "123", "size": "50-99",
+                                    "location": {"address": "1 rue X 59000 Lille"},
+                                    "domain": {"naf": {"label": "Programmation informatique"}}},
+                      "apply": {"url": "https://lba/x"}}, "lille")
+    assert r["nom"] == "Acme & Co" and r["secteur"] == "Programmation informatique" and r["url"] == "https://lba/x"
+    o = to_offer({"offer": {"title": "Data &amp; Automation Engineer"}, "identifier": {"id": "9"}}, "paris")
+    assert o.title == "Data & Automation Engineer"
+    assert forme({"jobs": [{"a": 1}], "recruiters": []}) == {"jobs": [1, {"a": "int"}], "recruiters": [0, None]}
