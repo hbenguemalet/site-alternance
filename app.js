@@ -45,7 +45,7 @@ var SITE = {
       + "(claude/cv/template-latex.html + build-latex.py : Palatino, en-tête centré, titres à filet, tirets cadratins), "
       + "adapte {{TAGLINE}} et l'ordre des puces à l'offre, PDF A4 1 page.\n\nOffre : " + o.titre + "\nEntreprise : " + o.entreprise
       + (o.lieu ? "\nLieu : " + o.lieu : "") + "\nLien : " + o.url
-      + (compat(o) ? "\n\nCompatibilité estimée avec mon profil : " + fmtNote(compat(o).note) + "/10 (" + compat(o).raisons.map(function (x) { return x.t; }).join(" ; ") + ")." : "")
+      + (SITE.compatDe && SITE.compatDe(o) ? "\n\nCompatibilité estimée avec mon profil : " + SITE.fmtNote(SITE.compatDe(o).note) + "/10 (" + SITE.compatDe(o).raisons.map(function (x) { return x.t; }).join(" ; ") + ")." : "")
       + (window.BOOTCAMP ? "\n\nAvancée du bootcamp à jour (" + window.BOOTCAMP.pct + " % des notions) : "
         + window.BOOTCAMP.competences.map(function (c) {
           return c.nom + " : " + (c.acquis.length ? "acquis " + c.acquis.join(", ") : "rien d'acquis")
@@ -58,7 +58,26 @@ var SITE = {
     });
     return cand;
   },
+  // bouton en plus sur une candidature envoyée : préparer l'entretien avec Claude
+  actionPostule: function (o, el) {
+    var lienP = el("a", "s-act s-prive", "🎤 Préparer l'entretien");
+    var consigne = "Prépare-moi à l'entretien pour cette alternance data, à partir de mon profil et de l'avancée de mon bootcamp. "
+      + "Lis l'annonce au lien ci-dessous et renseigne-toi sur l'entreprise. Donne-moi : 1) ce que fait l'entreprise et ce qu'elle fait de ses données ; "
+      + "2) les 8 questions les plus probables (motivation, alternance et rythme, questions techniques SQL / Excel / Power BI selon l'annonce) "
+      + "avec une réponse que JE peux donner, sans inventer de compétence ; 3) un petit exercice SQL du niveau du poste, avec sa correction ; "
+      + "4) 4 questions intelligentes à poser au recruteur ; 5) ce qui manque à mon profil pour ce poste et comment en parler honnêtement."
+      + "\n\nOffre : " + o.titre + "\nEntreprise : " + o.entreprise + (o.lieu ? "\nLieu : " + o.lieu : "") + "\nLien : " + o.url
+      + (window.BOOTCAMP ? "\n\nAvancée du bootcamp (" + window.BOOTCAMP.pct + " % des notions) : "
+        + window.BOOTCAMP.competences.map(function (c) {
+          return c.nom + " : " + (c.acquis.length ? "acquis " + c.acquis.join(", ") : "rien d'acquis") + (c.en_cours.length ? " ; en cours " + c.en_cours.join(", ") : "");
+        }).join(" | ") + "." : "");
+    lienP.href = "https://claude.ai/project/01a1e904-56ee-73eb-8e91-44c63cac8d94?q=" + encodeURIComponent(consigne);
+    lienP.target = "_blank"; lienP.rel = "noopener";
+    lienP.addEventListener("click", function () { try { navigator.clipboard.writeText(consigne); } catch (e) { /* collage manuel */ } });
+    return lienP;
+  },
   actionToujours: null,
+  plan: true,   // carte « Ton plan » : actions du jour + saison de recrutement
   // avancée du bootcamp (écrite depuis Notion par le portfolio) : comparée aux outils de chaque offre
   bootcamp: {
     url: "/bootcamp.json",
@@ -331,6 +350,7 @@ var SITE = {
     return { note: note, brute: brute, bande: bande, raisons: r };
   }
   function compat(o) { return o._c || (o._c = evaluerCompat(o)); }
+  SITE.compatDe = compat; SITE.fmtNote = fmtNote;   // pour les boutons définis dans la configuration (en haut du fichier)
   function compatibilite(o) { var c = compat(o); return c ? c.note : 0; }
   function compatFine(o) { var c = compat(o); return c ? c.note + c.brute / 100 : 0; }   // départage les offres plafonnées
   function blocCompetences(o) {
@@ -622,15 +642,17 @@ var SITE = {
     var voir = el("a", "s-act s-act--voir", "Voir l'annonce ↗");
     voir.href = o.url; voir.target = "_blank"; voir.rel = "noopener";
     actions.appendChild(voir);
-    if (SITE.actionToujours) { var t = SITE.actionToujours(o, el); if (t) actions.appendChild(t); }
+    function crochet(fn) { try { var r = fn(o, el); if (r) actions.appendChild(r); } catch (e) { if (window.console) console.error(e); } }
+    if (SITE.actionToujours) crochet(SITE.actionToujours);
     if (s === "trier") {
       actions.appendChild(bouton("s-act--oui", "♥ Je garde", function () { changer(o, "interesse", "Rangée dans « Gardées »", li, "droite"); }));
       actions.appendChild(bouton("s-act--non", "✕", function () { changer(o, "ecarte", "Offre écartée", li, "gauche"); }, "Pas pour moi"));
     } else if (s === "interesse") {
-      if (SITE.actionGardee) actions.appendChild(SITE.actionGardee(o, el));
+      if (SITE.actionGardee) crochet(SITE.actionGardee);
       actions.appendChild(bouton("s-act--postule", "J'ai postulé", function (e) { confettis(e.target); changer(o, "postule", "Bravo ! Rangée dans « Postulé »", li, "droite"); }));
       actions.appendChild(bouton("s-act--non", "✕", function () { changer(o, "ecarte", "Offre écartée", li, "gauche"); }, "Finalement pas pour moi"));
     } else if (s === "postule") {
+      if (SITE.actionPostule) crochet(SITE.actionPostule);
       actions.appendChild(bouton("", "Annuler la candidature", function () { changer(o, "interesse", "Remise dans « Gardées »", li, "gauche"); }));
     } else {
       actions.appendChild(bouton("", "Remettre à trier", function () { changer(o, "trier", "Remise dans « À trier »", li, "droite"); }));
@@ -731,6 +753,86 @@ var SITE = {
     $("s-serie").textContent = serie > 1 ? "🔥 " + serie + " semaines d'affilée à l'objectif" : "";
   }
 
+  // ---------- plan d'action du jour + saison de recrutement ----------
+  // Ce qu'il y a à faire maintenant, chaque tuile mène à la bonne liste ; et où on en est de la saison.
+  var SAISON = {
+    debut: "2026-12-01", rentree: "2027-09-01",
+    phases: [
+      { de: "2026-12-01", nom: "Préparer", conseil: "Peaufine CV et portfolio, dresse ta liste d'entreprises et envoie tes premières candidatures spontanées : les grands groupes ouvrent leurs alternances dès janvier." },
+      { de: "2027-02-01", nom: "Pic des offres", conseil: "C'est le moment où il y a le plus d'offres : postule chaque semaine, relance à J+10 et continue les spontanées." },
+      { de: "2027-06-01", nom: "Dernières places", conseil: "Les offres restantes partent vite : relance tout le monde, vise les PME et les ESN, et accepte les entretiens rapidement." },
+      { de: "2027-09-01", nom: "Rentrée", conseil: "Rentrée du master : les entreprises recrutent encore des alternants jusqu'en octobre." }
+    ]
+  };
+  var CLE_SPONT = SITE.cle.split(":")[0] + ":spontanees";
+  function spontaneesSemaine() {
+    try {
+      var d = JSON.parse(localStorage.getItem(CLE_SPONT) || "{}"), deb = lundi(Date.now());
+      return Object.keys(d).filter(function (k) { return Date.parse(d[k]) >= deb; }).length;
+    } catch (e) { return 0; }
+  }
+  function allerA(v, alternance) {
+    var chip = document.querySelector('.s-filtre[data-contrat="' + (alternance ? "alternance" : "") + '"]');
+    if (chip && chip.getAttribute("aria-pressed") !== "true" && (alternance || filtre.contrat)) chip.click();
+    choisirVue(v);
+    var nav = document.querySelector(".s-onglets"); if (nav) nav.scrollIntoView({ behavior: calme ? "auto" : "smooth", block: "start" });
+  }
+  function plan(compte) {
+    var zone = $("s-plan"); if (!zone || !SITE.plan) return;
+    var maintenant = Date.now(), aTrier = offres.filter(function (o) { return statut(o) === "trier"; });
+    var altCompat = aTrier.filter(function (o) { return o.contrat === "alternance" && (!SITE.compat || compatibilite(o) >= SITE.compat.seuil); }).length;
+    var nouv = aTrier.filter(function (o) { return nouvelles[o.url]; }).length;
+    var relances = offres.filter(aRelancer).length;
+    var entretiens = offres.filter(function (o) { var i = info(o); return i.s === "postule" && i.entretien && !i.reponse; }).length;
+    var spont = spontaneesSemaine(), objSpont = 3;
+    var tuiles = [
+      relances && { n: relances, t: "à relancer", d: "Envoyées il y a plus de 10 jours, sans réponse", go: function () { allerA("postule"); }, ton: "warn" },
+      entretiens && { n: entretiens, t: "entretien" + (entretiens > 1 ? "s" : "") + " en cours", d: "Prépare-les et note la réponse", go: function () { allerA("postule"); }, ton: "good" },
+      compte.interesse && { n: compte.interesse, t: "gardée" + (compte.interesse > 1 ? "s" : "") + " à envoyer", d: "Prépare la candidature et envoie-la", go: function () { allerA("interesse"); } },
+      altCompat && { n: altCompat, t: "alternance" + (altCompat > 1 ? "s" : "") + " compatible" + (altCompat > 1 ? "s" : "") + " à trier", d: "Les offres qui collent le plus à ton profil", go: function () { allerA("trier", true); }, ton: "good" },
+      nouv && { n: nouv, t: "nouvelle" + (nouv > 1 ? "s" : "") + " offre" + (nouv > 1 ? "s" : ""), d: "Arrivées depuis ta dernière visite", go: function () { allerA("trier"); } },
+      { n: spont + "/" + objSpont, t: "spontanées cette semaine", d: spont >= objSpont ? "Objectif atteint, bravo" : "Une entreprise qui recrute en data prend aussi des alternants", go: function () { var b = document.querySelector('.tt-onglet[data-panneau="spontanees"]'); if (b) { b.click(); scrollTo(0, 0); } }, ton: spont >= objSpont ? "good" : "" }
+    ].filter(Boolean);
+
+    zone.textContent = "";
+    var tete = el("div", "pl-tete");
+    tete.appendChild(el("p", "pl-titre", "Ton plan · " + new Date(maintenant).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })));
+    var jours = Math.ceil((Date.parse(SAISON.rentree) - maintenant) / JOUR);
+    if (jours > 0) tete.appendChild(el("span", "a-chip pl-jours", "J-" + jours + " avant la rentrée"));
+    zone.appendChild(tete);
+
+    var grille = el("div", "pl-tuiles");
+    tuiles.forEach(function (x) {
+      var b = el("button", "pl-tuile" + (x.ton ? " pl-tuile--" + x.ton : "")); b.type = "button";
+      b.appendChild(el("b", "pl-n", String(x.n)));
+      b.appendChild(el("span", "pl-t", x.t));
+      b.appendChild(el("small", "pl-d", x.d));
+      b.addEventListener("click", x.go);
+      grille.appendChild(b);
+    });
+    zone.appendChild(grille);
+
+    // frise de la saison : de décembre à la rentrée, avec un repère « aujourd'hui »
+    var t0 = Date.parse(SAISON.debut), t1 = Date.parse(SAISON.rentree) + 30 * JOUR;
+    var frise = el("div", "pl-frise"); frise.setAttribute("role", "img");
+    var courante = SAISON.phases[0];
+    SAISON.phases.forEach(function (ph, k) {
+      var a = Date.parse(ph.de), b = k + 1 < SAISON.phases.length ? Date.parse(SAISON.phases[k + 1].de) : t1;
+      if (maintenant >= a) courante = ph;
+      var seg = el("span", "pl-seg pl-seg--" + k + (maintenant >= a && maintenant < b ? " est-courante" : ""), ph.nom);
+      seg.style.flexGrow = Math.max(45, (b - a) / JOUR);   // au moins ~6 semaines de large : le nom reste lisible
+      frise.appendChild(seg);
+    });
+    var pos = Math.max(0, Math.min(1, (maintenant - t0) / (t1 - t0)));
+    var rep = el("i", "pl-rep" + (pos < .12 ? " pl-rep--g" : pos > .88 ? " pl-rep--d" : "")); rep.style.left = (pos * 100).toFixed(1) + "%"; frise.appendChild(rep);
+    frise.setAttribute("aria-label", "Saison de recrutement : phase « " + courante.nom + " »");
+    zone.appendChild(frise);
+    var mois = el("div", "pl-mois");
+    ["déc", "janv", "févr", "mars", "avr", "mai", "juin", "juil", "août", "sept"].forEach(function (m) { mois.appendChild(el("span", null, m)); });
+    zone.appendChild(mois);
+    zone.appendChild(el("p", "pl-conseil", courante.nom + " : " + courante.conseil));
+  }
+
   // ---------- affichage ----------
   var anciensComptes = {};
   function trier(liste) {
@@ -757,6 +859,7 @@ var SITE = {
     });
     bulle(compte);
     suivi(compte);
+    plan(compte);
 
     var liste = trier(offres.filter(function (o) { return statut(o) === vue && passeFiltres(o); }));
     var cachees = 0;
