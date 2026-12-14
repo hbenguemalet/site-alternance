@@ -137,13 +137,16 @@
       q: x.offres.length + " offre" + (x.offres.length > 1 ? "s" : "") + " data en ligne : " + x.offres.slice(0, 2).map(function (o) { return o.titre; }).join(" ; ") + (x.offres.length > 2 ? "…" : ""),
       offres: x.offres, alt: alt };
   }).sort(function (a, b) { return b.alt.length - a.alt.length || (/Lille/.test(b.v) ? 1 : 0) - (/Lille/.test(a.v) ? 1 : 0) || b.offres.length - a.offres.length; }).slice(0, 45);
+  function effectif(r) { var m = String(r.taille || "").match(/(\d+)/); return m ? +m[1] : 0; }
   var vusLba = {};
   var lba = (DATA.recruteurs || []).filter(function (r) {
     var k = cle(r.nom); if (!utilisable(r.nom) || vusLba[k] || parEnt[k]) return false; vusLba[k] = 1; return true;
-  }).sort(function (a, b) { return (b.ville === "lille" ? 1 : 0) - (a.ville === "lille" ? 1 : 0); }).slice(0, 45).map(function (r) {
+  }).sort(function (a, b) {   // Lille d'abord, puis les plus grosses équipes (plus de chances d'accueillir un alternant)
+    return (b.ville === "lille" ? 1 : 0) - (a.ville === "lille" ? 1 : 0) || effectif(b) - effectif(a);
+  }).slice(0, 60).map(function (r) {
     var ville = r.ville === "lille" ? "Lille" : r.ville === "paris" ? "Paris" : (r.ville || "");
     return { id: "lba:" + cle(r.nom), n: r.nom, v: (r.adresse || ville).replace(/\s+/g, " "), s: "Recrutent des alternants", site: r.site || "", lba: r.url || "", auto: true,
-      q: [r.secteur, r.taille ? r.taille + " salariés" : ""].filter(Boolean).join(" · ") + (r.secteur || r.taille ? ". " : "")
+      q: [r.secteur, effectif(r) ? r.taille.replace("-", " à ") + " salariés" : ""].filter(Boolean).join(" · ") + (r.secteur ? ". " : "")
         + "Repérée par La bonne alternance comme susceptible de recruter en alternance près de " + ville + ".",
       offres: [], alt: [] };
   });
