@@ -1370,16 +1370,6 @@
   "site": ""
  },
  {
-  "nom": "SHORTCUT",
-  "ville": "paris",
-  "adresse": "93 rue d Aboukir 75002 PARIS",
-  "secteur": "Programmation informatique",
-  "taille": "6-9",
-  "siret": "88243251100021",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88243251100021/shortcut",
-  "site": ""
- },
- {
   "nom": "DELIGHT",
   "ville": "paris",
   "adresse": "93 RUE D'ABOUKIR 75002 PARIS",
@@ -1387,6 +1377,16 @@
   "taille": "0-0",
   "siret": "81025744400036",
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81025744400036/delight",
+  "site": ""
+ },
+ {
+  "nom": "SHORTCUT",
+  "ville": "paris",
+  "adresse": "93 rue d Aboukir 75002 PARIS",
+  "secteur": "Programmation informatique",
+  "taille": "6-9",
+  "siret": "88243251100021",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88243251100021/shortcut",
   "site": ""
  },
  {
