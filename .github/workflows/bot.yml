@@ -6,7 +6,7 @@ on:
   workflow_dispatch:           # bouton « Run workflow » pour le lancer à la main
   push:
     branches: [main]
-    paths-ignore: ["offres.js"]
+    paths-ignore: ["offres.js", "marche-donnees.js"]
 
 concurrency:
   group: bot
@@ -45,6 +45,12 @@ jobs:
           ln -s "$GITHUB_WORKSPACE/state" data          # le bot lit/écrit sa base dans data/
           uv sync --frozen --no-dev -q
           uv run jobbot
+      - name: Observatoire du marché (onglet « Marché à Lille »)
+        continue-on-error: true
+        working-directory: bot
+        env:
+          LBA_API_KEY: ${{ secrets.LBA_API_KEY }}
+        run: uv run python -m jobbot.observatoire
       - name: Nouvelles offres pour la notification
         id: alertes
         run: python3 scripts/alertes_offres.py

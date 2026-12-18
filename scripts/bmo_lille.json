@@ -1,0 +1,275 @@
+{
+ "metiers": {
+  "M2X90": "Ingénieurs et cadres études & développement informatique (data engineer, data scientist…)",
+  "M1X80": "Techniciens études & développement informatique",
+  "M2X93": "Experts et consultants en systèmes d'information (BI, data…)",
+  "L5X93": "Chargés d'études socio-économiques (chargé d'études, data analyst)",
+  "M2X91": "Chefs de projet et directeurs de service informatique",
+  "M1X81": "Techniciens production, exploitation, support informatique"
+ },
+ "annees": [
+  {
+   "annee": 2026,
+   "tous": {
+    "lille": {
+     "projets": 38807,
+     "difficiles": 16715
+    },
+    "nord": {
+     "projets": 67444,
+     "difficiles": 29363
+    },
+    "hdf": {
+     "projets": 148580,
+     "difficiles": 63034
+    },
+    "france": {
+     "projets": 2237486,
+     "difficiles": 965188
+    }
+   },
+   "metiers": {
+    "M2X90": {
+     "lille": {
+      "projets": 471,
+      "difficiles": 264
+     },
+     "nord": {
+      "projets": 521,
+      "difficiles": 310
+     },
+     "hdf": {
+      "projets": 588,
+      "difficiles": 361
+     },
+     "france": {
+      "projets": 18127,
+      "difficiles": 10416
+     }
+    },
+    "M1X80": {
+     "lille": {
+      "projets": 353,
+      "difficiles": 225
+     },
+     "nord": {
+      "projets": 386,
+      "difficiles": 231
+     },
+     "hdf": {
+      "projets": 472,
+      "difficiles": 272
+     },
+     "france": {
+      "projets": 9331,
+      "difficiles": 4017
+     }
+    },
+    "M2X93": {
+     "lille": {
+      "projets": 131,
+      "difficiles": 96
+     },
+     "nord": {
+      "projets": 151,
+      "difficiles": 110
+     },
+     "hdf": {
+      "projets": 158,
+      "difficiles": 110
+     },
+     "france": {
+      "projets": 4758,
+      "difficiles": 2137
+     }
+    },
+    "L5X93": {
+     "lille": {
+      "projets": 56,
+      "difficiles": 33
+     },
+     "nord": {
+      "projets": 79,
+      "difficiles": 56
+     },
+     "hdf": {
+      "projets": 86,
+      "difficiles": 63
+     },
+     "france": {
+      "projets": 1273,
+      "difficiles": 491
+     }
+    },
+    "M2X91": {
+     "lille": {
+      "projets": 94,
+      "difficiles": 83
+     },
+     "nord": {
+      "projets": 94,
+      "difficiles": 83
+     },
+     "hdf": {
+      "projets": 94,
+      "difficiles": 83
+     },
+     "france": {
+      "projets": 2190,
+      "difficiles": 988
+     }
+    },
+    "M1X81": {
+     "lille": {
+      "projets": 272,
+      "difficiles": 168
+     },
+     "nord": {
+      "projets": 380,
+      "difficiles": 252
+     },
+     "hdf": {
+      "projets": 535,
+      "difficiles": 356
+     },
+     "france": {
+      "projets": 7667,
+      "difficiles": 3648
+     }
+    }
+   }
+  },
+  {
+   "annee": 2025,
+   "tous": {
+    "lille": {
+     "projets": 45038,
+     "difficiles": 18376
+    },
+    "nord": {
+     "projets": 72749,
+     "difficiles": 31109
+    },
+    "hdf": {
+     "projets": 155530,
+     "difficiles": 68121
+    },
+    "france": {
+     "projets": 2401105,
+     "difficiles": 1191811
+    }
+   },
+   "metiers": {
+    "M2X90": {
+     "lille": {
+      "projets": 1098,
+      "difficiles": 662
+     },
+     "nord": {
+      "projets": 1125,
+      "difficiles": 687
+     },
+     "hdf": {
+      "projets": 1180,
+      "difficiles": 717
+     },
+     "france": {
+      "projets": 22509,
+      "difficiles": 13840
+     }
+    },
+    "M1X80": {
+     "lille": {
+      "projets": 805,
+      "difficiles": 336
+     },
+     "nord": {
+      "projets": 863,
+      "difficiles": 336
+     },
+     "hdf": {
+      "projets": 985,
+      "difficiles": 395
+     },
+     "france": {
+      "projets": 13987,
+      "difficiles": 6940
+     }
+    },
+    "M2X93": {
+     "lille": {
+      "projets": 356,
+      "difficiles": 150
+     },
+     "nord": {
+      "projets": 362,
+      "difficiles": 150
+     },
+     "hdf": {
+      "projets": 395,
+      "difficiles": 156
+     },
+     "france": {
+      "projets": 6411,
+      "difficiles": 3423
+     }
+    },
+    "L5X93": {
+     "lille": {
+      "projets": 43,
+      "difficiles": 10
+     },
+     "nord": {
+      "projets": 69,
+      "difficiles": 36
+     },
+     "hdf": {
+      "projets": 78,
+      "difficiles": 36
+     },
+     "france": {
+      "projets": 1431,
+      "difficiles": 602
+     }
+    },
+    "M2X91": {
+     "lille": {
+      "projets": 272,
+      "difficiles": 146
+     },
+     "nord": {
+      "projets": 277,
+      "difficiles": 151
+     },
+     "hdf": {
+      "projets": 277,
+      "difficiles": 151
+     },
+     "france": {
+      "projets": 3027,
+      "difficiles": 1548
+     }
+    },
+    "M1X81": {
+     "lille": {
+      "projets": 357,
+      "difficiles": 61
+     },
+     "nord": {
+      "projets": 465,
+      "difficiles": 128
+     },
+     "hdf": {
+      "projets": 570,
+      "difficiles": 166
+     },
+     "france": {
+      "projets": 10754,
+      "difficiles": 5259
+     }
+    }
+   }
+  }
+ ],
+ "source": "Enquête Besoins en Main-d'Œuvre, France Travail (data.gouv.fr)"
+}

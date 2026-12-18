@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="lecture.css?v=1">
 <link rel="stylesheet" href="graduates.css?v=4">
 <link rel="stylesheet" href="plan.css?v=1">
+<link rel="stylesheet" href="marche.css?v=1">
 </head>
 <body>
 
@@ -49,6 +50,7 @@
       <button class="tt-onglet" type="button" data-panneau="spontanees" aria-pressed="false">Candidatures spontanées</button>
       <button class="tt-onglet" type="button" data-panneau="graduate" aria-pressed="false">Graduate programs</button>
       <button class="tt-onglet" type="button" data-panneau="sites" aria-pressed="false">Sites d'emploi</button>
+      <button class="tt-onglet" type="button" data-panneau="marche" aria-pressed="false">Marché à Lille</button>
     </nav>
 
     <div class="tt-panneau" id="tp-offres">
@@ -145,6 +147,8 @@
 
     <div class="tt-panneau" id="tp-sites" hidden></div>
 
+    <div class="tt-panneau" id="tp-marche" hidden></div>
+
   </main>
 
   <footer class="a-footer">
@@ -189,6 +193,8 @@
 <script src="spontanees.js?v=3"></script>
 <script src="graduates.js?v=6"></script>
 <script src="sites.js?v=2"></script>
+<script src="marche-donnees.js"></script>
+<script src="marche.js?v=1"></script>
 <script src="onglets.js?v=1"></script>
 <script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js")})</script>
 </body>
