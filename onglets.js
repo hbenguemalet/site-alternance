@@ -1,4 +1,4 @@
-/* Onglets principaux : Offres · Candidatures spontanées · Graduate programs · Sites d'emploi */
+/* Onglets principaux : Offres · Candidatures spontanées · Graduate programs · Sites d'emploi · Marché à Lille */
 (function () {
   "use strict";
   var CLE = "alternance-data-2027:onglet";

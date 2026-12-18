@@ -1,0 +1,86 @@
+/* Onglet « Marché » : observatoire du marché data à Lille */
+#tp-marche{
+  --mk-cdi: #257de0; --mk-alt: #f47230; --mk-autre: #b9c0bc;
+  --mk-surface: var(--s-surface, #fff);
+}
+html[data-theme="dark"] #tp-marche{ --mk-cdi: #338ced; --mk-alt: #e76624; --mk-autre: #4b5652; --mk-surface: var(--s-surface, #1d2423); }
+.mk-tete{ margin-bottom: 14px; }
+.mk-titre{ margin: 0 0 6px; font-size: 22px; color: var(--a-ink-strong); }
+.mk-intro{ margin: 0 0 12px; font-size: 14px; line-height: 1.5; }
+.mk-maj{ color: var(--a-ink-soft); }
+.mk-vide{ font-size: 14px; color: var(--a-ink-soft); }
+.mk-bloc{ margin: 0 0 16px; padding: 16px; border-radius: var(--a-radius); background: var(--mk-surface); box-shadow: 0 0 0 1px var(--a-frame-edge); }
+.mk-h3{ margin: 0 0 8px; font-size: 17px; color: var(--a-ink-strong); }
+.mk-sous{ margin: 14px 0 6px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--a-ink-soft); }
+.mk-note{ margin: 6px 0 0; font-size: 13px; }
+
+.mk-tuiles{ display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); margin: 0 0 16px; }
+.mk-tuile{ padding: 14px; border-radius: var(--a-radius-sm); background: var(--mk-surface); box-shadow: 0 0 0 1px var(--a-frame-edge); display: flex; flex-direction: column; gap: 2px; }
+.mk-tuile b{ font-size: 28px; line-height: 1.1; color: var(--a-ink-strong); font-variant-numeric: tabular-nums; }
+.mk-tuile span{ font-size: 13px; color: var(--a-ink); }
+.mk-tuile small{ font-size: 12px; color: var(--a-ink-soft); }
+.mk-tuiles--petit{ margin-top: 10px; }
+.mk-tuiles--petit .mk-tuile{ box-shadow: none; background: var(--a-accent-pale); }
+.mk-tuiles--petit .mk-tuile b{ font-size: 22px; }
+
+.mk-retenir ul{ margin: 0; padding-left: 1.2em; display: grid; gap: 6px; font-size: 14px; line-height: 1.45; }
+
+.mk-barres{ display: grid; gap: 6px; }
+.mk-ligne{ display: grid; grid-template-columns: minmax(0, 38%) 1fr auto; gap: 8px; align-items: center; font-size: 13px; border-radius: 4px; }
+.mk-ligne:hover, .mk-ligne:focus-visible{ background: var(--a-accent-pale); outline: none; }
+.mk-lib{ overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--a-ink-strong); }
+.mk-piste{ position: relative; height: 14px; }
+.mk-barre{ position: absolute; left: 0; top: 0; bottom: 0; background: var(--a-accent); border-radius: 0 4px 4px 0; min-width: 2px; }
+.mk-repere{ position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--a-ink-strong); border-radius: 1px; }
+.mk-val{ font-variant-numeric: tabular-nums; font-weight: 700; color: var(--a-ink-strong); white-space: nowrap; }
+.mk-val small{ font-weight: 400; color: var(--a-ink-soft); }
+@media (max-width: 560px){
+  .mk-ligne{ grid-template-columns: 1fr auto; }
+  .mk-lib{ grid-column: 1 / -1; white-space: normal; }
+}
+
+.mk-legende{ display: flex; flex-wrap: wrap; gap: 12px; margin: 4px 0 8px; font-size: 12px; }
+.mk-legende span{ display: inline-flex; align-items: center; gap: 5px; }
+.mk-legende i{ display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
+.mk-legende .mk-c-repere{ width: 3px; height: 14px; border-radius: 1px; background: var(--a-ink-strong); }
+.mk-c-barre{ background: var(--a-accent); }
+.mk-c-cdi{ background: var(--mk-cdi); }
+.mk-c-alternance{ background: var(--mk-alt); }
+.mk-c-autre{ background: var(--mk-autre); }
+
+.mk-colonnes{ display: grid; grid-template-columns: repeat(var(--nb), minmax(0, 1fr)); gap: 4px; align-items: end; height: 160px; padding-bottom: 20px; position: relative; border-bottom: 1px solid var(--a-frame-edge); }
+.mk-col{ position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; height: 100%; border-radius: 4px; }
+.mk-col:hover, .mk-col:focus-visible{ background: var(--a-accent-pale); outline: none; }
+.mk-pile{ display: flex; flex-direction: column-reverse; gap: 2px; max-width: 42px; width: 100%; margin: 0 auto; }
+.mk-pile i{ display: block; min-height: 2px; }
+.mk-pile i:last-child{ border-radius: 4px 4px 0 0; }
+.mk-col-n{ text-align: center; font-size: 11px; font-weight: 700; color: var(--a-ink-strong); }
+.mk-col-l{ position: absolute; bottom: -18px; left: 0; right: 0; text-align: center; font-size: 10.5px; color: var(--a-ink-soft); white-space: nowrap; overflow: hidden; }
+
+.mk-deux{ display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.mk-listes{ display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.mk-listes ol{ margin: 0; padding: 0; list-style: none; display: grid; gap: 3px; font-size: 13px; }
+.mk-listes li{ display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dotted var(--a-frame-edge); padding-bottom: 2px; }
+.mk-listes li span{ overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mk-listes li b{ font-variant-numeric: tabular-nums; color: var(--a-ink-strong); }
+
+.mk-salaire{ max-width: 520px; }
+.mk-sal-piste{ display: block; position: relative; height: 18px; border-radius: 9px; background: var(--a-accent-pale); }
+.mk-sal-boite{ position: absolute; top: 3px; bottom: 3px; border-radius: 6px; background: var(--a-accent-soft); }
+.mk-sal-med{ position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; background: var(--a-accent-deep); border-radius: 2px; }
+.mk-sal-axe{ display: flex; justify-content: space-between; font-size: 11px; color: var(--a-ink-soft); margin-top: 3px; }
+.mk-sal-axe span:nth-child(2){ position: relative; left: -4.5%; }
+
+.mk-bascule{ display: flex; gap: 6px; }
+.mk-table{ margin-top: 10px; font-size: 13px; }
+.mk-table summary{ cursor: pointer; color: var(--a-accent-deep); font-weight: 700; }
+html[data-theme="dark"] .mk-table summary{ color: var(--a-accent-soft); }
+.mk-defile{ overflow-x: auto; }
+.mk-table table{ border-collapse: collapse; margin-top: 6px; min-width: 100%; }
+.mk-table th, .mk-table td{ padding: 4px 8px; text-align: right; border-bottom: 1px solid var(--a-frame-edge); font-variant-numeric: tabular-nums; }
+.mk-table th[scope=row], .mk-table thead th:first-child{ text-align: left; font-weight: 400; }
+.mk-offres{ margin: 6px 0 0; padding-left: 1.1em; display: grid; gap: 4px; }
+.mk-offres a{ color: var(--a-accent-deep); }
+html[data-theme="dark"] .mk-offres a{ color: var(--a-accent-soft); }
+.mk-offres small{ color: var(--a-ink-soft); }
+.mk-sources{ margin: 0; padding-left: 1.1em; font-size: 13px; line-height: 1.5; display: grid; gap: 4px; }

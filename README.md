@@ -6,6 +6,9 @@ toutes les heures par GitHub Actions (pas besoin d'allumer un PC).
 - `index.html`, `style.css`, `theme.css`, `app.js`, `bot.svg` : la page.
 - `offres.js` : les offres, réécrites par le bot.
 - `bot/` : le bot (pages carrières d'entreprises ; alertes e-mail en option). Réglages : `bot/config.yaml`, `bot/profiles.yaml`.
+- `marche.js`, `marche.css`, `marche-donnees.js` : onglet « Marché à Lille » (observatoire du marché data, CDI et alternance).
+  `marche-donnees.js` est réécrit à chaque passage par `bot/src/jobbot/observatoire.py` ; l'enquête BMO vient de
+  `scripts/bmo_lille.json` (relancer `scripts/bmo_lille.py` chaque année en avril, quand France Travail publie l'enquête).
 - `.github/workflows/bot.yml` : lance le bot chaque heure, sauvegarde sa mémoire (branche `bot-data`), publie la page.
 
 
@@ -47,5 +50,9 @@ rater aucune relance pendant la recherche.
 - **Outils demandés vs avancée du bootcamp** : voir quelles offres sont déjà accessibles aujourd'hui (tri « Compétences »).
 - **Onglets Candidatures spontanées, Graduate programs, Sites d'emploi** : élargir la recherche au-delà des annonces publiées (entreprises à contacter, programmes de recrutement, annuaire des plateformes).
 - **Consultation seule pour les visiteurs** : le lien peut être partagé sans que quelqu'un puisse modifier l'affichage de l'autre ; le propriétaire se débloque par lien privé.
+- **Onglet « Marché à Lille »** : savoir où en est le marché data lillois avant de choisir ses cibles. Projets de recrutement par métier
+  (enquête BMO de France Travail, 2026 comparé à 2025, part des recrutements jugés difficiles), offres d'alternance en ligne autour de Lille
+  (La bonne alternance, relevé chaque jour), et les offres repérées par le bot gardées dans un journal permanent (CDI vs alternance,
+  outils demandés, salaires, employeurs, Lille vs Paris). Inspiré de l'observatoire « marché de l'emploi data en Pays de la Loire » de pat-pajero85.
 - **Sauvegarde / import JSON, export CSV** : les choix vivent dans le navigateur, donc il faut pouvoir changer d'appareil.
 - **Notifications (Discord / ntfy) et `scripts/alertes_offres.py`** : être prévenu dès qu'une offre pertinente sort.
