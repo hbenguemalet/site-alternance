@@ -70,7 +70,8 @@
       t += tuile(n(p), "projets de recrutement data / informatique en " + an.annee, avant ? variation(p, p0) + " par rapport à " + avant.annee : "");
       t += tuile(pct(d, p) + " %", "de ces projets jugés difficiles", "par les employeurs, " + an.annee);
     }
-    if (lba) t += tuile(n(lba.n), "offres d'alternance en ligne", "à " + lba.rayon_km + " km de Lille, le " + esc(dateFr(lba.date)));
+    if (lba && lba.n) t += tuile(n(lba.n), "offres d'alternance data en ligne", "à " + lba.rayon_km + " km de Lille, le " + esc(dateFr(lba.date)));
+    else if (lba && lba.entreprises) t += tuile(n(lba.entreprises), "entreprises susceptibles de prendre un alternant", "à " + lba.rayon_km + " km de Lille (La bonne alternance), aucune offre data publiée ce jour");
     var sal = bot.lille && bot.lille.salaires && bot.lille.salaires.cdi;
     if (sal) t += tuile(n(sal.mediane / 1000) + " k€", "salaire médian des CDI repérés", "brut annuel, sur " + sal.n + " offres affichant un salaire");
     h += '<div class="mk-tuiles">' + t + "</div>";
@@ -104,12 +105,16 @@
     /* alternance en ce moment */
     if (lba) {
       var rl = Object.keys(lba.par_rome || {}).filter(function (c) { return lba.par_rome[c].offres || lba.par_rome[c].entreprises; })
-        .map(function (c) { return { l: lba.romes[c] || c, v: lba.par_rome[c].offres, badge: lba.par_rome[c].entreprises ? lba.par_rome[c].entreprises + " entr." : "",
-          info: lba.par_rome[c].entreprises + " entreprises susceptibles de recruter" }; })
+        .map(function (c) { var x = lba.par_rome[c]; return { l: lba.romes[c] || c, v: x.entreprises, badge: x.offres + " offre" + (x.offres > 1 ? "s" : ""),
+          info: (x.entreprises >= 150 ? "150 ou plus" : x.entreprises) + " entreprises susceptibles de recruter, " + x.offres + " offres publiées" }; })
         .sort(function (a, b) { return b.v - a.v; });
-      var corps = rl.length ? barres(rl) : '<p class="mk-vide">Aucune offre relevée pour l\'instant.</p>';
+      var corps = '<p class="mk-sous">Entreprises susceptibles de recruter un alternant, par métier (et offres publiées)</p>' +
+        (rl.length ? barres(rl) : '<p class="mk-vide">Rien de relevé pour l\'instant.</p>') +
+        '<p class="mk-note">L\'API plafonne à 150 entreprises par métier : une barre à 150 veut dire « 150 ou plus ». ' +
+        (lba.n ? "" : "Aucune offre d'alternance data n'est publiée en ce moment à " + lba.rayon_km + " km : la plupart sortent entre février et juin pour une rentrée en septembre. ") +
+        'Les listes d\'entreprises sont dans l\'onglet « Candidatures spontanées ».</p>';
       var histo = (lba.historique || []).filter(function (x) { return x.offres != null; });
-      if (histo.length >= 2) {
+      if (histo.length >= 2 && histo.some(function (x) { return x.offres; })) {
         corps += '<p class="mk-sous">Offres d\'alternance en ligne, jour après jour</p>' + colonnes(histo.slice(-60).map(function (x) {
           return { l: x.date, parts: [["alternance", x.offres]] };
         }), { alternance: "Offres d'alternance" });
@@ -226,6 +231,8 @@
       if (o.length) L.push("Outils les plus cités dans ces annonces : " + o.map(esc).join(", ") + ". À mettre en avant sur le CV s'ils font partie du bootcamp.");
     }
     if (lba && lba.n) L.push(n(lba.n) + " offres d'alternance data / informatique sont en ligne en ce moment autour de Lille sur La bonne alternance.");
+    else if (lba && lba.entreprises) L.push("Aucune offre d'alternance data publiée en ce moment à " + lba.rayon_km + " km de Lille sur La bonne alternance, mais " + n(lba.entreprises) +
+      " entreprises y sont repérées comme susceptibles de prendre un alternant : c'est le moment des candidatures spontanées, avant la vague d'offres du printemps.");
     return L.length ? '<section class="mk-bloc mk-retenir"><h3 class="mk-h3">À retenir</h3><ul>' + L.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul></section>" : "";
   }
 

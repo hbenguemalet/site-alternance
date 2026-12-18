@@ -40,7 +40,8 @@ def test_construire(tmp_path):
         jobs = [job(1, "Alternance data analyst")] if code == "M1419" else []
         if code == "M1805":
             jobs = [job(1, "Alternance data analyst"), job(2, "Alternance dev")]
-        return httpx.Response(200, json={"jobs": jobs, "recruiters": [{}] * 3})
+        recs = [{"workplace": {"siret": f"{code}{i}" if i else "commun"}} for i in range(3)]
+        return httpx.Response(200, json={"jobs": jobs, "recruiters": recs})
 
     client = httpx.Client(transport=httpx.MockTransport(reponse))
     m = obs.construire(racine, data, token="t", client=client)
@@ -50,6 +51,7 @@ def test_construire(tmp_path):
     assert m["lba"]["n"] == 2  # dédoublonnées entre métiers
     assert m["lba"]["par_rome"]["M1805"] == {"offres": 2, "entreprises": 3}
     assert m["lba"]["villes"] == {"Lille": 2}
+    assert m["lba"]["entreprises"] == 1 + 2 * len(obs.ROMES)  # « commun » compté une fois
     assert len(m["lba"]["historique"]) == 1
     # sans jeton : le dernier relevé réussi est réutilisé, le journal garde les offres
     (data / "site_alternance-data.json").write_text("{}", "utf-8")

@@ -146,7 +146,7 @@ def lba_releve(token: str, client: httpx.Client | None = None, lat: float = LILL
     """Une recherche par métier autour de Lille : nombre d'offres d'alternance et d'entreprises
     « susceptibles de recruter », plus le détail des offres (dédoublonnées entre métiers)."""
     client = client or httpx.Client(timeout=30)
-    par_rome, offres = {}, {}
+    par_rome, offres, entreprises = {}, {}, set()
     for code in ROMES:
         try:
             r = client.get(ENDPOINT, params={"romes": code, "latitude": lat, "longitude": lon, "radius": RAYON_KM},
@@ -161,12 +161,18 @@ def lba_releve(token: str, client: httpx.Client | None = None, lat: float = LILL
         jobs = data.get("jobs") or []
         recs = data.get("recruiters") or []
         par_rome[code] = {"offres": len(jobs), "entreprises": len(recs)}
+        for x in recs:
+            wp = x.get("workplace") or x.get("company") or {}
+            cle = str(wp.get("siret") or wp.get("name") or wp.get("brand") or "")
+            if cle:
+                entreprises.add(cle)
         for j in jobs:
             jid = str(_get(j, "identifier", "id") or _get(j, "identifier", "partner_job_id") or "")
             if jid and jid not in offres:
                 offres[jid] = lba_offre(j, code)
         log.info("La bonne alternance [%s %s] : %d offres, %d entreprises", code, ROMES[code], len(jobs), len(recs))
-    return {"date": date.today().isoformat(), "par_rome": par_rome, "offres": list(offres.values())}
+    return {"date": date.today().isoformat(), "par_rome": par_rome, "offres": list(offres.values()),
+            "entreprises": len(entreprises)}
 
 
 def lba_offre(j: dict, rome: str) -> dict:
@@ -198,7 +204,7 @@ def lba_historique(releve: dict, chemin: Path) -> list[dict]:
     """Garde un relevé par jour (le dernier du jour remplace le précédent) : totaux seulement."""
     h = json.loads(chemin.read_text("utf-8")) if chemin.exists() else []
     if releve.get("par_rome"):
-        ligne = {"date": releve["date"], "offres": len(releve["offres"]),
+        ligne = {"date": releve["date"], "offres": len(releve["offres"]), "entreprises": releve.get("entreprises"),
                  "par_rome": {k: v["offres"] for k, v in releve["par_rome"].items()}}
         h = [x for x in h if x["date"] != ligne["date"]] + [ligne]
     h = sorted(h, key=lambda x: x["date"])[-GARDER_JOURS_LBA:]
@@ -211,6 +217,7 @@ def stats_lba(releve: dict) -> dict:
     O = releve.get("offres") or []
     return {
         "date": releve.get("date"), "n": len(O), "par_rome": releve.get("par_rome") or {},
+        "entreprises": releve.get("entreprises"),
         "diplomes": dict(Counter(o["diplome"] or "Non précisé" for o in O).most_common(8)),
         "contrats": dict(Counter(o["contrat"] or "Non précisé" for o in O).most_common(4)),
         "villes": dict(Counter(o["ville"] or "?" for o in O).most_common(8)),
