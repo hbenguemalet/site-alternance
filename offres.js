@@ -50,7 +50,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [
     "Power BI"
@@ -79,7 +79,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [
     "Power BI"
@@ -169,7 +169,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "dbt"
@@ -227,7 +227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [],
    "signaux": {
@@ -254,7 +254,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [
     "AWS"
@@ -368,7 +368,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-23T14:39:56+00:00",
    "outils": [
     "Python",
@@ -428,7 +428,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-20T01:54:11+00:00",
    "outils": [],
    "signaux": {
@@ -455,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [],
    "signaux": {
@@ -482,7 +482,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [],
    "signaux": {
@@ -511,7 +511,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [],
    "signaux": {
@@ -538,7 +538,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T17:42:22+00:00",
    "outils": [],
    "signaux": {
@@ -565,7 +565,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [],
    "signaux": {
@@ -592,7 +592,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [],
    "signaux": {
@@ -619,7 +619,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [],
    "signaux": {
@@ -646,7 +646,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [],
    "signaux": {
@@ -675,7 +675,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T19:44:18+00:00",
    "outils": [],
    "signaux": {
@@ -702,7 +702,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T14:22:41+00:00",
    "outils": [],
    "signaux": {
@@ -729,7 +729,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -812,7 +812,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-15T16:46:07+00:00",
    "outils": [],
    "signaux": {
@@ -922,7 +922,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-14T20:12:33+00:00",
    "outils": [],
    "signaux": {
@@ -1169,7 +1169,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [
     "BigQuery",
@@ -1253,7 +1253,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [
     "GCP"
@@ -1282,7 +1282,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -1338,7 +1338,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1419,7 +1419,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -1446,7 +1446,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-07T15:12:08+00:00",
    "outils": [],
    "signaux": {
@@ -1527,7 +1527,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-07T15:12:08+00:00",
    "outils": [],
    "signaux": {
@@ -1554,7 +1554,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-06T13:24:42+00:00",
    "outils": [],
    "signaux": {
@@ -1583,7 +1583,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-06T13:24:42+00:00",
    "outils": [],
    "signaux": {
@@ -1637,7 +1637,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -2676,7 +2676,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -2730,7 +2730,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2757,7 +2757,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [
     "Databricks"
@@ -2786,7 +2786,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2813,7 +2813,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2840,7 +2840,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -2921,7 +2921,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [
     "GCP"
@@ -3033,7 +3033,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3143,7 +3143,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3170,7 +3170,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3224,7 +3224,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3280,7 +3280,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -3314,7 +3314,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3353,7 +3353,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3396,7 +3396,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3438,7 +3438,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3478,7 +3478,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3517,7 +3517,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [
     "SQL",
@@ -3548,7 +3548,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [
     "Python"
@@ -3577,7 +3577,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-14T05:01:23+00:00",
    "outils": [],
    "signaux": {
@@ -3634,7 +3634,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [
     "dbt"
@@ -3692,7 +3692,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [],
    "signaux": {
@@ -3719,7 +3719,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [
     "Spark",
@@ -3749,7 +3749,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [
     "Azure"
@@ -3778,7 +3778,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T05:15:30+00:00",
    "outils": [],
    "signaux": {
@@ -3807,7 +3807,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -4082,7 +4082,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4122,7 +4122,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4157,7 +4157,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4192,7 +4192,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4227,7 +4227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4296,7 +4296,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4330,7 +4330,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4366,7 +4366,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4460,7 +4460,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -4651,7 +4651,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -4789,7 +4789,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-28T18:54:41+00:00",
    "outils": [],
    "signaux": {
@@ -4924,7 +4924,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -5005,7 +5005,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T21:56:38+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -5032,7 +5032,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-20T20:10:54+00:00",
    "outils": [
     "Snowflake",
@@ -5103,7 +5103,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5139,7 +5139,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "BigQuery",
@@ -5172,7 +5172,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5209,7 +5209,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5305,7 +5305,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [],
    "signaux": {
@@ -5332,7 +5332,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [],
    "signaux": {
@@ -5359,7 +5359,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T05:15:30+00:00",
    "outils": [],
    "signaux": {
@@ -5389,7 +5389,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T05:15:30+00:00",
    "outils": [],
    "signaux": {
@@ -5416,7 +5416,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T05:15:30+00:00",
    "outils": [],
    "signaux": {
@@ -5443,7 +5443,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-18T05:15:30+00:00",
    "outils": [],
    "signaux": {
@@ -5609,7 +5609,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-15T16:46:07+00:00",
    "outils": [],
    "signaux": {
@@ -5744,7 +5744,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -5773,7 +5773,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -5805,7 +5805,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -5842,7 +5842,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5874,7 +5874,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5907,7 +5907,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5946,7 +5946,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5979,7 +5979,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -6006,7 +6006,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -6174,7 +6174,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [],
    "signaux": {
@@ -6201,7 +6201,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6238,7 +6238,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6346,7 +6346,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6383,7 +6383,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6418,7 +6418,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6453,7 +6453,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6486,7 +6486,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6521,7 +6521,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6556,7 +6556,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6592,7 +6592,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6663,7 +6663,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -6735,7 +6735,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -6770,7 +6770,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T14:22:41+00:00",
    "outils": [
     "SQL",
@@ -6806,7 +6806,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -6833,7 +6833,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -6860,7 +6860,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-17T00:55:35+00:00",
    "outils": [
     "SQL"
@@ -6952,7 +6952,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [
     "SQL",
@@ -6990,7 +6990,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [
     "BigQuery",
@@ -7026,7 +7026,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7065,7 +7065,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7099,7 +7099,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7133,7 +7133,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7168,7 +7168,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Excel",
@@ -7202,7 +7202,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -7231,7 +7231,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -7267,7 +7267,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -7303,7 +7303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -7332,7 +7332,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7361,7 +7361,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7393,7 +7393,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7423,7 +7423,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7488,7 +7488,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7558,7 +7558,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7589,7 +7589,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7655,7 +7655,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7720,7 +7720,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7752,7 +7752,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [],
    "signaux": {
@@ -7782,7 +7782,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7847,7 +7847,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7880,7 +7880,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -7912,7 +7912,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7948,7 +7948,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7984,7 +7984,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8165,7 +8165,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-20T08:03:53+00:00",
+   "vu": "2026-12-20T14:30:13+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python"
@@ -8421,16 +8421,6 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "SNCF CONNECT & TECH SERVICES",
-   "ville": "lille",
-   "adresse": "19 RUE D'AMIENS 59800 LILLE",
-   "secteur": "Edition de logiciels applicatifs",
-   "taille": "50-99",
-   "siret": "48381561900125",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/48381561900125/sncf-connect-tech-services",
-   "site": ""
-  },
-  {
    "nom": "DERNIER CRI",
    "ville": "lille",
    "adresse": "19 RUE D'AMIENS 59800 LILLE",
@@ -8438,6 +8428,16 @@ window.STAGES = {
    "taille": "20-49",
    "siret": "52467126000122",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52467126000122/dernier-cri",
+   "site": ""
+  },
+  {
+   "nom": "SNCF CONNECT & TECH SERVICES",
+   "ville": "lille",
+   "adresse": "19 RUE D'AMIENS 59800 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "50-99",
+   "siret": "48381561900125",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/48381561900125/sncf-connect-tech-services",
    "site": ""
   },
   {
@@ -8461,23 +8461,13 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "SKELLO",
+   "nom": "MADER",
    "ville": "lille",
-   "adresse": "59 rue Nationale 59800 LILLE",
-   "secteur": "Edition de logiciels applicatifs",
-   "taille": "0-0",
-   "siret": "82027595600044",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82027595600044/skello",
-   "site": ""
-  },
-  {
-   "nom": "INETUM",
-   "ville": "lille",
-   "adresse": "238 rue Pierre Mauroy 59800 LILLE",
+   "adresse": "68 RUE DES SARRAZINS 59000 LILLE",
    "secteur": "Conseil en systèmes et logiciels informatiques",
    "taille": "0-0",
-   "siret": "38536571300945",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/38536571300945/inetum",
+   "siret": "98190482400019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98190482400019/miaj-services",
    "site": ""
   },
   {
@@ -8488,16 +8478,6 @@ window.STAGES = {
    "taille": "0-0",
    "siret": "10266299600010",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10266299600010/dholl-studio",
-   "site": ""
-  },
-  {
-   "nom": "EFFECT SOFTWARE",
-   "ville": "lille",
-   "adresse": "34 boulevard Jean Baptiste Lebas 59000 LILLE",
-   "secteur": "Edition de logiciels applicatifs",
-   "taille": "6-9",
-   "siret": "45360944800049",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/45360944800049/effect-software",
    "site": ""
   },
   {
@@ -8561,13 +8541,13 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "ALGOCAT",
+   "nom": "CARBON MAPS",
    "ville": "lille",
    "adresse": "34 place du General De Gaulle 59800 LILLE",
    "secteur": "Programmation informatique",
    "taille": "0-0",
-   "siret": "91900356600024",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91900356600024/algocat",
+   "siret": "92226048400022",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92226048400022/carbon-maps",
    "site": ""
   },
   {
@@ -8581,13 +8561,23 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "CARBON MAPS",
+   "nom": "ALGOCAT",
    "ville": "lille",
    "adresse": "34 place du General De Gaulle 59800 LILLE",
    "secteur": "Programmation informatique",
    "taille": "0-0",
-   "siret": "92226048400022",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92226048400022/carbon-maps",
+   "siret": "91900356600024",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91900356600024/algocat",
+   "site": ""
+  },
+  {
+   "nom": "SMILE",
+   "ville": "lille",
+   "adresse": "7 BOULEVARD LOUIS XIV 59800 LILLE",
+   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "taille": "20-49",
+   "siret": "37861536300231",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/37861536300231/smile",
    "site": ""
   },
   {
@@ -8628,16 +8618,6 @@ window.STAGES = {
    "taille": "1-2",
    "siret": "92779375200019",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92779375200019/upscale-innovations",
-   "site": ""
-  },
-  {
-   "nom": "MOBILE HOUSE",
-   "ville": "lille",
-   "adresse": "57 rue Faidherbe 59800 LILLE",
-   "secteur": "Réparation d'ordinateurs et d'équipements périphériques",
-   "taille": "0-0",
-   "siret": "10219780300012",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10219780300012/mh-digital",
    "site": ""
   },
   {
@@ -8761,13 +8741,13 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "SAFERCY",
+   "nom": "SNCF VOYAGEURS",
    "ville": "lille",
-   "adresse": "207 AVENUE WILLY BRANDT 59777 LILLE",
-   "secteur": "Conseil en systèmes et logiciels informatiques",
+   "adresse": "11 parvis de Rotterdam 59777 LILLE",
+   "secteur": "Transport ferroviaire interurbain de voyageurs",
    "taille": "0-0",
-   "siret": "93903337900016",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93903337900016/safercy",
+   "siret": "51903758413739",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51903758413739/sncf-voyageurs",
    "site": ""
   },
   {
@@ -8778,16 +8758,6 @@ window.STAGES = {
    "taille": "250-499",
    "siret": "55204944704453",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/55204944704453/societe-nationale-sncf",
-   "site": ""
-  },
-  {
-   "nom": "SNCF VOYAGEURS",
-   "ville": "lille",
-   "adresse": "11 parvis de Rotterdam 59777 LILLE",
-   "secteur": "Transport ferroviaire interurbain de voyageurs",
-   "taille": "0-0",
-   "siret": "51903758413739",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51903758413739/sncf-voyageurs",
    "site": ""
   },
   {
@@ -8808,26 +8778,6 @@ window.STAGES = {
    "taille": "0-0",
    "siret": "94268945600013",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/94268945600013/oryjin",
-   "site": ""
-  },
-  {
-   "nom": "ARMONIE",
-   "ville": "lille",
-   "adresse": "612 rue de la Chaude Riviere 59800 LILLE",
-   "secteur": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
-   "taille": "0-0",
-   "siret": "52849125100062",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52849125100062/armonie",
-   "site": ""
-  },
-  {
-   "nom": "WEBNET",
-   "ville": "lille",
-   "adresse": "55 rue de Luxembourg 59777 LILLE",
-   "secteur": "Conseil en systèmes et logiciels informatiques",
-   "taille": "0-0",
-   "siret": "40382187900133",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/40382187900133/webnet",
    "site": ""
   },
   {
@@ -8961,16 +8911,6 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "AROBAS MUSIC",
-   "ville": "lille",
-   "adresse": "71 quai de l Ouest 59000 LILLE",
-   "secteur": "Edition de logiciels applicatifs",
-   "taille": "10-19",
-   "siret": "44434102800058",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/44434102800058/arobas-music",
-   "site": ""
-  },
-  {
    "nom": "AXOMOVE",
    "ville": "lille",
    "adresse": "177 ALLEE CLEMENTINE DEMAN 59000 LILLE",
@@ -8978,16 +8918,6 @@ window.STAGES = {
    "taille": "0-0",
    "siret": "82930612500024",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82930612500024/axomove",
-   "site": ""
-  },
-  {
-   "nom": "BELFOR.IO",
-   "ville": "lille",
-   "adresse": "177 allee Clementime Deman 59000 LILLE",
-   "secteur": "Programmation informatique",
-   "taille": "0-0",
-   "siret": "10143625100017",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10143625100017/belfor-io",
    "site": ""
   },
   {
@@ -9001,6 +8931,16 @@ window.STAGES = {
    "site": ""
   },
   {
+   "nom": "BELFOR.IO",
+   "ville": "lille",
+   "adresse": "177 allee Clementime Deman 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "10143625100017",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10143625100017/belfor-io",
+   "site": ""
+  },
+  {
    "nom": "WAYKONECT",
    "ville": "lille",
    "adresse": "225 rue des Templiers 59000 LILLE",
@@ -9011,16 +8951,6 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "TRANSOFT SOLUTIONS (FRANCE)",
-   "ville": "lille",
-   "adresse": "225 rue des Templiers 59000 LILLE",
-   "secteur": "Programmation informatique",
-   "taille": "3-5",
-   "siret": "98246759900022",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98246759900022/transoft-solutions-france",
-   "site": ""
-  },
-  {
    "nom": "INFO-LOGI-SANTE",
    "ville": "lille",
    "adresse": "225 rue des Templiers 59000 LILLE",
@@ -9028,6 +8958,16 @@ window.STAGES = {
    "taille": "20-49",
    "siret": "48001404200026",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/48001404200026/info-logi-sante",
+   "site": ""
+  },
+  {
+   "nom": "TRANSOFT SOLUTIONS (FRANCE)",
+   "ville": "lille",
+   "adresse": "225 rue des Templiers 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "3-5",
+   "siret": "98246759900022",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98246759900022/transoft-solutions-france",
    "site": ""
   },
   {
@@ -9081,6 +9021,66 @@ window.STAGES = {
    "site": ""
   },
   {
+   "nom": "KODDEX",
+   "ville": "lille",
+   "adresse": "165 avenue de Bretagne 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "93191428700012",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/93191428700012/koddex",
+   "site": ""
+  },
+  {
+   "nom": "NEXUS MANAGER",
+   "ville": "lille",
+   "adresse": "165 avenue de Bretagne 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "10192092400012",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/10192092400012/nexus-manager",
+   "site": ""
+  },
+  {
+   "nom": "SPARKOW",
+   "ville": "lille",
+   "adresse": "165 avenue de Bretagne 59000 LILLE",
+   "secteur": "Edition de logiciels applicatifs",
+   "taille": "0-0",
+   "siret": "85103532900115",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/85103532900115/chapsvision",
+   "site": ""
+  },
+  {
+   "nom": "VIGIE",
+   "ville": "lille",
+   "adresse": "165 AVENUE DE BRETAGNE 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "82314360700039",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/82314360700039/vigie",
+   "site": ""
+  },
+  {
+   "nom": "HENDDU",
+   "ville": "lille",
+   "adresse": "165 avenue de Bretagne 59000 LILLE",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "94465647900010",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/94465647900010/henddu",
+   "site": ""
+  },
+  {
+   "nom": "CLINOTOPIA",
+   "ville": "lille",
+   "adresse": "165 AVENUE DE BRETAGNE 59000 LILLE",
+   "secteur": "Autres activités informatiques",
+   "taille": "0-0",
+   "siret": "92500928400025",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/92500928400025/clinotopia",
+   "site": ""
+  },
+  {
    "nom": "NAMI EUROPE",
    "ville": "paris",
    "adresse": "9 rue du Temple 75004 PARIS",
@@ -9098,6 +9098,16 @@ window.STAGES = {
    "taille": "0-0",
    "siret": "98755327800027",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/98755327800027/crown-procurement",
+   "site": ""
+  },
+  {
+   "nom": "LES AMIS DU CINEMA DU REEL",
+   "ville": "paris",
+   "adresse": "25 rue du Renard 75004 PARIS",
+   "secteur": "Projection de films cinématographiques",
+   "taille": "6-9",
+   "siret": "33078230100023",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/33078230100023/les-amis-du-cinema-du-reel",
    "site": ""
   },
   {
@@ -9201,16 +9211,6 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "METAL GEAR",
-   "ville": "paris",
-   "adresse": "64 rue des Archives 75003 PARIS",
-   "secteur": "Édition de logiciels système et de réseau",
-   "taille": "10-19",
-   "siret": "91497538800028",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/91497538800028/metal-gear",
-   "site": ""
-  },
-  {
    "nom": "UBER EATS FRANCE SAS",
    "ville": "paris",
    "adresse": "5 rue Charlot 75003 PARIS",
@@ -9261,6 +9261,16 @@ window.STAGES = {
    "site": ""
   },
   {
+   "nom": "MK2 ODEON SAINT MICHEL",
+   "ville": "paris",
+   "adresse": "7 rue Hautefeuille 75006 PARIS",
+   "secteur": "Projection de films cinématographiques",
+   "taille": "6-9",
+   "siret": "84492398700078",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/84492398700078/mk2-cinemas",
+   "site": ""
+  },
+  {
    "nom": "ZEUXIS SAS",
    "ville": "paris",
    "adresse": "18 rue Seguier 75006 PARIS",
@@ -9288,16 +9298,6 @@ window.STAGES = {
    "taille": "50-99",
    "siret": "88447669800037",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88447669800037/exalt-it",
-   "site": ""
-  },
-  {
-   "nom": "YAY-YOU ARE YOUNG",
-   "ville": "paris",
-   "adresse": "26 rue Pastourelle 75003 PARIS",
-   "secteur": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
-   "taille": "20-49",
-   "siret": "79754895500039",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79754895500039/yay-you-are-young",
    "site": ""
   },
   {
@@ -9361,26 +9361,6 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "GARDE REPUBLICAINE",
-   "ville": "paris",
-   "adresse": "12 BOULEVARD HENRI IV 75004 PARIS",
-   "secteur": "Activités d'ordre public et de sécurité",
-   "taille": "0-0",
-   "siret": "15700018300010",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/15700018300010/garde-republicaine",
-   "site": ""
-  },
-  {
-   "nom": "NOVADE SOLUTIONS EUROPE",
-   "ville": "paris",
-   "adresse": "40 rue du Louvre 75001 PARIS",
-   "secteur": "Edition de logiciels outils de développement et de langages",
-   "taille": "0-0",
-   "siret": "83416774400053",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/83416774400053/novade-solutions-europe",
-   "site": ""
-  },
-  {
    "nom": "ALFIC",
    "ville": "paris",
    "adresse": "40 rue du Louvre 75001 PARIS",
@@ -9398,6 +9378,26 @@ window.STAGES = {
    "taille": "0-0",
    "siret": "79017292800091",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/79017292800091/abbeal",
+   "site": ""
+  },
+  {
+   "nom": "BRIGHT",
+   "ville": "paris",
+   "adresse": "137 RUE VIEILLE DU TEMPLE 75003 PARIS",
+   "secteur": "Portails Internet",
+   "taille": "10-19",
+   "siret": "80779664400019",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/80779664400019/bright",
+   "site": ""
+  },
+  {
+   "nom": "UPSUN",
+   "ville": "paris",
+   "adresse": "22 rue de Palestro 75002 PARIS",
+   "secteur": "Traitement de données, hébergement et activités connexes",
+   "taille": "50-99",
+   "siret": "52149605900044",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/52149605900044/platform-sh-sas",
    "site": ""
   },
   {
@@ -9511,16 +9511,6 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "CAROLINE NAJMAN EURL",
-   "ville": "paris",
-   "adresse": "109 BOULEVARD BEAUMARCHAIS 75003 PARIS",
-   "secteur": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
-   "taille": "10-19",
-   "siret": "51254711800020",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/51254711800020/caroline-najman-eurl",
-   "site": ""
-  },
-  {
    "nom": "INSIDEBOARD AI",
    "ville": "paris",
    "adresse": "100 RUE REAUMUR 75002 PARIS",
@@ -9548,6 +9538,16 @@ window.STAGES = {
    "taille": "20-49",
    "siret": "80211021300039",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/80211021300039/globalia",
+   "site": ""
+  },
+  {
+   "nom": "F. SCHUMACHER & CO FRANCE",
+   "ville": "paris",
+   "adresse": "9 rue Jacob 75006 PARIS",
+   "secteur": "Commerce de gros (commerce interentreprises) de textiles",
+   "taille": "10-19",
+   "siret": "90845790600026",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/90845790600026/f-schumacher-co-france",
    "site": ""
   },
   {
@@ -9651,16 +9651,6 @@ window.STAGES = {
    "site": ""
   },
   {
-   "nom": "DELIGHT",
-   "ville": "paris",
-   "adresse": "93 RUE D'ABOUKIR 75002 PARIS",
-   "secteur": "Programmation informatique",
-   "taille": "0-0",
-   "siret": "81025744400036",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81025744400036/delight",
-   "site": ""
-  },
-  {
    "nom": "SHORTCUT",
    "ville": "paris",
    "adresse": "93 rue d Aboukir 75002 PARIS",
@@ -9668,6 +9658,16 @@ window.STAGES = {
    "taille": "6-9",
    "siret": "88243251100021",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88243251100021/shortcut",
+   "site": ""
+  },
+  {
+   "nom": "DELIGHT",
+   "ville": "paris",
+   "adresse": "93 RUE D'ABOUKIR 75002 PARIS",
+   "secteur": "Programmation informatique",
+   "taille": "0-0",
+   "siret": "81025744400036",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81025744400036/delight",
    "site": ""
   },
   {
@@ -9708,16 +9708,6 @@ window.STAGES = {
    "taille": "0-0",
    "siret": "94287290400027",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/94287290400027/bunka",
-   "site": ""
-  },
-  {
-   "nom": "SA VOLEVATCH",
-   "ville": "paris",
-   "adresse": "40 rue Bonaparte 75006 PARIS",
-   "secteur": "Fabrication d'autres articles de robinetterie",
-   "taille": "6-9",
-   "siret": "39439595800116",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/39439595800116/sa-volevatch",
    "site": ""
   },
   {
@@ -9781,6 +9771,16 @@ window.STAGES = {
    "site": ""
   },
   {
+   "nom": "COMPTOIR INTERNATIONAL DES TISSUS SARL",
+   "ville": "paris",
+   "adresse": "73 rue de Clery 75002 PARIS",
+   "secteur": "Commerce de gros (commerce interentreprises) de textiles",
+   "taille": "10-19",
+   "siret": "43164667800042",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/43164667800042/comptoir-international-des-tissus-sarl",
+   "site": ""
+  },
+  {
    "nom": "PENTALOG FRANCE",
    "ville": "paris",
    "adresse": "124 rue Reaumur 75002 PARIS",
@@ -9818,16 +9818,6 @@ window.STAGES = {
    "taille": "0-0",
    "siret": "81812388700031",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/81812388700031/tripica",
-   "site": ""
-  },
-  {
-   "nom": "SONIO",
-   "ville": "paris",
-   "adresse": "147 rue d Aboukir 75002 PARIS",
-   "secteur": "Programmation informatique",
-   "taille": "10-19",
-   "siret": "88305357100021",
-   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/88305357100021/sonio",
    "site": ""
   },
   {
@@ -9878,6 +9868,16 @@ window.STAGES = {
    "taille": "250-499",
    "siret": "49190454600075",
    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/49190454600075/comuto",
+   "site": ""
+  },
+  {
+   "nom": "INSTITUT EMISSION DEPARTEMENTS OUTRE MER",
+   "ville": "paris",
+   "adresse": "115 rue Reaumur 75002 PARIS",
+   "secteur": "Activités de banque centrale",
+   "taille": "3-5",
+   "siret": "77566560700153",
+   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/77566560700153/institut-emission-departements-outre-mer",
    "site": ""
   }
  ]
