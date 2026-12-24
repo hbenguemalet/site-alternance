@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil alternance-data) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "meilleures": [
   {
    "titre": "Data Analyst Market Data - Power BI / Python H/F",
@@ -19,7 +19,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "Python",
@@ -49,7 +49,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "Power BI"
@@ -78,7 +78,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "Power BI"
@@ -107,7 +107,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "Power BI"
@@ -136,7 +136,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [
     "Power BI"
@@ -165,7 +165,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [
     "Power BI"
@@ -223,7 +223,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-14T20:12:33+00:00",
    "outils": [
     "SQL",
@@ -342,7 +342,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [],
    "signaux": {
@@ -369,7 +369,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [
     "Python",
@@ -426,7 +426,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [
     "AWS"
@@ -455,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -482,7 +482,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [
     "dbt"
@@ -511,7 +511,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-23T14:39:56+00:00",
    "outils": [
     "Python",
@@ -541,7 +541,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [
     "dbt",
@@ -571,7 +571,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -598,7 +598,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -625,7 +625,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -652,7 +652,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -679,7 +679,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [],
    "signaux": {
@@ -706,7 +706,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T03:54:26+00:00",
    "outils": [],
    "signaux": {
@@ -733,7 +733,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [],
    "signaux": {
@@ -762,7 +762,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [],
    "signaux": {
@@ -791,7 +791,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-20T01:54:11+00:00",
    "outils": [],
    "signaux": {
@@ -818,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [],
    "signaux": {
@@ -901,7 +901,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-18T17:42:22+00:00",
    "outils": [],
    "signaux": {
@@ -1065,7 +1065,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-17T14:22:41+00:00",
    "outils": [],
    "signaux": {
@@ -1092,7 +1092,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -1175,7 +1175,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-15T16:46:07+00:00",
    "outils": [],
    "signaux": {
@@ -1285,7 +1285,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-14T20:12:33+00:00",
    "outils": [],
    "signaux": {
@@ -1366,7 +1366,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Power BI"
@@ -1534,7 +1534,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-11T14:59:11+00:00",
    "outils": [],
    "signaux": {
@@ -1618,7 +1618,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -1674,7 +1674,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -1730,7 +1730,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-09T16:32:56+00:00",
    "outils": [],
    "signaux": {
@@ -1811,7 +1811,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-08T16:39:36+00:00",
    "outils": [],
    "signaux": {
@@ -2029,7 +2029,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -2715,7 +2715,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2742,7 +2742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2769,7 +2769,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2958,7 +2958,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -3012,7 +3012,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -3176,7 +3176,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [],
    "signaux": {
@@ -3203,7 +3203,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [
     "GCP"
@@ -3396,7 +3396,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [
     "Databricks"
@@ -3425,7 +3425,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3452,7 +3452,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3506,7 +3506,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3533,7 +3533,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-20T11:30:47+00:00",
    "outils": [],
    "signaux": {
@@ -3562,7 +3562,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -3635,7 +3635,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3678,7 +3678,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3760,7 +3760,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3799,7 +3799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [
     "Power BI"
@@ -3828,7 +3828,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [
     "Python"
@@ -3857,7 +3857,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-14T05:01:23+00:00",
    "outils": [
     "dbt",
@@ -3976,7 +3976,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T05:56:10+00:00",
    "outils": [],
    "signaux": {
@@ -4118,7 +4118,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -4283,7 +4283,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [],
    "signaux": {
@@ -4366,7 +4366,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4406,7 +4406,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4441,7 +4441,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4476,7 +4476,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4511,7 +4511,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4580,7 +4580,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4650,7 +4650,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -5154,7 +5154,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -5181,7 +5181,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -5208,7 +5208,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -5289,7 +5289,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-20T20:10:54+00:00",
    "outils": [
     "Snowflake",
@@ -5360,7 +5360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5396,7 +5396,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "BigQuery",
@@ -5429,7 +5429,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5501,7 +5501,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 55,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -5589,7 +5589,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T05:56:10+00:00",
    "outils": [],
    "signaux": {
@@ -5616,7 +5616,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [
     "Snowflake",
@@ -5876,7 +5876,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-16T08:02:46+00:00",
    "outils": [],
    "signaux": {
@@ -6148,7 +6148,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -6177,7 +6177,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -6209,7 +6209,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -6246,7 +6246,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6311,7 +6311,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6350,7 +6350,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6466,7 +6466,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [
     "GCP"
@@ -6607,7 +6607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6644,7 +6644,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6659,6 +6659,37 @@ window.STAGES = {
     "contrat": "cdi",
     "role": "dev",
     "niveau": "",
+    "domaines": [
+     "industrie"
+    ]
+   }
+  },
+  {
+   "titre": "Analyste développeur Sécurité (H/F)",
+   "entreprise": "NEW NET 3D",
+   "lieu": "59000 Lille",
+   "url": "https://www.meteojob.com/jobs/58829987?utm_source=pole-emploi&utm_medium=aggregator-free",
+   "contrat": "alternance",
+   "etoile": false,
+   "salaire": "",
+   "site": "La bonne alternance",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : 24 mois"
+   ],
+   "score": 40,
+   "vu": "2026-12-24T00:17:54+00:00",
+   "premiere": "2026-12-24T00:17:54+00:00",
+   "outils": [
+    "SQL"
+   ],
+   "signaux": {
+    "contrat": "alternance",
+    "role": "dev",
+    "niveau": "junior",
     "domaines": [
      "industrie"
     ]
@@ -6681,7 +6712,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [
     "dbt",
@@ -6717,7 +6748,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [
     "Python",
@@ -6755,7 +6786,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [
     "Python",
@@ -6863,7 +6894,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6900,7 +6931,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6935,7 +6966,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -6970,7 +7001,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7003,7 +7034,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7038,7 +7069,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7073,7 +7104,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7109,7 +7140,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -7180,7 +7211,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -7216,7 +7247,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -7252,7 +7283,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -7287,7 +7318,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "SQL"
@@ -7318,7 +7349,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7354,7 +7385,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7391,7 +7422,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7429,7 +7460,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7504,7 +7535,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -7531,7 +7562,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -7558,7 +7589,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-17T00:55:35+00:00",
    "outils": [
     "SQL"
@@ -7688,7 +7719,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [
     "BigQuery",
@@ -7724,7 +7755,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7763,7 +7794,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7797,7 +7828,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7831,7 +7862,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -7866,7 +7897,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Excel",
@@ -7900,7 +7931,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -7929,7 +7960,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -7965,7 +7996,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -8001,7 +8032,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -8030,7 +8061,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8059,7 +8090,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8091,7 +8122,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8121,7 +8152,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8186,7 +8217,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8256,7 +8287,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8287,7 +8318,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8353,7 +8384,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8418,7 +8449,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8450,7 +8481,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [],
    "signaux": {
@@ -8545,7 +8576,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8578,7 +8609,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8610,7 +8641,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8646,7 +8677,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8682,7 +8713,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T19:57:16+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8896,7 +8927,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T23:51:26+00:00",
+   "vu": "2026-12-24T00:17:54+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python"
