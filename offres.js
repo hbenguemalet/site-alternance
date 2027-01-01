@@ -19,7 +19,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [
     "Power BI"
@@ -48,7 +48,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "Python",
@@ -78,7 +78,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "Power BI"
@@ -107,7 +107,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "Power BI"
@@ -165,7 +165,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [
     "Power BI"
@@ -194,7 +194,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [
     "Power BI"
@@ -342,7 +342,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [],
    "signaux": {
@@ -369,7 +369,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-29T10:53:31+00:00",
    "outils": [],
    "signaux": {
@@ -512,7 +512,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-19T06:13:55+00:00",
    "outils": [],
    "signaux": {
@@ -539,7 +539,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [
     "AWS"
@@ -568,7 +568,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-01T10:51:57+00:00",
    "outils": [],
    "signaux": {
@@ -595,7 +595,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [
     "dbt"
@@ -654,12 +654,66 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [
     "dbt",
     "Snowflake"
    ],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data_eng",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Responsable Data Engineering H/F",
+   "entreprise": "B-Human",
+   "lieu": "Lille - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86064702.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data_eng",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Responsable Data Engineering - CDI H/F",
+   "entreprise": "IVC Evidensia",
+   "lieu": "Villeneuve-d'Ascq - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83604841.html",
+   "contrat": "CDI",
+   "etoile": true,
+   "salaire": "50 000 - 60 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 70,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
    "signaux": {
     "contrat": "cdi",
     "role": "data_eng",
@@ -684,7 +738,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-31T10:45:57+00:00",
    "outils": [],
    "signaux": {
@@ -711,7 +765,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-31T10:45:57+00:00",
    "outils": [],
    "signaux": {
@@ -738,7 +792,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [],
    "signaux": {
@@ -765,7 +819,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [
     "Snowflake"
@@ -794,7 +848,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [],
    "signaux": {
@@ -821,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [],
    "signaux": {
@@ -848,7 +902,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [],
    "signaux": {
@@ -875,7 +929,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [],
    "signaux": {
@@ -902,7 +956,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-29T10:53:31+00:00",
    "outils": [],
    "signaux": {
@@ -929,7 +983,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-29T10:53:31+00:00",
    "outils": [],
    "signaux": {
@@ -985,7 +1039,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-25T13:40:20+00:00",
    "outils": [],
    "signaux": {
@@ -1012,7 +1066,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-25T13:40:20+00:00",
    "outils": [],
    "signaux": {
@@ -1093,7 +1147,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-25T00:12:28+00:00",
    "outils": [],
    "signaux": {
@@ -1176,7 +1230,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-24T13:53:52+00:00",
    "outils": [],
    "signaux": {
@@ -1203,7 +1257,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2026-12-31T18:41:35+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-24T13:53:52+00:00",
    "outils": [],
    "signaux": {
@@ -1259,7 +1313,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -1286,7 +1340,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -1313,7 +1367,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [],
    "signaux": {
@@ -1340,7 +1394,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [],
    "signaux": {
@@ -1367,7 +1421,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T03:54:26+00:00",
    "outils": [],
    "signaux": {
@@ -1423,7 +1477,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [],
    "signaux": {
@@ -1479,7 +1533,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-19T12:01:05+00:00",
    "outils": [],
    "signaux": {
@@ -1726,7 +1780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-17T14:22:41+00:00",
    "outils": [],
    "signaux": {
@@ -1809,7 +1863,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-16T08:02:46+00:00",
    "outils": [],
    "signaux": {
@@ -1836,7 +1890,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-15T16:46:07+00:00",
    "outils": [],
    "signaux": {
@@ -1946,7 +2000,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-14T20:12:33+00:00",
    "outils": [],
    "signaux": {
@@ -2027,7 +2081,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Power BI"
@@ -2056,7 +2110,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-11T15:43:36+00:00",
    "outils": [
     "Python",
@@ -2365,7 +2419,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-11T00:05:15+00:00",
    "outils": [],
    "signaux": {
@@ -2455,33 +2509,6 @@ window.STAGES = {
     "contrat": "cdi",
     "role": "analyst",
     "niveau": "",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Senior Data Analyst - Swan.Io H/F",
-   "entreprise": "Swan.io",
-   "lieu": "Paris 11e - 75",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84165764.html",
-   "contrat": "CDI",
-   "etoile": true,
-   "salaire": "",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-08T16:39:36+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "cdi",
-    "role": "analyst",
-    "niveau": "senior",
     "domaines": []
    }
   },
@@ -2666,7 +2693,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-05T17:11:09+00:00",
    "outils": [],
    "signaux": {
@@ -2758,33 +2785,6 @@ window.STAGES = {
    }
   },
   {
-   "titre": "[Alternance] Data Analyst",
-   "entreprise": "Pages Jaunes / Solocal",
-   "lieu": "Boulogne-Billancourt (92)",
-   "url": "https://fr.indeed.com/viewjob?jk=fa2a14061b4daa72",
-   "contrat": "",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-02T08:58:35+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "analyst",
-    "niveau": "junior",
-    "domaines": []
-   }
-  },
-  {
    "titre": "Alternance Data Analyst H/F",
    "entreprise": "Solocal Group",
    "lieu": "Boulogne-Billancourt - Sèvres - 92",
@@ -2828,34 +2828,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
-   "premiere": "2026-11-28T10:21:10+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "cdi",
-    "role": "analyst",
-    "niveau": "",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyst H/F",
-   "entreprise": "ARCESI",
-   "lieu": "Lille - 59",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84879540.html",
-   "contrat": "CDI",
-   "etoile": true,
-   "salaire": "28 000 - 38 000 € / an",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 70,
-   "vu": "2026-12-11T15:43:36+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-28T10:21:10+00:00",
    "outils": [],
    "signaux": {
@@ -2909,7 +2882,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -2936,7 +2909,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-26T15:09:28+00:00",
    "outils": [],
    "signaux": {
@@ -3017,7 +2990,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -3071,7 +3044,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -3125,7 +3098,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [
     "Databricks"
@@ -3181,7 +3154,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-23T08:58:59+00:00",
    "outils": [],
    "signaux": {
@@ -3235,7 +3208,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [],
    "signaux": {
@@ -3262,7 +3235,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-22T11:15:53+00:00",
    "outils": [
     "GCP"
@@ -3372,7 +3345,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [
     "GCP"
@@ -3401,7 +3374,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3428,7 +3401,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3455,7 +3428,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -3482,7 +3455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-20T11:30:47+00:00",
    "outils": [],
    "signaux": {
@@ -3511,7 +3484,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -3584,7 +3557,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3627,7 +3600,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3709,7 +3682,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 70,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -3748,7 +3721,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-29T10:53:31+00:00",
    "outils": [],
    "signaux": {
@@ -3775,7 +3748,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-18T11:20:44+00:00",
    "outils": [
     "Python"
@@ -3848,6 +3821,197 @@ window.STAGES = {
    }
   },
   {
+   "titre": "Chief Data Officer H/F",
+   "entreprise": "Crédit Agricole Nord de France",
+   "lieu": "La Madeleine - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86918224.html",
+   "contrat": "CDI",
+   "etoile": false,
+   "salaire": "75 000 - 85 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "analyst",
+    "niveau": "",
+    "domaines": [
+     "finance"
+    ]
+   }
+  },
+  {
+   "titre": "Chef de Projet Data H/F",
+   "entreprise": "Audensiel Technologies",
+   "lieu": "Lille - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/81485049.html",
+   "contrat": "CDI",
+   "etoile": false,
+   "salaire": "45 000 - 65 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Consultant(e) Senior - Data Owner H/F",
+   "entreprise": "Inetum",
+   "lieu": "Lille - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86788609.html",
+   "contrat": "CDI",
+   "etoile": false,
+   "salaire": "",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data",
+    "niveau": "senior",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Chef de Projet Etudes et Data H/F",
+   "entreprise": "Keolis Lille ilévia",
+   "lieu": "Marcq-en-Barœul - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86292444.html",
+   "contrat": "CDI",
+   "etoile": false,
+   "salaire": "",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Gestionnaire de Données Data Steward H/F",
+   "entreprise": "B-Human",
+   "lieu": "Lille - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/82478567.html",
+   "contrat": "CDI",
+   "etoile": false,
+   "salaire": "",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Project Leader Data et gouvernance H/F",
+   "entreprise": "Devoteam France",
+   "lieu": "Marcq-en-Barœul - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86412765.html",
+   "contrat": "CDI",
+   "etoile": false,
+   "salaire": "",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
+   "titre": "Data Steward H/F",
+   "entreprise": "Astek",
+   "lieu": "Lille - 59",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83358406.html",
+   "contrat": "CDI",
+   "etoile": false,
+   "salaire": "35 000 € / an",
+   "site": "HelloWork",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2027-01-01T16:39:53+00:00",
+   "premiere": "2027-01-01T16:39:53+00:00",
+   "outils": [],
+   "signaux": {
+    "contrat": "cdi",
+    "role": "data",
+    "niveau": "",
+    "domaines": []
+   }
+  },
+  {
    "titre": "Data Engineer - H/F",
    "entreprise": "Groupe Talents Handicap",
    "lieu": "Nord (59)",
@@ -3864,7 +4028,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2027-01-01T08:12:29+00:00",
    "outils": [],
    "signaux": {
@@ -3891,7 +4055,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T16:03:40+00:00",
    "outils": [
     "SQL",
@@ -3926,7 +4090,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-29T10:53:31+00:00",
    "outils": [],
    "signaux": {
@@ -3953,7 +4117,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-28T18:58:43+00:00",
    "outils": [],
    "signaux": {
@@ -4063,7 +4227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-24T13:53:52+00:00",
    "outils": [],
    "signaux": {
@@ -4548,7 +4712,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4588,7 +4752,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4623,7 +4787,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4658,7 +4822,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4693,7 +4857,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4832,7 +4996,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -4853,60 +5017,6 @@ window.STAGES = {
      "finance",
      "industrie"
     ]
-   }
-  },
-  {
-   "titre": "Data Analyst (h/f)",
-   "entreprise": "LHH Recruitment Solutions",
-   "lieu": "Boulogne-Billancourt (92)",
-   "url": "https://www.meteojob.com/jobs/57981374",
-   "contrat": "",
-   "etoile": true,
-   "salaire": "",
-   "site": "Meteojob",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-11T15:43:36+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "inconnu",
-    "role": "analyst",
-    "niveau": "",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyst H/F",
-   "entreprise": "NEXTON",
-   "lieu": "Lille",
-   "url": "https://fr.jooble.org/desc/-408918212276125551",
-   "contrat": "",
-   "etoile": true,
-   "salaire": "",
-   "site": "Jooble",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-11T15:43:36+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "inconnu",
-    "role": "analyst",
-    "niveau": "",
-    "domaines": []
    }
   },
   {
@@ -4933,33 +5043,6 @@ window.STAGES = {
     "contrat": "inconnu",
     "role": "analyst",
     "niveau": "senior",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Analyste – Cas d'usage Data et IA\n                                        -",
-   "entreprise": "CDD, CDI, Freelance",
-   "lieu": "18 mois - 20k-40k € - 400-500 € - Paris, Île-de-France",
-   "url": "https://www.free-work.com/fr/tech-it/job-mission/analyste-programmeur",
-   "contrat": "",
-   "etoile": true,
-   "salaire": "",
-   "site": "Freework",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-11T15:43:36+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "inconnu",
-    "role": "analyst",
-    "niveau": "",
     "domaines": []
    }
   },
@@ -5161,33 +5244,6 @@ window.STAGES = {
    "titre": "Data Quality & Mdm Specialist H/F",
    "entreprise": "Elis",
    "lieu": "Puteaux - 92",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86145733.html",
-   "contrat": "CDI",
-   "etoile": false,
-   "salaire": "",
-   "site": "HelloWork",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 60,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-08T16:39:36+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "cdi",
-    "role": "data",
-    "niveau": "",
-    "domaines": []
-   }
-  },
-  {
-   "titre": "Data Quality & Mdm Specialist H/F",
-   "entreprise": "Elis",
-   "lieu": "Puteaux - 92",
    "url": "https://www.hellowork.com/fr-fr/emplois/86019281.html",
    "contrat": "CDI",
    "etoile": false,
@@ -5228,7 +5284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-20T23:29:50+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-28T18:54:41+00:00",
    "outils": [],
    "signaux": {
@@ -5255,7 +5311,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -5282,7 +5338,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-24T17:37:59+00:00",
    "outils": [],
    "signaux": {
@@ -5390,7 +5446,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-21T09:44:34+00:00",
    "outils": [],
    "signaux": {
@@ -5417,7 +5473,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-20T20:10:54+00:00",
    "outils": [
     "Snowflake",
@@ -5488,7 +5544,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -5524,7 +5580,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "BigQuery",
@@ -5557,7 +5613,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -5746,7 +5802,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2027-01-01T08:12:29+00:00",
    "outils": [],
    "signaux": {
@@ -5773,7 +5829,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-30T07:53:39+00:00",
    "outils": [],
    "signaux": {
@@ -5883,7 +5939,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T05:56:10+00:00",
    "outils": [],
    "signaux": {
@@ -5910,7 +5966,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T11:30:23+00:00",
    "outils": [
     "Snowflake",
@@ -5946,7 +6002,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-21T05:31:09+00:00",
    "outils": [],
    "signaux": {
@@ -5976,7 +6032,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-21T05:31:09+00:00",
    "outils": [],
    "signaux": {
@@ -6442,7 +6498,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -6471,7 +6527,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -6503,7 +6559,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -6540,7 +6596,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6605,7 +6661,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6644,7 +6700,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 50,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -6901,7 +6957,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -6938,7 +6994,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 45,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -7006,7 +7062,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [
     "dbt",
@@ -7042,7 +7098,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [
     "Python",
@@ -7080,7 +7136,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-21T15:05:22+00:00",
    "outils": [
     "Python",
@@ -7117,7 +7173,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -7154,7 +7210,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7189,7 +7245,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7224,7 +7280,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7257,7 +7313,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7292,7 +7348,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7327,7 +7383,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "dbt",
@@ -7363,7 +7419,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python",
@@ -7434,7 +7490,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -7470,7 +7526,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -7506,7 +7562,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "SQL",
@@ -7541,7 +7597,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-28T18:58:43+00:00",
    "outils": [
     "SQL"
@@ -7574,7 +7630,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-23T13:42:17+00:00",
    "outils": [
     "SQL"
@@ -7605,7 +7661,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7641,7 +7697,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7678,7 +7734,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7716,7 +7772,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-22T19:16:38+00:00",
    "outils": [
     "SQL",
@@ -7791,7 +7847,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-17T07:14:48+00:00",
    "outils": [],
    "signaux": {
@@ -7975,7 +8031,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-13T00:02:44+00:00",
    "outils": [
     "BigQuery",
@@ -8011,7 +8067,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8050,7 +8106,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8084,7 +8140,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8118,7 +8174,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8153,7 +8209,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Excel",
@@ -8187,7 +8243,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -8216,7 +8272,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -8252,7 +8308,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python",
@@ -8288,7 +8344,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "Python"
@@ -8317,7 +8373,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8346,7 +8402,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8378,7 +8434,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8408,7 +8464,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8473,7 +8529,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8543,7 +8599,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8574,7 +8630,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8640,7 +8696,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8705,7 +8761,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8737,7 +8793,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [],
    "signaux": {
@@ -8832,7 +8888,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8865,7 +8921,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -8897,7 +8953,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8933,7 +8989,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL",
@@ -8969,7 +9025,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2027-01-01T08:12:29+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-12-12T07:42:33+00:00",
    "outils": [
     "SQL"
@@ -9014,33 +9070,6 @@ window.STAGES = {
      "sante",
      "public"
     ]
-   }
-  },
-  {
-   "titre": "Alternance - Web Analyst H/F",
-   "entreprise": "PRO BTP GROUPE",
-   "lieu": "Vincennes (94)",
-   "url": "https://fr.indeed.com/viewjob?jk=4be0be73b2069597",
-   "contrat": "",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-11T15:43:36+00:00",
-   "premiere": "2026-12-11T15:39:00+00:00",
-   "outils": [],
-   "signaux": {
-    "contrat": "alternance",
-    "role": "autre",
-    "niveau": "junior",
-    "domaines": []
    }
   },
   {
@@ -9156,7 +9185,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-30T16:03:40+00:00",
+   "vu": "2027-01-01T16:39:53+00:00",
    "premiere": "2026-11-19T17:11:07+00:00",
    "outils": [
     "Python"
