@@ -12,7 +12,7 @@
     try { localStorage.setItem(CLE, nom); } catch (e) { /* stockage refusé */ }
     if (history.replaceState) history.replaceState(null, "", "#" + nom);
   }
-  boutons.forEach(function (b) { b.addEventListener("click", function () { afficher(b.dataset.panneau); }); });
+  boutons.forEach(function (b) { b.addEventListener("click", function () { afficher(b.dataset.panneau); scrollTo(0, 0); }); });
   var depart = location.hash.replace("#", "");
   if (!depart) { try { depart = localStorage.getItem(CLE) || ""; } catch (e) { /* ignoré */ } }
   afficher(depart);

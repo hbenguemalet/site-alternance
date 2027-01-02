@@ -17,6 +17,8 @@ toutes les heures par GitHub Actions (pas besoin d'allumer un PC).
 - Suivi de chaque candidature : relance, entretien, réponse ; mail de relance pré-rempli et rappel agenda (.ics) à J+10.
 - Tableau de bord : objectif de candidatures par semaine, entonnoir, historique sur 8 semaines.
 - Les offres suivies restent visibles même quand le bot les retire (« Plus en ligne »).
+- « Trier en rafale » (`swipe.js`) : les offres une par une en plein écran, avec la note et ses raisons ; glisser, boutons ou flèches
+  du clavier, annulation, puis préparation du CV et de la lettre pour chaque offre gardée. Idée reprise de Piston (ton-piston.com).
 - Glisser au doigt (droite = garder, gauche = écarter), raccourcis clavier (touche `?`), thème sombre.
 - Sauvegarde / import des choix (JSON) pour changer d'appareil, export CSV des candidatures.
 - Outils demandés par chaque offre (repérés par le bot dans l'annonce) comparés à l'avancée du bootcamp :

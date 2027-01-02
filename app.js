@@ -29,12 +29,14 @@ var SITE = {
     return [null, nom];
   },
   contrat: function (o) {
+    if (o.signaux && o.signaux.contrat === "alternance") return "alternance";   // lu par le bot dans le texte
     var c = (o.contrat || "") + " " + (o.titre || "");
     if (/alternan|apprenti|professionnalisation|work.?study|co-?op/i.test(c)) return "alternance";
     if (/cdd|fixed|temporary|temporaire|int[ée]rim|mission/i.test(c)) return "cdd";
-    return "cdi";
+    if (/\bcdi\b|permanent|ind[ée]termin/i.test(c)) return "cdi";
+    return o.signaux && /^(alternance|cdi|cdd)$/.test(o.signaux.contrat) ? o.signaux.contrat : "inconnu";
   },
-  contratLabels: { alternance: "Alternance", cdi: "CDI", cdd: "CDD" },
+  contratLabels: { alternance: "Alternance", cdi: "CDI", cdd: "CDD", inconnu: "Contrat non précisé" },
   etoile: "★ Data",
   // bouton en plus sur une offre gardée : préparer CV + lettre avec Claude
   actionGardee: function (o, el) {
@@ -106,7 +108,7 @@ var SITE = {
     bonjour: function (n) { return "Salut ! J'ai repéré " + n + " data / SQL à Lille et Paris. Pense à demander le rythme et la date de début quand tu postules !"; },
     aucune: "Salut ! Je n'ai pas encore trouvé d'alternance pour toi. Je te préviens dès qu'une arrive.",
     bonjourCompat: function (n, k) { return "Salut ! J'ai repéré " + n + " offres data, dont " + k + " vraie" + (k > 1 ? "s" : "") + " alternance" + (k > 1 ? "s" : "")
-      + ". Je les ai toutes notées sur 10 d'après ton profil : les plus compatibles sont en haut. Touche une note pour voir pourquoi."; },
+      + ". Les plus compatibles avec ton profil sont en haut."; },
     gardees: "vérifie le rythme, le début et les missions.",
     relanceObjet: "Candidature en alternance"
   }
@@ -120,7 +122,7 @@ var SITE = {
   var T = SITE.textes;
   var JOUR = 24 * 3600 * 1000, DIX_JOURS = 10 * JOUR;
   var AIDES = {
-    trier: "Ouvre l'annonce, puis garde-la avec « Je garde » ou écarte-la avec ✕. Sur téléphone : glisse vers la droite pour garder, vers la gauche pour écarter.",
+    trier: window.LECTURE ? "Touche la note d'une offre pour voir comment elle est calculée." : matchMedia("(hover: none)").matches ? "Glisse une offre à droite pour la garder, à gauche pour l'écarter." : "Garde les offres qui te plaisent, écarte les autres.",
     interesse: "Vérifie les critères dans l'annonce, puis appuie sur « J'ai postulé ».",
     postule: "Tes candidatures, de la plus récente à la plus ancienne. Note chaque étape : relance, entretien, réponse.",
     ecarte: "Les offres que tu as écartées. Tu peux en remettre une à trier."
@@ -285,6 +287,7 @@ var SITE = {
   function evaluerCompat(o) {
     var C = SITE.compat; if (!C) return null;
     var sg = signauxOffre(o), r = [], pts = 0, plafond = 10, plafondRaison = "";
+    if (sg.contrat === "inconnu" && o.contrat && o.contrat !== "inconnu") sg = Object.assign({}, sg, { contrat: o.contrat });
     function raison(signe, t) { r.push({ s: signe, t: t }); }
 
     // contrat (3)
@@ -579,6 +582,10 @@ var SITE = {
   }
 
   // ---------- une carte ----------
+  function infosManquantes(o) {
+    var l = (o.infos || []).filter(function (t) { return /non précis/.test(t); }).map(function (t) { return t.split(" :")[0].toLowerCase(); });
+    return l.length ? "À demander au recruteur : " + l.join(", ") : "";
+  }
   function carte(o, rang) {
     var s = statut(o), i = info(o);
     var li = el("li", "s-offre" + (nouvelles[o.url] && s === "trier" ? " est-nouvelle" : "") + (o.disparue ? " est-disparue" : "") + (i.reponse === "oui" ? " est-gagnee" : ""));
@@ -591,21 +598,20 @@ var SITE = {
     if (o.disparue) tete.appendChild(el("span", "a-chip a-chip--warn", "Plus en ligne"));
     if (SITE.contrat && o.contrat) tete.appendChild(el("span", "a-chip", SITE.contratLabels[o.contrat] || o.contrat));
     if (o.etoile && SITE.etoile) tete.appendChild(el("span", "a-chip a-chip--good", SITE.etoile));
-    tete.appendChild(el("span", "a-chip", SITE.typeLabels[o.type]));
+    if (o.type !== "entreprise") tete.appendChild(el("span", "a-chip", SITE.typeLabels[o.type]));
     if (o.salaire) tete.appendChild(el("span", "a-chip", o.salaire));
     if (o.note) tete.appendChild(el("span", "a-chip a-chip--warn", o.note));
     var ag = age(o);
     if (ag && s === "trier") tete.appendChild(el("span", "s-age", "repérée " + ag));
     if (memo.vues[o.url]) tete.appendChild(el("span", "s-vue", "● déjà ouverte"));
-    var cp = compat(o), pq = null;
+    var cp = compat(o), pq = null, badge = null;
     if (cp) {
-      var badge = el("button", "s-compat s-compat--" + cp.bande); badge.type = "button";
+      badge = el("button", "s-compat s-compat--" + cp.bande); badge.type = "button";
       badge.style.setProperty("--p", cp.note * 10);
       badge.appendChild(el("b", null, fmtNote(cp.note))); badge.appendChild(el("small", null, "/10"));
       badge.setAttribute("aria-label", "Compatibilité avec ton profil : " + fmtNote(cp.note) + " sur 10. Voir pourquoi.");
       badge.setAttribute("aria-expanded", "false");
       badge.title = "Compatibilité avec ton profil";
-      tete.appendChild(badge);
       pq = el("div", "s-pq"); pq.hidden = true;
       pq.appendChild(el("p", "s-pq-t", "Pourquoi " + fmtNote(cp.note) + " / 10 ?"));
       var ul = el("ul");
@@ -613,9 +619,8 @@ var SITE = {
       pq.appendChild(ul);
       badge.addEventListener("click", function () { pq.hidden = !pq.hidden; badge.setAttribute("aria-expanded", String(!pq.hidden)); });
     }
-    li.appendChild(tete);
 
-    var bloc = el("div");
+    var haut = el("div", "s-haut"), bloc = el("div", "s-corps");
     var h = el("h2", "s-titre"); var a = el("a");
     surligner(a, o.titre);
     a.href = o.url; a.target = "_blank"; a.rel = "noopener"; h.appendChild(a);
@@ -623,16 +628,16 @@ var SITE = {
     var meta = el("p", "s-meta");
     surligner(meta, [o.entreprise, o.lieu, o.site ? "via " + o.site : ""].filter(Boolean).join(" · "));
     bloc.appendChild(meta);
-    if (o.infos && o.infos.length) {
-      var inf = el("p", "s-infos");
-      o.infos.forEach(function (t) {
-        inf.appendChild(el("span", "a-chip" + (/non précis/.test(t) ? " a-chip--warn" : " a-chip--good"), t));
-      });
-      bloc.appendChild(inf);
-    }
+    haut.appendChild(bloc);
+    if (badge) haut.appendChild(badge);
+    li.appendChild(haut);
+    // début / rythme / durée : une étiquette quand l'annonce le dit, une seule ligne discrète pour le reste
+    var manque = infosManquantes(o);
+    (o.infos || []).forEach(function (t) { if (!/non précis/.test(t)) tete.appendChild(el("span", "a-chip a-chip--good", t)); });
+    li.appendChild(tete);
     var comp = blocCompetences(o);
-    if (comp) bloc.appendChild(comp);
-    li.appendChild(bloc);
+    if (comp) li.appendChild(comp);
+    if (manque) li.appendChild(el("p", "s-manque", manque));
     if (pq) li.appendChild(pq);
 
     if (s === "postule") li.appendChild(blocSuivi(o, li));
@@ -814,6 +819,9 @@ var SITE = {
 
     // frise de la saison : de décembre à la rentrée, avec un repère « aujourd'hui »
     var t0 = Date.parse(SAISON.debut), t1 = Date.parse(SAISON.rentree) + 30 * JOUR;
+    var saison = el("details", "pl-saison"), resume = el("summary"); saison.appendChild(resume);
+    saison.open = !!prefs.saisonOuverte;
+    resume.addEventListener("click", function () { prefs.saisonOuverte = !saison.open; sauver(); });
     var frise = el("div", "pl-frise"); frise.setAttribute("role", "img");
     var courante = SAISON.phases[0];
     SAISON.phases.forEach(function (ph, k) {
@@ -826,11 +834,13 @@ var SITE = {
     var pos = Math.max(0, Math.min(1, (maintenant - t0) / (t1 - t0)));
     var rep = el("i", "pl-rep" + (pos < .12 ? " pl-rep--g" : pos > .88 ? " pl-rep--d" : "")); rep.style.left = (pos * 100).toFixed(1) + "%"; frise.appendChild(rep);
     frise.setAttribute("aria-label", "Saison de recrutement : phase « " + courante.nom + " »");
-    zone.appendChild(frise);
+    saison.appendChild(frise);
     var mois = el("div", "pl-mois");
     ["déc", "janv", "févr", "mars", "avr", "mai", "juin", "juil", "août", "sept"].forEach(function (m) { mois.appendChild(el("span", null, m)); });
-    zone.appendChild(mois);
-    zone.appendChild(el("p", "pl-conseil", courante.nom + " : " + courante.conseil));
+    saison.appendChild(mois);
+    saison.appendChild(el("p", "pl-conseil", courante.conseil));
+    resume.textContent = "Saison de recrutement : " + courante.nom.toLowerCase();
+    zone.appendChild(saison);
   }
 
   // ---------- affichage ----------
@@ -849,6 +859,18 @@ var SITE = {
     }
     return liste;
   }
+  // ce que montre la liste en cours : filtres appliqués, offres peu compatibles mises de côté
+  function listeVisible() {
+    var liste = trier(offres.filter(function (o) { return statut(o) === vue && passeFiltres(o); })), cachees = 0;
+    if (vue === "trier" && !voirTout && !filtre.q) {
+      var visibles = SITE.compat
+        ? liste.filter(function (o) { return compatibilite(o) >= SITE.compat.seuil; })
+        : liste.filter(function (o) { return o.proche || nouvelles[o.url]; });
+      cachees = liste.length - visibles.length;
+      liste = visibles;
+    }
+    return { liste: liste, cachees: cachees };
+  }
   function afficher() {
     var compte = { trier: 0, interesse: 0, postule: 0, ecarte: 0 };
     offres.forEach(function (o) { compte[statut(o)]++; });
@@ -861,18 +883,12 @@ var SITE = {
     suivi(compte);
     plan(compte);
 
-    var liste = trier(offres.filter(function (o) { return statut(o) === vue && passeFiltres(o); }));
-    var cachees = 0;
-    if (vue === "trier" && !voirTout && !filtre.q) {
-      var visibles = SITE.compat
-        ? liste.filter(function (o) { return compatibilite(o) >= SITE.compat.seuil; })
-        : liste.filter(function (o) { return o.proche || nouvelles[o.url]; });
-      cachees = liste.length - visibles.length;
-      liste = visibles;
-      if (SITE.compat) {
-        $("s-plus-txt").textContent = "Ces offres collent moins à ton profil (CDI, poste confirmé, début trop tôt, lieu…). Touche la note d'une offre pour voir pourquoi.";
-      }
-    }
+    var res = listeVisible(), liste = res.liste, cachees = res.cachees;
+    if (cachees && SITE.compat) $("s-plus-txt").textContent = "Ces offres collent moins à ton profil (CDI, poste confirmé, début trop tôt, lieu…). Touche la note d'une offre pour voir pourquoi.";
+    var nbF = (filtre.ville ? 1 : 0) + (filtre.type ? 1 : 0) + (filtre.rse ? 1 : 0), bF = $("s-filtres-btn");
+    bF.textContent = nbF ? "Filtres · " + nbF : "Filtres"; bF.classList.toggle("est-actif", nbF > 0);
+    $("sw-lancer").hidden = window.LECTURE || vue !== "trier" || !liste.length;
+    $("sw-n").textContent = pluriel(liste.length, "offre");
 
     $("s-aide").textContent = AIDES[vue];
     $("s-tri-zone").hidden = vue !== "trier";
@@ -881,8 +897,8 @@ var SITE = {
       var vide = el("li", "s-vide");
       var mini = el("img", "s-mini"); mini.src = "bot.svg"; mini.alt = ""; vide.appendChild(mini);
       var filtres = filtre.ville || filtre.type || filtre.contrat || filtre.rse || filtre.q;
-      vide.appendChild(el("strong", null, filtres ? "Aucune offre avec ces filtres" : VIDES[vue][0]));
-      vide.appendChild(document.createTextNode(filtres ? "Enlève un filtre pour en voir plus." : VIDES[vue][1]));
+      vide.appendChild(el("strong", null, filtres ? "Aucune offre avec ces filtres" : cachees ? "Les plus compatibles sont triées" : VIDES[vue][0]));
+      vide.appendChild(document.createTextNode(filtres ? "Enlève un filtre pour en voir plus." : cachees ? "Il reste des offres moins proches de ton profil, juste en dessous." : VIDES[vue][1]));
       if (filtres) {
         var raz = el("button", "a-btn s-raz", "Enlever les filtres"); raz.type = "button";
         raz.addEventListener("click", razFiltres);
@@ -923,7 +939,7 @@ var SITE = {
     if (!offres.length)
       txt = T.aucune;
     else if (premiereVisite && !compte.interesse && !compte.postule && !compte.ecarte)
-      txt = SITE.compat ? T.bonjourCompat(offres.length, offres.filter(function (o) { return signauxOffre(o).contrat === "alternance"; }).length)
+      txt = SITE.compat ? T.bonjourCompat(offres.length, offres.filter(function (o) { return o.contrat === "alternance"; }).length)
         : T.bonjour(pluriel(offres.length, T.des.replace(/s$/, "")));
     else if (nouvATrier)
       txt = nouvATrier + " " + (nouvATrier > 1 ? T.nouvP : T.nouv) + " depuis ta visite du " + jour(visitePrecedente) + " ! " + (nouvATrier > 1 ? (T.f ? "Elles sont" : "Ils sont") : (T.f ? "Elle est" : "Il est")) + " en haut de « À trier ».";
@@ -1008,6 +1024,10 @@ var SITE = {
   if ($("f-rse")) $("f-rse").addEventListener("click", function () { filtre.rse = !filtre.rse; this.setAttribute("aria-pressed", filtre.rse); afficher(); });
   var attente;
   $("s-cherche").addEventListener("input", function (e) { clearTimeout(attente); attente = setTimeout(function () { filtre.q = e.target.value; afficher(); }, 120); });
+  $("s-filtres-btn").addEventListener("click", function () {
+    var ouvert = document.querySelector(".s-filtres").classList.toggle("est-ouvert");
+    this.setAttribute("aria-expanded", String(ouvert));
+  });
   $("s-plus-btn").addEventListener("click", function () { voirTout = true; afficher(); });
   $("s-tri").value = prefs.tri;
   $("s-tri").addEventListener("change", function () { prefs.tri = this.value; sauver(); afficher(); });
@@ -1190,6 +1210,22 @@ var SITE = {
     var restauree = sessionStorage.getItem("memo-restauree");
     if (restauree) { sessionStorage.removeItem("memo-restauree"); toast("Tes choix ont été retrouvés (" + pluriel(+restauree, "offre") + " suivie" + (+restauree > 1 ? "s" : "") + ")."); }
   } catch (e) { /* tant pis */ }
+  // ce dont le mode « Trier en rafale » (swipe.js) a besoin
+  window.OFFRES = {
+    liste: function () { return listeVisible().liste; },
+    compat: compat, fmtNote: fmtNote, competences: blocCompetences, manque: infosManquantes, age: age,
+    contrat: function (o) { return SITE.contratLabels[o.contrat] || o.contrat; },
+    poser: function (o, s) {
+      if (window.LECTURE) return;
+      if (s === "trier") { delete memo.statuts[o.url]; delete memo.fiches[o.url]; }
+      else { memo.statuts[o.url] = { s: s, d: new Date().toISOString() }; ficher(o); }
+      sauver();
+    },
+    ouverte: function (o) { memo.vues[o.url] = 1; sauver(); },
+    preparer: function (o) { return SITE.actionGardee ? SITE.actionGardee(o, el) : null; },
+    afficher: afficher, voir: function (v) { allerA(v); }, calme: calme
+  };
+
   miroir();   // première copie de secours, même sans nouveau choix
 
   afficher();
